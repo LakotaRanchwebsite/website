@@ -75,6 +75,9 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 
 ## Plans in progress
 1. **Claude Team plan** for Lakota (3 Standard seats: Laurel, Jeremy, Cory). Needs a laurel@lakotaranch.com email first.
-2. **Automatic updates**: the site code moves to the GitHub folder LakotaRanch/website; each Squarespace Code Block
-   becomes a one-line loader, so changes made through Claude go live without copy-and-paste.
+2. **Automatic updates**: the site code lives on GitHub at LakotaRanchwebsite/website (public, served by GitHub Pages at
+   https://lakotaranchwebsite.github.io/website/). Each Squarespace Code Block becomes one line:
+   `<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="7-visit"></script>`
+   (data-page = the squarespace/ file name without .txt). loader.js fetches that file and shows it, so a change pushed to
+   main goes live in a few minutes without copy-and-paste. Keep the repo free of passwords and private logins: it is public.
 3. **Ranch records**: Google Sheets and Drive for cattle, health, lineage and soil samples; AppSheet on the family's iPhones for notes in the field.
