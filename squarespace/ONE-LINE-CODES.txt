@@ -1,0 +1,27 @@
+LAKOTA RANCH: ONE-LINE CODES FOR SQUARESPACE
+Each page's Code Block gets ONLY its one line. Copy the whole line, from <script to </script>.
+
+Home (/lakota)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="1-home"></script>
+
+Cattle (/lakota-cattle)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="2-cattle"></script>
+
+Sire (/lakota-sire)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="3-sire"></script>
+
+Farm Store (/lakota-farm-store)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="4-farm-store"></script>
+
+Consulting (/lakota-consulting)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="5-consulting"></script>
+
+Junior Ranchers (/lakota-junior-ranchers)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="6-junior-ranchers"></script>
+
+Visit (/lakota-visit)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="7-visit"></script>
+
+Graze It! (/lakota-graze-it)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="8-graze-it"></script>
+
