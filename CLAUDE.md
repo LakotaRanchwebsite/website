@@ -25,8 +25,10 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   in written contracts (Va. Code § 3.2-6402).
 
 ## Folders in this zip
-- **squarespace/**: the live pages. Each .txt file is the code for one Squarespace Code Block.
-  To change a page, edit its code, then paste the new code over the old in that page's Code Block and Save.
+- **squarespace/**: the live pages. Each .txt file is the code for one page.
+  Since Nov 28, 2026 each Squarespace Code Block holds only a one-line loader (see squarespace/ONE-LINE-CODES.txt),
+  which pulls the page from GitHub. To change a page, edit its .txt file here and push to main; it goes live in
+  about 10 minutes. No pasting into Squarespace is needed.
   | File | Squarespace page (slug) |
   |---|---|
   | 1-home.txt | /lakota (homepage) |
