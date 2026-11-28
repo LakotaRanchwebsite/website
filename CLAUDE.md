@@ -52,7 +52,7 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
 
 ## Petting zoo (Junior Ranchers page)
 Lil' Pete (miniature horse), Mac (miniature donkey), Drumstick (brown pig), Barbie (cream pig).
-Cards without a photo are hidden. Jeremy and Laurel wave in the banner.
+Cards without a photo are hidden. The banner has no characters (Jeremy and Laurel were removed Nov 28, 2026).
 
 ## Brand
 Oxblood #7A2329, Espresso #2A1513, Cream #F3EAD7, Bone #E2C78E, Sage #3E5546.
