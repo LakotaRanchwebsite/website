@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ranch office dashboard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Oswald:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#f3ece0}
+a{color:#8b2a1c}a:hover{color:#5e1a10}
+</style>
+</helmet>
+<div style="font-family:'Source Sans 3',sans-serif;color:#2b1a10;background:#f3ece0;min-height:100vh;display:flex;flex-wrap:wrap">
+<nav aria-label="Ranch office" style="flex:1 1 220px;max-width:260px;background:#2b1a10;color:#f6ead4;padding:20px 14px;display:flex;flex-direction:column;gap:4px">
+<div style="font-family:Rye,serif;font-size:22px;padding:4px 10px 16px">Lakota Office</div>
+<sc-for list="{{nav}}" as="n" hint-placeholder-count="10"><button type="button" onClick="{{n.pick}}" style="{{n.style}}">{{n.label}}</button></sc-for>
+</nav>
+
+<main style="flex:999 1 560px;min-width:0;padding:24px clamp(16px,3vw,36px);display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+<div><h1 style="margin:0;font-family:Oswald,sans-serif;font-weight:600;font-size:34px">Good morning, {{who}}</h1><p style="margin:2px 0 0;color:#6d5a45">Friday, November 27 · sample data</p></div>
+<div role="group" aria-label="Show work for" style="display:flex;border:2px solid #2f4a2c;border-radius:10px;overflow:hidden"><sc-for list="{{people}}" as="p" hint-placeholder-count="3"><button type="button" onClick="{{p.pick}}" style="{{p.style}}">{{p.label}}</button></sc-for></div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<sc-for list="{{actions}}" as="a" hint-placeholder-count="5"><button type="button" style="font:inherit;font-weight:700;font-size:15px;padding:12px 16px;min-height:44px;border-radius:10px;border:0;background:#8b2a1c;color:#fff;cursor:pointer">{{a}}</button></sc-for>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px">
+<sc-for list="{{kpis}}" as="k" hint-placeholder-count="5">
+<div style="background:#fff;border:1px solid #e0d2ba;border-radius:12px;padding:14px 16px"><div style="font-size:14px;color:#6d5a45">{{k.label}}</div><div style="font-family:Oswald,sans-serif;font-size:32px;font-weight:600">{{k.value}}</div><div style="font-size:13px;color:#4b5a3f">{{k.note}}</div></div>
+</sc-for>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start">
+<section style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px">
+<div style="background:#fff;border:1px solid #e0d2ba;border-radius:12px;padding:16px">
+<h2 style="margin:0 0 10px;font-family:Oswald,sans-serif;font-size:22px">Farm store pickups today</h2>
+<sc-for list="{{pickups}}" as="o" hint-placeholder-count="3">
+<div style="display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #efe4d2">
+<button type="button" role="checkbox" aria-checked="{{o.done}}" aria-label="Packed" onClick="{{o.toggle}}" style="{{o.box}}">{{o.mark}}</button>
+<div style="flex:1;min-width:0"><div style="font-weight:700">{{o.name}} · {{o.time}}</div><div style="font-size:14px;color:#6d5a45">{{o.items}}</div></div>
+<div style="font-size:14px;font-weight:600;white-space:nowrap">{{o.pay}}</div>
+</div>
+</sc-for>
+</div>
+<div style="background:#fff;border:1px solid #e0d2ba;border-radius:12px;padding:16px">
+<h2 style="margin:0 0 10px;font-family:Oswald,sans-serif;font-size:22px">Coming up</h2>
+<sc-for list="{{bookings}}" as="b" hint-placeholder-count="4">
+<div style="display:flex;gap:12px;padding:9px 0;border-top:1px solid #efe4d2"><div style="width:86px;flex:none;font-weight:700;color:#2f4a2c">{{b.when}}</div><div><div style="font-weight:600">{{b.what}}</div><div style="font-size:14px;color:#6d5a45">{{b.detail}}</div></div></div>
+</sc-for>
+</div>
+</section>
+
+<section style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px">
+<div style="background:#fff5ee;border:2px solid #c9542f;border-radius:12px;padding:16px">
+<h2 style="margin:0 0 10px;font-family:Oswald,sans-serif;font-size:22px;color:#8b2a1c">Needs attention</h2>
+<sc-for list="{{alerts}}" as="x" hint-placeholder-count="4">
+<div style="display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #f1d6c8"><span>{{x.text}}</span><span style="font-size:14px;font-weight:700;color:#8b2a1c;white-space:nowrap">{{x.area}}</span></div>
+</sc-for>
+</div>
+<div style="background:#fff;border:1px solid #e0d2ba;border-radius:12px;padding:16px">
+<h2 style="margin:0 0 4px;font-family:Oswald,sans-serif;font-size:22px">New requests for {{who}}</h2>
+<p style="margin:0 0 8px;font-size:14px;color:#6d5a45">Each one was also emailed to {{who}}.</p>
+<sc-for list="{{requests}}" as="r" hint-placeholder-count="3">
+<div style="padding:10px 0;border-top:1px solid #efe4d2"><div style="display:flex;justify-content:space-between;gap:8px"><b>{{r.kind}}</b><span style="font-size:13px;color:#6d5a45">{{r.ago}}</span></div><div style="font-size:15px">{{r.text}}</div></div>
+</sc-for>
+<sc-if value="{{noRequests}}" hint-placeholder-val="{{ false }}"><p style="margin:0;color:#6d5a45">Nothing new. Nice.</p></sc-if>
+</div>
+</section>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+constructor(p){super(p);this.state={who:'Laurel',nav:'Today',packed:{0:true}};}
+renderVals(){
+const s=this.state;
+const N=['Today','Orders and pickups','Bookings','Herd registry','Pastures and soil','Store stock','Equipment','Messages','Email list','Settings'];
+const nav=N.map(l=>({label:l,pick:()=>this.setState({nav:l}),style:'text-align:left;font:inherit;font-weight:600;font-size:16px;padding:11px 12px;min-height:44px;border:0;border-radius:8px;cursor:pointer;'+(s.nav===l?'background:#e8b86b;color:#2b1a10':'background:transparent;color:#f6ead4')}));
+const people=['Laurel','Jeremy','Jill'].map(l=>({label:l,pick:()=>this.setState({who:l}),style:'font:inherit;font-weight:700;font-size:15px;padding:10px 16px;min-height:44px;border:0;cursor:pointer;'+(s.who===l?'background:#2f4a2c;color:#fff':'background:#fff;color:#2f4a2c')}));
+const O=[['Maria G.','10:00 am','Ribeye x2, ground beef x3','Venmo'],['Tom R.','12:30 pm','Bulk Special: 25 lb ground chuck','Cash'],['Dana W.','4:00 pm','Pork chops x2, eggs x2','Venmo']];
+const pickups=O.map((o,i)=>{const d=!!s.packed[i];return{name:o[0],time:o[1],items:o[2],pay:o[3],done:String(d),mark:d?'✓':'',toggle:()=>this.setState({packed:{...s.packed,[i]:!d}}),box:'width:44px;height:44px;flex:none;border-radius:10px;font-size:22px;font-weight:700;cursor:pointer;border:2px solid #2f4a2c;'+(d?'background:#2f4a2c;color:#fff':'background:#fff;color:#2f4a2c')};});
+const R={Laurel:[['Mobile petting zoo','2 h ago','Pearson Elementary asks for a visit in March'],['Event inquiry','Yesterday','Birthday party for 40 at the pavilion, May 9'],['Photography','Yesterday','Family portrait session, early December']],
+Jeremy:[['Semen order','1 h ago','10 straws of Buckeye P60, ship to Ohio'],['Consulting','3 h ago','150 acres, 40 head, wants a grass-finishing plan'],['Guided hunt','Yesterday','2 hunters, whitetail, first week of December'],['Podcast question','2 days ago','How do Devons handle summer heat?']],
+Jill:[['Farm store order','10 min ago','Dana W. reserved pork chops x2 and eggs x2 for 4 pm today'],['Farm store order','1 h ago','Maria G. reserved ribeye x2 and ground beef x3 for 10 am'],['Farm store order','Yesterday','Bulk Special, 25 lb ground beef, pickup Saturday 10 am'],['Dog boarding','30 min ago','Bella (border collie), Dec 20 to 27'],['Chapel','Yesterday','Small wedding, about 30 guests, next October']]};
+const req=(R[s.who]||[]).map(r=>({kind:r[0],ago:r[1],text:r[2]}));
+return {nav,people,who:s.who,pickups,requests:req,noRequests:req.length===0,
+actions:['+ Add an animal','Mark a cut sold out','Post to Instagram','Email the list','Make a story'],
+kpis:[{label:'Pickups today',value:'3',note:'1 packed'},{label:'New requests',value:'9',note:'Across all businesses'},{label:'Store sales this week',value:'$1,284',note:'Up from $1,050 last week'},{label:'In the herd',value:'212',note:'4 rows marked Check'},{label:'Bookings this week',value:'6',note:'Hunts, boarding, events'}],
+bookings:[{when:'Sat 6 am',what:'Guided whitetail hunt',detail:'2 hunters · north woods stand'},{when:'Sat 2 pm',what:'Chapel tour',detail:'Couple looking at fall dates'},{when:'Sun 9 am',what:'Dog boarding check-in',detail:'Max, 3 nights'},{when:'Tue 10 am',what:'Mobile petting zoo',detail:'Remington library story time'}],
+alerts:[{text:'Water check at Sittenham is 4 days overdue',area:'Rentals'},{text:'Ribeye down to 3 packages',area:'Store'},{text:'Truck 2 has a flat tire',area:'Equipment'},{text:'Soil test due on 6 pastures this winter',area:'Soil'}]};
+}
+}
+</script>
+</body>
+</html>

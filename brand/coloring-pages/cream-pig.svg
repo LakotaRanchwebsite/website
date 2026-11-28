@@ -1,0 +1,22 @@
+<svg viewBox="0 0 600 840" xmlns="http://www.w3.org/2000/svg" width="600" height="840"><rect width="600" height="840" fill="#fff"/>
+<!-- body -->
+<path d="M110 470 C100 390 180 340 290 345 C400 350 480 400 470 480 C462 550 410 585 300 585 C190 585 118 545 110 470 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M465 470 C505 455 510 495 490 500 C478 502 478 488 488 485" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- legs -->
+<path d="M165 560 L162 690 Q162 712 184 712 L206 712 Q224 712 222 690 L224 575" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360 575 L360 690 Q360 712 382 712 L404 712 Q422 712 420 690 L420 560" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M162 680 L224 680 M360 680 L420 680" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- head -->
+<path d="M180 300 C170 230 225 180 300 180 C375 180 430 230 420 300 C412 370 365 410 300 410 C235 410 188 370 180 300 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- floppy ears -->
+<path d="M205 225 C160 200 140 230 150 280 C175 270 200 255 215 245 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M395 225 C440 200 460 230 450 280 C425 270 400 255 385 245 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- eyes -->
+<path d="M240 270 Q252 260 264 270" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M336 270 Q348 260 360 270" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- big snout -->
+<ellipse cx="300" cy="335" rx="72" ry="54" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="274" cy="333" rx="12" ry="18" fill="#000"/><ellipse cx="326" cy="333" rx="12" ry="18" fill="#000"/>
+<path d="M265 395 Q300 410 335 395" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- mud spots to color -->
+<ellipse cx="220" cy="500" rx="28" ry="18" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="380" cy="470" rx="22" ry="14" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="320" cy="535" rx="18" ry="12" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- wire fence in front -->
+<path d="M40 150 L40 560 M180 140 L180 600 M560 150 L560 560 M420 140 L420 600 M40 190 Q300 175 560 190 M40 600 Q300 585 560 600" fill="none" stroke="#000" stroke-width="4"/>
+<path d="M30 760 Q300 735 570 760" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="70" cy="790" rx="10" ry="6" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="140" cy="805" rx="7" ry="4" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="470" cy="795" rx="9" ry="5" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="530" cy="812" rx="6" ry="4" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="250" cy="815" rx="6" ry="4" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="380" cy="808" rx="8" ry="5" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/></svg>

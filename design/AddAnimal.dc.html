@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Add an animal</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0}
+a{color:#8b2a1c}a:hover{color:#5e1a10}
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;background:#f6efe2;font-family:'Source Sans 3',sans-serif;color:#2b1a10;display:flex;flex-direction:column;overflow:hidden">
+<header style="background:#2f4a2c;color:#f6ead4;padding:16px 18px 14px;display:flex;align-items:center;gap:12px">
+<button type="button" aria-label="Back" style="width:44px;height:44px;border:0;background:transparent;color:#f6ead4;font-size:24px">&#8592;</button>
+<div style="font-family:Oswald,sans-serif;font-size:22px;font-weight:600">{{title}}</div>
+</header>
+
+<sc-if value="{{editing}}" hint-placeholder-val="{{ true }}">
+<div style="flex:1;overflow-y:auto;padding:14px 18px 18px;display:flex;flex-direction:column;gap:14px">
+<sc-if value="{{noPhoto}}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{takePhoto}}" style="height:170px;border:2px dashed #8b2a1c;border-radius:14px;background:#fff8ec;color:#8b2a1c;font:inherit;font-weight:700;font-size:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;cursor:pointer">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg>
+Take a photo of the animal</button>
+</sc-if>
+<sc-if value="{{hasPhoto}}" hint-placeholder-val="{{ false }}">
+<div style="position:relative">
+<img src="/_blob/e4107b183805a66a7295eb5a4796e78a" alt="Photo of the animal" style="width:100%;height:170px;object-fit:cover;border-radius:14px;display:block">
+<div style="position:absolute;left:10px;bottom:10px;background:#fff8ec;border-radius:10px;padding:8px 10px;font-size:14px;box-shadow:0 1px 4px #0004">Read from photo: <b>tag 26-017, bull</b> · <button type="button" onClick="{{useAi}}" style="border:0;background:none;color:#8b2a1c;font:inherit;font-weight:700;padding:4px;cursor:pointer">Use it</button></div>
+</div>
+</sc-if>
+
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Name <input value="{{name}}" onChange="{{setName}}" placeholder="e.g. Lakotas Rosie" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #cdb38c;border-radius:10px;background:#fff"></label>
+<div style="display:flex;gap:10px">
+<label style="flex:1;display:flex;flex-direction:column;gap:4px;font-weight:600">Tag <input value="{{tag}}" onChange="{{setTag}}" placeholder="26-017" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #cdb38c;border-radius:10px;background:#fff;width:100%;box-sizing:border-box"></label>
+<label style="flex:1;display:flex;flex-direction:column;gap:4px;font-weight:600">Born <input type="date" value="2026-11-26" style="font:inherit;font-weight:400;font-size:16px;padding:10px;border:1px solid #cdb38c;border-radius:10px;background:#fff;width:100%;box-sizing:border-box"></label>
+</div>
+<div style="font-weight:600">Sex</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{sexes}}" as="x" hint-placeholder-count="5"><button type="button" onClick="{{x.pick}}" style="{{x.style}}">{{x.label}}</button></sc-for></div>
+<div style="font-weight:600">Father (sire) <span style="font-weight:400;color:#6d5a45;font-size:14px">· from the registry</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{sires}}" as="x" hint-placeholder-count="5"><button type="button" onClick="{{x.pick}}" style="{{x.style}}">{{x.label}}</button></sc-for></div>
+<div style="font-weight:600">Mother (dam)</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{dams}}" as="x" hint-placeholder-count="3"><button type="button" onClick="{{x.pick}}" style="{{x.style}}">{{x.label}}</button></sc-for></div>
+<div style="background:#e8efe0;border-radius:10px;padding:10px 12px;font-size:15px">Line: <b>{{line}}</b> <span style="color:#4b5a3f">· filled in from the father</span></div>
+<button type="button" onClick="{{save}}" style="margin-top:4px;min-height:52px;border:0;border-radius:12px;background:#8b2a1c;color:#fff;font:inherit;font-weight:700;font-size:18px;cursor:pointer">Save to herd</button>
+</div>
+</sc-if>
+
+<sc-if value="{{saved}}" hint-placeholder-val="{{ false }}">
+<div style="flex:1;padding:24px 18px;display:flex;flex-direction:column;gap:14px">
+<div style="width:64px;height:64px;border-radius:50%;background:#2f4a2c;color:#fff;font-size:34px;display:flex;align-items:center;justify-content:center">&#10003;</div>
+<div style="font-family:Oswald,sans-serif;font-size:28px;font-weight:600">Added to the Herd Registry</div>
+<div style="background:#fff8ec;border:1px solid #cdb38c;border-radius:12px;padding:14px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px">
+<span style="color:#6d5a45">Name</span><b>{{shownName}}</b>
+<span style="color:#6d5a45">Tag</span><b>{{shownTag}}</b>
+<span style="color:#6d5a45">Sex</span><b>{{sex}}</b>
+<span style="color:#6d5a45">Sire</span><b>{{sire}}</b>
+<span style="color:#6d5a45">Dam</span><b>{{dam}}</b>
+<span style="color:#6d5a45">Line</span><b>{{line}}</b>
+<span style="color:#6d5a45">Status</span><b>In herd</b>
+</div>
+<p style="margin:0;font-size:15px;color:#4b3a2a">It now shows in the family tree on the website. Mark it "For sale" any time to list it.</p>
+<button type="button" onClick="{{again}}" style="min-height:52px;border:0;border-radius:12px;background:#2f4a2c;color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer">Add another animal</button>
+<button type="button" style="min-height:48px;border:2px solid #8b2a1c;border-radius:12px;background:transparent;color:#8b2a1c;font:inherit;font-weight:700;font-size:16px">Share on Instagram</button>
+</div>
+</sc-if>
+<p style="margin:0;padding:8px 18px 12px;font-size:12px;color:#6d5a45;text-align:center">Mock-up: sample animal and tag; nothing is saved yet.</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+constructor(p){super(p);this.state={photo:false,saved:false,name:'',tag:'',sex:'Calf',sire:'Lakotas Buckeye P60',dam:'Lakotas 29K of Trailblazer'};}
+renderVals(){
+const s=this.state;
+const pill=on=>'font:inherit;font-weight:700;font-size:15px;padding:10px 14px;min-height:44px;border-radius:99px;cursor:pointer;border:2px solid #2f4a2c;'+(on?'background:#2f4a2c;color:#fff':'background:#fff;color:#2f4a2c');
+const LINE={'Lakotas Buckeye P60':'Buckeye','King Henry':'(add his line)','Lakotas H48':'Noyl Boy','Lakotas Mike T140':'Trailblazer','Crooked Tree N10':'Bayou','Bel Mur Clay B13':'Imported'};
+const opts=(list,key)=>list.map(v=>({label:v,style:pill(s[key]===v),pick:()=>this.setState({[key]:v})}));
+return {title:s.saved?'Saved':'Add an animal',editing:!s.saved,saved:s.saved,noPhoto:!s.photo,hasPhoto:s.photo,
+name:s.name,tag:s.tag,setName:e=>this.setState({name:e.target.value}),setTag:e=>this.setState({tag:e.target.value}),
+takePhoto:()=>this.setState({photo:true}),useAi:()=>this.setState({tag:'26-017',sex:'Bull'}),
+sexes:opts(['Calf','Heifer','Bull','Cow','Steer'],'sex'),
+sires:opts(Object.keys(LINE),'sire'),
+dams:opts(['Lakotas 29K of Trailblazer','Lakotas Bayou Girl H12','Lakotas First Lady U2'],'dam'),
+line:LINE[s.sire],sex:s.sex,sire:s.sire,dam:s.dam,shownName:s.name||'(no name yet)',shownTag:s.tag||'(no tag yet)',
+save:()=>this.setState({saved:true}),again:()=>this.setState({saved:false,photo:false,name:'',tag:''})};
+}
+}
+</script>
+</body>
+</html>

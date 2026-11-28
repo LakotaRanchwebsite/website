@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Who's Hungry? Feed the petting zoo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#1d1a2b}
+@keyframes wiggle{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@keyframes yum{0%{transform:translate(-50%,0);opacity:1}100%{transform:translate(-50%,-40px);opacity:0}}
+@keyframes popA{0%{transform:translateY(0)}40%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+@keyframes popB{0%{transform:translateY(0)}40%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes kern{0%{transform:translateY(0);opacity:1}100%{transform:translateY(26px);opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+.hungry .tok{animation:wiggle .5s steps(2) infinite}
+.yum{animation:yum 1.1s steps(6) forwards}
+.popA{animation:popA .35s steps(3)}.popB{animation:popB .35s steps(3)}
+.bob{animation:bob 1.2s steps(2) infinite}
+.kern{animation:kern .6s steps(4) forwards}}
+.px{image-rendering:pixelated}
+.btn8{font-family:'Press Start 2P',monospace;cursor:pointer;box-shadow:4px 4px 0 #000;border:4px solid #000}
+.btn8:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #000}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Oswald:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap">
+</helmet>
+<div style="font-family:'VT323',monospace;font-size:22px;color:#f4ecd8;background:#1d1a2b;min-height:100vh">
+<div style="font-family:'Source Sans 3',sans-serif;font-size:16px"><header style="background:#2a1513;color:#f3ead7;padding:12px 4vw;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#f3ead7">
+<img src="/_blob/e3095547131e04eee134972171d56186" alt="Lakota Ranch logo" style="width:64px;height:48px;object-fit:cover;border-radius:4px;display:block">
+<span style="font-family:Rye,serif;font-size:24px">Lakota Ranch</span></a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:6px 22px;font-family:Oswald,sans-serif;font-size:16px;letter-spacing:.02em"><a href="Cattle.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Cattle &amp; Genetics</a><a href="Consulting.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Farm Health</a><a href="Main.dc.html#heritage" style="color:#f3ead7;text-decoration:none;padding:10px 0">Heritage</a><a href="Visit.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Visit Lakota</a><a href="Store.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Farm Store</a><a href="Main.dc.html#community" style="color:#f3ead7;text-decoration:none;padding:10px 0">Podcast</a></nav>
+<a href="Cattle.dc.html" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;min-height:44px;box-sizing:border-box">Shop genetics</a>
+</header></div>
+
+<div style="max-width:1160px;margin:0 auto;padding:20px 4vw 40px;display:flex;flex-direction:column;gap:16px">
+
+<div style="display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between">
+<h1 style="margin:0;font-family:'Press Start 2P',monospace;font-weight:400;font-size:clamp(18px,3vw,28px);color:#ffd35c;text-shadow:3px 3px 0 #8b2a1c">WHO'S HUNGRY?</h1>
+<div role="status" style="font-family:'Press Start 2P',monospace;font-size:12px;display:flex;gap:18px;flex-wrap:wrap"><span>MEALS: <span style="color:#7fd36b">{{meals}}</span></span><span>RIBBONS: <span style="color:#ffd35c">{{ribbons}}</span></span></div>
+</div>
+
+<!-- NARRATOR -->
+<section aria-label="Your guides" style="display:flex;align-items:flex-end;gap:12px;background:#2c2840;border:4px solid #f4ecd8;box-shadow:6px 6px 0 #000;padding:12px 16px">
+<img src="{{guideImg}}" alt="{{guideName}}" class="px {{pop}}" style="width:84px;height:auto;flex:none;display:block">
+<div style="flex:1;display:flex;flex-direction:column;gap:4px">
+<span style="font-family:'Press Start 2P',monospace;font-size:10px;color:{{guideColor}}">{{guideName}}</span>
+<div role="status" aria-live="polite" style="position:relative;background:{{tipBg}};color:#1d1a2b;border:4px solid #000;padding:10px 14px;font-size:26px;line-height:1.05">{{tip}}</div>
+</div>
+</section>
+
+<!-- INTRO / HOW TO PLAY -->
+<sc-if value="{{intro}}" hint-placeholder-val="{{ true }}">
+<section aria-label="How to play" style="position:relative;border:4px solid #ffd35c;box-shadow:6px 6px 0 #000;overflow:hidden;background:#000">
+<sc-if value="{{introPhoto}}" hint-placeholder-val="{{ true }}"><img src="{{introImg}}" alt="{{introAlt}}" style="width:100%;height:clamp(260px,46vw,460px);object-fit:{{introFit}};display:block;background:#2c2840"></sc-if><sc-if value="{{introArt}}" hint-placeholder-val="{{ false }}"><div role="img" aria-label="{{introAlt}}" style="height:clamp(260px,46vw,460px);background:#4d8c3a;display:flex;align-items:center;justify-content:center;gap:24px;font-size:clamp(70px,12vw,130px)">{{introEmoji}}</div></sc-if>
+<div style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,#000c 45%);padding:40px 18px 16px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:'Press Start 2P',monospace;font-size:11px;color:#ffd35c">HOW TO PLAY · {{stepNum}} OF {{stepTotal}}</span><span style="font-size:clamp(28px,4vw,40px);line-height:1;color:#fff">{{introTitle}}</span></div>
+<div style="display:flex;gap:10px">
+<button type="button" class="btn8" onClick="{{skip}}" style="min-height:52px;padding:0 14px;background:#2c2840;color:#f4ecd8;font-size:10px">SKIP</button>
+<button type="button" class="btn8" onClick="{{next}}" style="min-height:52px;padding:0 18px;background:#ffd35c;color:#1d1a2b;font-size:12px">{{nextLabel}}</button>
+</div></div>
+</section>
+</sc-if>
+
+<!-- GAME -->
+<sc-if value="{{playing}}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start">
+
+<section aria-label="Make the feed" style="flex:1 1 320px;background:#2c2840;border:4px solid #f4ecd8;box-shadow:6px 6px 0 #000;padding:14px;display:flex;flex-direction:column;gap:12px">
+<h2 style="margin:0;font-family:'Press Start 2P',monospace;font-weight:400;font-size:12px;color:#ffd35c">1. CORN CRIB</h2>
+<button type="button" class="btn8" onClick="{{grab}}" aria-disabled="{{grabOff}}" style="display:flex;align-items:center;gap:12px;padding:10px 14px;min-height:64px;background:{{grabBg}};color:#1d1a2b;font-size:11px;text-align:left"><span style="font-size:40px;line-height:1">&#127805;</span>GRAB AN EAR</button>
+
+<h2 style="margin:0;font-family:'Press Start 2P',monospace;font-weight:400;font-size:12px;color:#ffd35c">2. SHELL IT</h2>
+<button type="button" class="btn8" onClick="{{shell}}" aria-disabled="{{shellOff}}" aria-label="Shell the corn. {{kLeft}} rows left" style="position:relative;display:flex;align-items:center;gap:12px;padding:10px 14px;min-height:72px;background:{{shellBg}};color:#1d1a2b;font-size:11px;text-align:left;overflow:hidden">
+<span style="display:flex;gap:3px;align-items:center;background:#7a5a2a;border:3px solid #000;padding:4px 6px;border-radius:14px">
+<sc-for list="{{kRows}}" as="k" hint-placeholder-count="4"><span style="width:14px;height:22px;background:{{k}};border:2px solid #000;border-radius:5px"></span></sc-for>
+</span>
+<span>{{shellLabel}}</span>
+<sc-if value="{{kPop}}" hint-placeholder-val="{{ false }}"><span class="kern" style="position:absolute;left:40px;top:18px;font-size:20px">&#128993;&#128993;</span></sc-if>
+</button>
+
+<h2 style="margin:0;font-family:'Press Start 2P',monospace;font-weight:400;font-size:12px;color:#ffd35c">3. THE OLD RED GRINDER</h2>
+<button type="button" class="btn8" onClick="{{crank}}" aria-disabled="{{grindOff}}" aria-label="Crank the grinder. {{gLeft}} turns left" style="position:relative;padding:0;background:#000;overflow:hidden;min-height:180px;opacity:{{grindOp}}">
+<img src="/_blob/3c5ca322abbe1af8662bd33cc7ab10c3" alt="The red hand-crank corn grinder on the petting zoo fence" style="width:100%;height:200px;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;right:14px;top:14px;width:64px;height:64px;border:4px solid #000;border-radius:50%;background:#ffd35c;display:flex;align-items:center;justify-content:center;font-size:38px;color:#8b2a1c;transform:rotate({{angle}}deg);transition:transform .35s steps(4)">&#10227;</span>
+<span style="position:absolute;left:0;right:0;bottom:0;background:#000c;color:#f4ecd8;font-size:11px;padding:8px 10px;text-align:left">{{grindLabel}}</span>
+</button>
+<div aria-hidden="true" style="display:flex;gap:3px;height:16px;border:3px solid #000;background:#000"><sc-for list="{{gBar}}" as="g" hint-placeholder-count="4"><span style="flex:1;background:{{g}}"></span></sc-for></div>
+
+<div style="display:flex;align-items:center;gap:10px;background:#1d1a2b;border:3px solid #6b6480;padding:8px 12px;min-height:56px">
+<span style="font-family:'Press Start 2P',monospace;font-size:9px;color:#b7afc9">IN YOUR HANDS:</span><span style="font-size:36px;line-height:1">{{handIcon}}</span><span style="font-size:24px">{{handName}}</span>
+</div>
+
+<h2 style="margin:4px 0 0;font-family:'Press Start 2P',monospace;font-weight:400;font-size:12px;color:#7fd36b">ZOO-BER EATS BUCKET</h2>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<button type="button" class="btn8" onClick="{{grabScrap}}" style="flex:1 1 140px;min-height:56px;background:#7fd36b;color:#1d1a2b;font-size:10px">&#129699; GRAB A SCRAP</button>
+<button type="button" class="btn8" onClick="{{trash}}" style="flex:1 1 140px;min-height:56px;background:#ff8a73;color:#1d1a2b;font-size:10px">&#128465; TOSS IT</button>
+</div>
+</section>
+
+<section aria-label="The petting zoo" style="flex:2 1 520px;display:flex;flex-direction:column;gap:10px">
+<div style="position:relative;border:4px solid #f4ecd8;box-shadow:6px 6px 0 #000;overflow:hidden;aspect-ratio:4/3;background:#4d8c3a">
+<img src="/_blob/cf51a2f9adaebc835bcdbbcab5f8f8b2" alt="The Lakota petting zoo pens beside the gravel drive" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.1) brightness(.85)">
+<span style="position:absolute;left:10px;top:10px;font-family:'Press Start 2P',monospace;font-size:10px;background:#000b;color:#ffd35c;padding:6px 8px">LAKOTA PETTING ZOO</span>
+<sc-for list="{{animals}}" as="an" hint-placeholder-count="4">
+<button type="button" onClick="{{an.feed}}" class="{{an.cls}}" aria-label="{{an.aria}}" style="position:absolute;left:{{an.x}}%;top:{{an.y}}%;transform:translate(-50%,-50%);width:clamp(84px,20%,140px);padding:0;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;font-family:'VT323',monospace">
+<span style="font-family:'Press Start 2P',monospace;font-size:8px;background:{{an.moodColor}};color:#fff;border:2px solid #000;padding:3px 5px">{{an.mood}}</span>
+<img class="tok" src="{{an.img}}" alt="" style="width:100%;aspect-ratio:1;object-fit:cover;object-position:center 30%;border:4px solid {{an.ring}};border-radius:50%;box-shadow:3px 3px 0 #000;display:block;background:#f4ecd8">
+<span style="font-size:20px;line-height:1;background:#f4ecd8;color:#1d1a2b;border:2px solid #000;padding:1px 6px">{{an.name}}</span>
+<span aria-hidden="true" style="display:flex;gap:2px;width:90%;height:10px;border:2px solid #000;background:#000"><sc-for list="{{an.bar}}" as="b" hint-placeholder-count="5"><span style="flex:1;background:{{b}}"></span></sc-for></span>
+<sc-if value="{{an.justAte}}" hint-placeholder-val="{{ false }}"><span class="yum" style="position:absolute;top:20%;left:50%;font-family:'Press Start 2P',monospace;font-size:12px;color:#fff;background:#8b2a1c;border:2px solid #000;padding:4px 6px">{{an.yumText}}</span></sc-if>
+</button>
+</sc-for>
+<button type="button" onClick="{{patGrace}}" aria-label="Grace the Great Pyrenees guard dog. Tap to say hi." style="position:absolute;left:3%;bottom:3%;width:clamp(64px,13%,100px);padding:0;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;font-family:'VT323',monospace">
+<img class="bob" src="/_blob/6806abdaa3cebed8e70b32e107e5a38c" alt="" style="width:100%;aspect-ratio:3/4;object-fit:cover;border:3px solid #000;box-shadow:3px 3px 0 #000;display:block">
+<span style="font-size:18px;background:#f4ecd8;color:#1d1a2b;border:2px solid #000;padding:0 5px">GRACE {{hearts}}</span>
+</button>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:stretch">
+<img src="/_blob/ab296ace9611af1e6f15086ca425cd82" alt="The red Lakota Farm Store" style="width:150px;height:96px;object-fit:cover;border:3px solid #f4ecd8;flex:none">
+<p style="flex:1 1 240px;margin:0;border:3px dashed #7fd36b;padding:8px 12px;font-size:21px;line-height:1.1"><b style="font-family:'Press Start 2P',monospace;font-size:9px;color:#7fd36b">FARM FACT:</b> {{fact}}</p>
+</div>
+<button type="button" onClick="{{replay}}" style="align-self:flex-start;background:none;border:0;color:#b7afc9;font-family:'Press Start 2P',monospace;font-size:9px;cursor:pointer;padding:8px 0;text-decoration:underline">WATCH HOW TO PLAY AGAIN</button>
+</section>
+</div>
+</sc-if>
+
+<a href="Junior.dc.html" style="font-family:'Press Start 2P',monospace;font-size:10px;color:#ffd35c;text-decoration:none;padding:8px 0">&lt; BACK TO JUNIOR RANCHERS</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1300}}'>
+class Component extends DCLogic {
+constructor(p){super(p);
+const B='/_blob/';
+this.IMG={j:'/_blob/92c7a25cdfe4c0a360f2f3f11e556818',l:'/_blob/73ea3f1f00a4208be5a0377c1078b10b',lw:'/_blob/087d55081b711b86138142a8c0280083',jd:'/_blob/5d83eee992a8447aa01c49e13bfdd496',store:'/_blob/ab296ace9611af1e6f15086ca425cd82',zoo:'/_blob/cf51a2f9adaebc835bcdbbcab5f8f8b2',grind:'/_blob/3c5ca322abbe1af8662bd33cc7ab10c3',grace:'/_blob/6806abdaa3cebed8e70b32e107e5a38c'};
+// id, name, photo, x%, y%, hunger speed, eats
+this.A=[['horse','Mini horse','/_blob/78666406796c2a03792f7f512a39cb98',20,40,5,'corn,veg'],['donkey','Donkey','/_blob/b775fb3cb0b47d6f4d12d416d4cce91b',45,30,4,'corn,veg'],['fuzzy','Fuzzy pig','/_blob/175de1f45796b8942c03f2e6968a3dbe',66,62,7,'corn,veg,scrap'],['cream','Cream pig','/_blob/267e13a4a67e8a018f98650a35851109',86,34,6,'corn,veg,scrap']];
+// icon, name, kind: veg (horse, donkey, pigs) | scrap (pigs only) | bad (nobody)
+this.SCRAPS=[['🥕','Carrot tops','veg'],['🍎','Apple core','veg'],['🎃','Soft pumpkin','scrap'],['🥬','Lettuce leaves','scrap'],['🍈','Melon rind','scrap'],['🍞','Bread crust','scrap'],['🥓','Leftover bacon','bad'],['🍗','Chicken bone','bad'],['🍬','Candy','bad']];
+this.STEPS=[
+['l','store','Howdy, Junior Rancher! I\'m Laurel. Welcome to the Lakota Farm Store!','Welcome to Lakota Ranch','cover','The red Lakota Farm Store'],
+['j','zoo','And I\'m Jeremy. The petting zoo animals are getting hungry. Let\'s make them some corn feed!','The petting zoo is hungry','cover','The Lakota petting zoo pens'],
+['l','corn','Step 1: Grab an ear of corn from the corn crib.','1. Grab an ear of corn','contain','An ear of corn'],
+['j','corn','Step 2: Tap SHELL IT to knock the kernels off the cob. Four taps does it.','2. Shell the corn','contain','An ear of corn'],
+['l','grind','Step 3: Crank the old red grinder on the fence. Keep your fingers clear of the crank!','3. Crank the grinder','contain','The red corn grinder on the fence'],
+['j','zoo','Step 4: Watch the hunger meters. Tap the HUNGRY animal to give them the feed.','4. Feed the hungriest animal','cover','The Lakota petting zoo pens'],
+['l','store','Neighbors bring scraps for Zoo-ber Eats. Fruit and veggies are okay, but never meat or candy for the pigs!','Zoo-ber Eats scraps','cover','The red Lakota Farm Store'],
+['j','grace','That\'s Grace, our Great Pyrenees. She guards the animals and she\'s very people friendly. Ready? Let\'s go!','Meet Grace, our guard dog','contain','The sign for Grace the Great Pyrenees guard dog']];
+this.state={intro:true,step:0,hunger:{horse:55,donkey:35,fuzzy:80,cream:60},hand:null,taps:0,angle:0,meals:0,ate:null,pats:0,who:'l',pop:'popA',tip:this.STEPS[0][2],tipBg:'#f4ecd8',fact:0,party:false};}
+componentDidMount(){this.timer=setInterval(()=>{if(this.state.intro)return;const h={...this.state.hunger};this.A.forEach(a=>{h[a[0]]=Math.min(100,h[a[0]]+a[5]*0.5);});this.setState({hunger:h});},1500);}
+componentWillUnmount(){clearInterval(this.timer);clearTimeout(this.yt);clearTimeout(this.pt);}
+say(tip,bg,who){this.setState({tip,tipBg:bg||'#f4ecd8',who:who||(this.state.who==='j'?'l':'j'),pop:this.state.pop==='popA'?'popB':'popA'});}
+renderVals(){
+const s=this.state,I=this.IMG,h=s.hand;
+const F=['Pigs can eat fruit and veggie scraps, but never meat. Meat scraps can make pigs very sick.','Donkeys can hear another donkey bray from miles away.','Miniature horses grow a thick, fluffy coat to stay warm in winter.','Great Pyrenees dogs were bred to guard sheep and goats in the mountains.','A pig\'s snout is strong enough to dig up roots in the ground.','The corn grinder cracks corn so it\'s easier for animals to eat.','Pigs are one of the smartest animals on the farm.'];
+// intro
+const st=this.STEPS[s.step],last=s.step===this.STEPS.length-1;
+const start=()=>{this.setState({intro:false});this.say('The fuzzy pig looks hungry! Grab an ear of corn from the crib.','#ffd35c','l');};
+const next=()=>{if(last){start();return;}const n=s.step+1,t=this.STEPS[n];this.setState({step:n,who:t[0],tip:t[2],tipBg:'#f4ecd8',pop:s.pop==='popA'?'popB':'popA'});};
+const replay=()=>{const t=this.STEPS[0];this.setState({intro:true,step:0,who:t[0],tip:t[2],tipBg:'#f4ecd8'});};
+// feed making
+const grab=()=>{if(h){this.say('Your hands are full! Use what you have first.');return;}this.setState({hand:'ear',taps:0});this.say('Got an ear of corn! Now tap SHELL IT to knock the kernels off.','#f4ecd8','j');};
+const shell=()=>{if(h!=='ear'){this.say(h?'Your hands are full!':'Grab an ear of corn first.');return;}const t=s.taps+1;if(t>=4){this.setState({hand:'kernels',taps:0});this.say('All shelled! Now crank the old red grinder.','#f4ecd8','l');}else{this.setState({taps:t});clearTimeout(this.pt);this.pt=setTimeout(()=>this.setState({taps:this.state.taps}),600);this.say('Pop, pop! Keep going: '+(4-t)+' more.');}};
+const crank=()=>{if(h!=='kernels'){this.say(h==='ear'?'Shell the corn first, then grind it.':'The grinder needs shelled corn. Start at the corn crib!');return;}const t=s.taps+1,a=s.angle+90;if(t>=4){this.setState({hand:'feed',taps:0,angle:a});this.say('Fresh cracked corn! Tap a HUNGRY animal in the petting zoo.','#7fd36b','j');}else{this.setState({taps:t,angle:a});this.say('Crank, crank... '+(4-t)+' more turns!');}};
+const HAND={ear:['🌽','An ear of corn'],kernels:['🟡','Corn kernels'],feed:['🥣','A scoop of corn feed']};
+let handIcon='·',handName='Nothing yet';if(h&&HAND[h]){handIcon=HAND[h][0];handName=HAND[h][1];}if(h&&h.scrap){handIcon=h.scrap[0];handName=h.scrap[1];}
+const grabScrap=()=>{if(h){this.say('Your hands are full! Use what you have first.');return;}const sc=this.SCRAPS[Math.floor(Math.random()*this.SCRAPS.length)];this.setState({hand:{scrap:sc}});this.say('From the Zoo-ber Eats bucket: '+sc[1].toLowerCase()+'. Who can eat it? Or toss it?','#f4ecd8','l');};
+const trash=()=>{if(!h){this.say('Your hands are empty.');return;}if(!h.scrap){this.say('Don\'t toss good corn! Feed it to a hungry animal.','#ff8a73');return;}const bad=h.scrap[2]==='bad';this.setState({hand:null});this.say(bad?'Good thinking! '+h.scrap[1]+' is not animal food.':'Oops, that was good food! The pigs would have loved it.',bad?'#7fd36b':'#ffd35c');};
+const patGrace=()=>{const p=s.pats+1;this.setState({pats:p});if(h&&(h==='feed'||h.scrap))this.say('Grace is on duty! She eats her own dog food, not corn. But she loves a pat!','#f4ecd8','j');else this.say(['Woof! Grace says thanks for the pat.','Grace keeps the foxes away from the animals.','Good girl, Grace!'][p%3],'#f4ecd8','l');};
+// animals
+const animals=this.A.map(a=>{const id=a[0],nm=a[1],hg=Math.round(s.hunger[id]),lvl=Math.ceil(hg/20);
+const mood=hg>=70?'HUNGRY!':hg>=40?'PECKISH':'FULL',col=hg>=70?'#c8372a':hg>=40?'#a06a00':'#2f8a2b';
+const feed=()=>{
+ if(!h){this.say(hg>=70?'The '+nm.toLowerCase()+' is hungry! Make some corn feed first.':'The '+nm.toLowerCase()+' says hi! Make some feed first.');return;}
+ if(h==='ear'||h==='kernels'){this.say('Almost! '+(h==='ear'?'Shell':'Grind')+' the corn first.');return;}
+ if(h.scrap){const k=h.scrap[2];
+  if(k==='bad'){this.setState({hand:null});this.say('Whoa! No '+h.scrap[1].toLowerCase()+' for the '+nm.toLowerCase()+'. That can make animals sick. Into the trash it goes!','#ff8a73','j');return;}
+  if(a[6].split(',').indexOf(k)<0){this.say('The '+nm.toLowerCase()+' would rather have corn or carrots. Try a pig!');return;}}
+ if(hg<40){this.say('The '+nm.toLowerCase()+' is full. Who else is hungry?');return;}
+ const meals=s.meals+1,party=meals%5===0;clearTimeout(this.yt);this.yt=setTimeout(()=>this.setState({ate:null,party:false}),party?2600:1100);
+ this.setState({hunger:{...s.hunger,[id]:Math.max(0,hg-65)},hand:null,meals,ate:id,party,fact:(s.fact+1)%F.length});
+ if(party)this.say('BLUE RIBBON! You fed '+meals+' meals. You\'re a real Lakota rancher!','#ffd35c',meals%10===0?'j':'l');
+ else this.say('Yum! The '+nm.toLowerCase()+' loved it. Who\'s hungry next?','#7fd36b');};
+return {name:nm,img:a[2],x:a[3],y:a[4],mood,moodColor:col,ring:hg>=70?'#c8372a':'#f4ecd8',cls:hg>=70?'hungry':'',aria:nm+', '+mood.toLowerCase()+'. Tap to feed.',bar:[0,1,2,3,4].map(k=>k<lvl?(hg>=70?'#c8372a':hg>=40?'#ffd35c':'#7fd36b'):'#4a4456'),justAte:s.ate===id,yumText:id==='fuzzy'||id==='cream'?'OINK!':'YUM!',feed};});
+const on=(x)=>x?'#ffd35c':'#4a4456';
+const kLeft=h==='ear'?4-s.taps:(h==='kernels'||h==='feed')?0:4;
+const gLeft=h==='kernels'?4-s.taps:4;
+const guide=s.party?(s.who==='j'?I.jd:I.lw):(s.who==='j'?I.j:I.l);
+return {intro:s.intro,playing:!s.intro,
+ guideImg:guide,guideName:s.who==='j'?'FARMER JEREMY':'LAUREL',guideColor:s.who==='j'?'#ffd35c':'#7fd36b',pop:s.pop,tip:s.tip,tipBg:s.tipBg,
+ introImg:I[st[1]]||'',introPhoto:st[1]!=='corn',introArt:st[1]==='corn',introEmoji:s.step===2?'🌽':'🌽 ➜ 🟡',introAlt:st[5],introFit:st[4],introTitle:st[3],stepNum:s.step+1,stepTotal:this.STEPS.length,nextLabel:last?"LET'S FEED!":'NEXT >',next,skip:start,replay,
+ grab,grabOff:h?'true':'false',grabBg:on(!h),
+ shell,shellOff:h==='ear'?'false':'true',shellBg:on(h==='ear'),shellLabel:h==='ear'?'TAP '+(4-s.taps)+' MORE':kLeft===0?'SHELLED!':'SHELL IT',kRows:[0,1,2,3].map(i=>i<kLeft?'#ffd35c':'#c9a36a'),kLeft,kPop:h==='ear'&&s.taps>0,
+ crank,grindOff:h==='kernels'?'false':'true',grindOp:h==='kernels'?1:.75,angle:s.angle,gLeft,grindLabel:h==='kernels'?'TAP TO CRANK · '+(4-s.taps)+' MORE':h==='feed'?'FRESH FEED READY!':'NEEDS SHELLED CORN',gBar:[0,1,2,3].map(i=>(h==='feed'||(h==='kernels'&&i<s.taps))?'#ffd35c':'#4a4456'),
+ handIcon,handName,grabScrap,trash,animals,patGrace,hearts:'♥'.repeat(Math.min(3,s.pats)),
+ meals:s.meals,ribbons:Math.floor(s.meals/5),fact:F[s.fact]};
+}
+}
+</script>
+</body>
+</html>

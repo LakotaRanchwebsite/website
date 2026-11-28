@@ -1,0 +1,26 @@
+LAKOTA RANCH ON SQUARESPACE - QUICK STEPS
+
+You need a Squarespace plan that allows JavaScript in Code Blocks (Core or higher).
+
+Make these 8 pages. Use these EXACT page URLs (Page Settings > General > URL Slug)
+so the menu buttons link to each other:
+
+  File                     URL slug
+  1-home.html              lakota
+  2-cattle.html            lakota-cattle
+  3-sire.html              lakota-sire
+  4-farm-store.html        lakota-farm-store
+  5-consulting.html        lakota-consulting
+  6-junior-ranchers.html   lakota-junior-ranchers
+  7-visit.html             lakota-visit
+  8-graze-it.html          lakota-graze-it
+
+For each page:
+  1. Add a blank page with the slug above.
+  2. Add a blank section. Set the section's top and bottom padding to the smallest size.
+  3. Add a Code Block. Leave it in HTML mode. Turn "Display source code" OFF.
+  4. Open the matching file, select all, copy, and paste it into the Code Block.
+  5. Save. The page shows the Lakota menu, so the Squarespace header and footer hide on these pages.
+
+Tip: The editor may show a gray box. Preview or view the live page to see it.
+Tip: To keep it private while Jeremy reviews it, put a page password on each page.

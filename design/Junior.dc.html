@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Junior Ranchers</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Oswald:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#ecd59c}
+a{color:#7a2329}a:hover{color:#561a1e}
+.jr-wavers{flex:0 1 360px;display:flex;justify-content:center;align-items:flex-end;gap:4px;margin:0 auto}
+.jr-wavers img{display:block;height:clamp(150px,22vw,250px);width:auto;image-rendering:pixelated}
+.jr-laurel{position:relative}
+.jr-laurel .f2{position:absolute;left:0;bottom:0;opacity:0}
+@media (max-width:760px){.jr-wavers{order:-1}}
+@media (prefers-reduced-motion:no-preference){
+.jr-jeremy{transform-origin:50% 100%;animation:jrRock 1.4s ease-in-out infinite}
+.jr-laurel .f2{animation:jrWave .8s steps(1) infinite}
+}
+@keyframes jrRock{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes jrWave{0%{opacity:0}50%{opacity:1}}
+</style>
+</helmet>
+<div style="font-family:'Source Sans 3',sans-serif;color:#2a1513;background:#fffaf1;min-height:100vh">
+<header style="background:#2a1513;color:#f3ead7;padding:12px 4vw;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#f3ead7">
+<img src="/_blob/e3095547131e04eee134972171d56186" alt="Lakota Ranch logo" style="width:64px;height:48px;object-fit:cover;border-radius:4px;display:block">
+<span style="font-family:Rye,serif;font-size:24px">Lakota Ranch</span></a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:6px 22px;font-family:Oswald,sans-serif;font-size:16px;letter-spacing:.02em"><a href="Cattle.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Cattle &amp; Genetics</a><a href="Consulting.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Farm Health</a><a href="Main.dc.html#heritage" style="color:#f3ead7;text-decoration:none;padding:10px 0">Heritage</a><a href="Visit.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Visit Lakota</a><a href="Store.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Farm Store</a><a href="Main.dc.html#community" style="color:#f3ead7;text-decoration:none;padding:10px 0">Podcast</a></nav>
+<a href="Cattle.dc.html" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;min-height:44px;box-sizing:border-box">Shop genetics</a>
+</header>
+
+<section style="background:#ecd59c;padding:clamp(32px,5vw,64px) 4vw">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-family:Oswald,sans-serif;font-size:17px;color:#6a1f24">For kids, families, schools and groups</p>
+<h1 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(40px,6vw,64px);line-height:1.02">Junior Ranchers</h1>
+<p style="margin:0;font-size:19px;max-width:32em">Meet our animals, color your favorite critter and play rancher. The petting zoo is free and open every day, sunup to sundown.</p>
+<nav aria-label="On this page" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px">
+<a href="#zoo" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 16px;border-radius:99px">Who's Who</a>
+<a href="Game.dc.html" style="background:#2a1513;color:#fff;text-decoration:none;font-weight:700;padding:12px 16px;border-radius:99px">Play Graze It!</a>
+<a href="#zuber" style="background:#5d7356;color:#fff;text-decoration:none;font-weight:700;padding:12px 16px;border-radius:99px">Zoo-ber Eats</a>
+<a href="#visit" style="background:#fffaf1;color:#2a1513;text-decoration:none;font-weight:700;padding:12px 16px;border-radius:99px">Educational visits</a>
+</nav>
+</div>
+<div class="jr-wavers" role="img" aria-label="Jeremy and Laurel waving hello">
+<img class="jr-jeremy" src="/_blob/5d83eee992a8447aa01c49e13bfdd496" alt="">
+<div class="jr-laurel"><img src="/_blob/087d55081b711b86138142a8c0280083" alt=""><img class="f2" src="/_blob/560c7643d785428ab05f7d03e4ef5a24" alt=""></div>
+</div>
+</div>
+</section>
+
+<section id="zoo" style="padding:clamp(36px,5vw,64px) 4vw">
+<div style="max-width:1240px;margin:0 auto">
+<h2 style="margin:0 0 4px;font-family:Rye,serif;font-weight:400;font-size:clamp(30px,4vw,42px);color:#7a2329">Who's Who in the Petting Zoo</h2>
+<p style="margin:0 0 20px;font-size:17px;color:#5b4237">Tap an animal to meet them, then print their coloring page.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px">
+<sc-for list="{{animals}}" as="a" hint-placeholder-count="6">
+<div style="background:#fff;border:2px solid #e6d6b4;border-radius:16px;overflow:hidden;display:flex;flex-direction:column">
+<sc-if value="{{a.hasImg}}" hint-placeholder-val="{{ true }}"><img src="{{a.img}}" alt="{{a.alt}}" style="width:100%;height:240px;object-fit:cover;object-position:center 35%;display:block;background:{{a.bg}}"></sc-if>
+<sc-if value="{{a.noImg}}" hint-placeholder-val="{{ false }}"><div style="height:140px;background:{{a.bg}};display:flex;align-items:center;justify-content:center;color:#fffaf1;font-family:Oswald,sans-serif;font-size:15px">Photo coming soon</div></sc-if>
+<div style="padding:14px;display:flex;flex-direction:column;gap:6px;flex:1">
+<div style="font-family:Oswald,sans-serif;font-weight:600;font-size:22px">{{a.name}}</div>
+<div style="font-size:14px;color:#6a1f24;font-weight:700">{{a.kind}}</div>
+<div style="font-size:15px"><b>Fun fact:</b> {{a.fact}}</div>
+<div style="font-size:15px"><b>Favorite snack:</b> {{a.snack}}</div>
+<button type="button" onClick="{{a.color}}" style="margin-top:auto;min-height:44px;border:2px solid #3e5546;border-radius:10px;background:#fff;color:#3e5546;font:inherit;font-weight:700;font-size:15px;cursor:pointer">{{a.colorLabel}}</button>
+</div>
+</div>
+</sc-for>
+</div>
+<p style="margin:12px 0 0;font-size:13px;color:#6a5546">Sample cards. Names, photos and facts come from Laurel; each coloring page is drawn from the animal's photo.</p>
+</div>
+</section>
+
+<section aria-label="Games" style="background:#2a1513;color:#f3ead7;padding:clamp(32px,4vw,56px) 4vw">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:20px"><div style="flex:1 1 380px;border:3px solid #e2c78e;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px"><h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:32px;color:#e2c78e">Graze It!</h2><p style="margin:0;font-size:17px">Move the herd to the best grass for 10 days, then take your cows to the Cattle Show. Play as Jeremy or Laurel.</p><a href="Game.dc.html" style="align-self:flex-start;margin-top:auto;background:#e2c78e;color:#2a1513;text-decoration:none;font-weight:700;font-size:18px;padding:14px 24px;border-radius:12px">Play Graze It!</a></div></div>
+</section>
+
+<section id="visit-form" aria-label="Educational visits at Lakota Ranch" style="background:#3e5546;color:#f3ead7;padding:clamp(36px,5vw,64px) 4vw">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#e2c78e">FIELD TRIPS AND GROUP VISITS</p>
+<h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.08">Educational visits at Lakota Ranch</h2>
+<p style="margin:0;font-size:18px;line-height:1.5">Homeschool groups, schools, colleges, senior groups, mentoring programs and clubs are all welcome. Many groups come to see the animals, have lunch and enjoy the view.</p>
+<p style="margin:0;font-size:18px;line-height:1.5">Let us know you're coming and we can make the visit special: a guided walk, time with the animals, a talk about the cattle or soil, or lunch from the Farm Store.</p>
+<p style="margin:0;font-size:16px;color:#d9e2d6">Questions? Call Laurel at (540) 216-4782.</p>
+</div>
+<form style="flex:1 1 460px;background:#fffaf1;color:#2a1513;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px">
+<sc-if value="{eduNotSent}" hint-placeholder-val="{ true }">
+<h3 style="margin:0;font-family:Oswald,sans-serif;font-size:24px">Tell us about your group</h3>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Group or organization name<input style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></label>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Type of group<select style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"><option>Homeschool group</option><option>School or field trip</option><option>College class</option><option>Senior center or retirement community</option><option>Mentoring program (e.g. Big Brothers Big Sisters)</option><option>4-H or FFA club</option><option>Scouts</option><option>Other</option></select></label>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<label style="flex:1 1 120px;display:flex;flex-direction:column;gap:4px;font-weight:600">Number of people<input inputmode="numeric" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></label>
+<label style="flex:1 1 120px;display:flex;flex-direction:column;gap:4px;font-weight:600">Ages<input placeholder="e.g. 6 to 10, adults" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></label>
+</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<label style="flex:1 1 140px;display:flex;flex-direction:column;gap:4px;font-weight:600">Date<input type="date" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></label>
+<label style="flex:1 1 140px;display:flex;flex-direction:column;gap:4px;font-weight:600">Arrival time<input type="time" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></label>
+</div>
+<fieldset style="border:1px solid #d8c7a6;border-radius:8px;padding:10px 14px;margin:0"><legend style="font-weight:600;padding:0 4px">What would your group enjoy?</legend><label style="display:flex;gap:10px;align-items:center;min-height:36px"><input type="checkbox" style="width:20px;height:20px">Petting zoo and feeding the animals</label><label style="display:flex;gap:10px;align-items:center;min-height:36px"><input type="checkbox" style="width:20px;height:20px">Devon cattle and how they graze</label><label style="display:flex;gap:10px;align-items:center;min-height:36px"><input type="checkbox" style="width:20px;height:20px">Soil health and regenerative farming</label><label style="display:flex;gap:10px;align-items:center;min-height:36px"><input type="checkbox" style="width:20px;height:20px">Lunch or a picnic with a view</label><label style="display:flex;gap:10px;align-items:center;min-height:36px"><input type="checkbox" style="width:20px;height:20px">Shopping in the Farm Store</label></fieldset>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Lunch plans<select style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"><option>We'll bring our own</option><option>We'd like to buy from the Farm Store</option><option>Please tell us about catered options</option><option>No lunch</option></select></label>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Anything we should know? <span style="font-weight:400;font-size:14px;color:#5b4237">Mobility needs, allergies, a special occasion</span><textarea rows="3" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></textarea></label>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<label style="flex:1 1 160px;display:flex;flex-direction:column;gap:4px;font-weight:600">Contact name<input style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></label>
+<label style="flex:1 1 160px;display:flex;flex-direction:column;gap:4px;font-weight:600">Email or phone<input style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></label>
+</div>
+<button type="button" onClick="{{eduSend}}" style="min-height:52px;border:0;border-radius:10px;background:#7a2329;color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer">Plan our visit</button>
+</sc-if>
+<sc-if value="{eduSent}" hint-placeholder-val="{ false }">
+<h3 style="margin:0;font-family:Oswald,sans-serif;font-size:24px">Thanks! We'll see you soon</h3>
+<p style="margin:0;font-size:16px">Laurel will be in touch to confirm your visit. Questions? Call (540) 216-4782.</p>
+<button type="button" onClick="{{eduReset}}" style="align-self:flex-start;min-height:44px;border:2px solid #7a2329;border-radius:10px;background:transparent;color:#7a2329;font:inherit;font-weight:700;padding:0 16px;cursor:pointer">Plan another visit</button>
+</sc-if>
+</form>
+</div>
+</section>
+
+<section id="visit" style="padding:clamp(36px,5vw,64px) 4vw">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 320px;background:#fff;border:2px solid #e6d6b4;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:26px">Visiting the petting zoo</h2>
+<ul style="margin:0;padding-left:20px;line-height:1.7;font-size:16px">
+<li>Free, open daily from sunup to sundown</li>
+<li>Corn is for sale in the farm store to feed the animals</li>
+<li>Come on in and pet them, and please read the caution signs</li>
+<li>Help support the farm by picking something up in the store</li>
+</ul>
+<p style="margin:0;font-size:15px">9272 Big Horn Rd, Remington, VA</p>
+</div>
+<div id="zuber" style="flex:1 1 320px;background:#eaefe6;border:2px solid #5d7356;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:26px;color:#3e5546">Zoo-ber Eats: scraps for the animals</h2>
+<p style="margin:0;font-size:16px">Bring your leftover veggies, fruit and old pumpkins. The pigs and goats turn them into dinner instead of trash.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;font-size:15px">
+<div style="flex:1 1 130px"><b style="color:#3e5546">Yes, please</b><ul style="margin:4px 0 0;padding-left:18px;line-height:1.5"><li>Vegetables and peels</li><li>Fruit and cores</li><li>Soft or old pumpkins</li><li>Bread</li></ul></div>
+<div style="flex:1 1 130px"><b style="color:#7a2329">No, thank you</b><ul style="margin:4px 0 0;padding-left:18px;line-height:1.5"><li>Meat, bacon or bones</li><li>Moldy food</li><li>Candy and salty snacks</li></ul></div>
+</div>
+<p style="margin:0;font-size:15px">Goats love soft pumpkins, and farmers have long fed pumpkin seeds as a natural dewormer.</p>
+<p style="margin:0;font-size:15px;font-weight:700">Drop off a bucket and get [5%] off in the Farm Store. [CONFIRM OFFER]</p>
+</div>
+<form style="flex:1 1 360px;background:#ecd59c;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px">
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:26px">Bring the animals to you</h2>
+<p style="margin:0;font-size:15px">Can't come to the ranch? Laurel's mobile petting zoo visits schools, libraries and community events.</p>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">School or group<input style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:0;border-radius:8px"></label>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<label style="flex:1 1 140px;display:flex;flex-direction:column;gap:4px;font-weight:600">Date<input type="date" style="font:inherit;font-weight:400;font-size:16px;padding:10px;border:0;border-radius:8px"></label>
+<label style="flex:1 1 140px;display:flex;flex-direction:column;gap:4px;font-weight:600">How many kids<input inputmode="numeric" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:0;border-radius:8px"></label>
+</div>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Email or phone<input style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:0;border-radius:8px"></label>
+<button type="button" onClick="{{send}}" style="min-height:50px;border:0;border-radius:10px;background:#7a2329;color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer">Request a visit</button>
+</sc-if>
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:26px">Thanks! Request sent</h2>
+<p style="margin:0;font-size:16px">Laurel will be in touch about dates. Questions? Call (540) 216-4782.</p>
+<button type="button" onClick="{{reset}}" style="align-self:flex-start;min-height:44px;border:2px solid #7a2329;border-radius:10px;background:transparent;color:#7a2329;font:inherit;font-weight:700;padding:0 16px;cursor:pointer">Send another</button>
+</sc-if>
+</form>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3000}}'>
+class Component extends DCLogic {
+constructor(p){super(p);this.state={sent:false,eduSent:false,colored:{}};}
+renderVals(){
+const s=this.state;
+const A=[['Miniature horse','Lil\' Pete grows a fluffy winter coat to stay warm.','Carrots','#8a5a34','/_blob/78666406796c2a03792f7f512a39cb98','Lil\' Pete, a fuzzy brown miniature horse with a blond mane',"Lil' Pete"],['Miniature donkey','Donkeys have a loud bray you can hear from far away.','Carrots','#6e5a48','/_blob/b775fb3cb0b47d6f4d12d416d4cce91b','Mac, a white miniature donkey with brown spots and big ears','Mac'],['Pig','This fuzzy pig loves to dig with her nose.','Corn','#5b4237','/_blob/175de1f45796b8942c03f2e6968a3dbe','Drumstick, a hairy dark brown pig with a muddy snout','Drumstick'],['Pig','Pigs are smart and love a good mud bath.','Corn','#b0756b','/_blob/267e13a4a67e8a018f98650a35851109','Barbie, a cream-colored pig with a muddy nose at the fence','Barbie'],['Goat','Goats can climb onto almost anything, and ours love to roam.','Corn','#5d7356'],['Sheep','A sheep never forgets a friendly face.','Corn and fresh grass','#9c8b6e'],['Duck','Ducks have waterproof feathers.','Corn','#4f7a8c'],['Chicken','Our hens lay the eggs sold in the farm store.','Corn','#a8783b']];
+const animals=A.filter(a=>a[4]).map((a,i)=>({name:a[6]||'Name coming soon',kind:a[0],fact:a[1],snack:a[2],bg:a[3],img:a[4]||'',alt:a[5]||'',hasImg:!!a[4],noImg:!a[4],colorLabel:s.colored[i]?'Coloring page coming soon':'Print coloring page',color:()=>this.setState({colored:{...s.colored,[i]:true}})}));
+return {eduNotSent:!s.eduSent,eduSent:s.eduSent,eduSend:()=>this.setState({eduSent:true}),eduReset:()=>this.setState({eduSent:false}),animals,notSent:!s.sent,sent:s.sent,send:()=>this.setState({sent:true}),reset:()=>this.setState({sent:false})};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 600 840" xmlns="http://www.w3.org/2000/svg" width="600" height="840"><rect width="600" height="840" fill="#fff"/>
+<!-- body -->
+<path d="M150 470 C140 410 190 380 255 385 L400 380 C470 385 500 440 488 505 C480 548 450 565 420 565 L200 565 C165 565 152 525 150 470 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- patches to color -->
+<path d="M330 385 C320 430 360 470 420 455 C460 445 470 410 455 390" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175 505 C210 495 240 520 230 560" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- legs -->
+<path d="M190 550 L188 705 Q188 728 210 728 L228 728 Q246 728 244 705 L246 560" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285 560 L285 708 Q285 730 306 730 L322 730 Q340 730 338 708 L338 560" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M410 552 L410 705 Q410 728 432 728 L448 728 Q466 728 464 705 L464 545" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M188 650 L246 650 M285 655 L338 655 M410 650 L464 650" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- tail -->
+<path d="M486 450 C520 480 525 540 510 590" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M498 585 L510 620 L524 588 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- head -->
+<path d="M235 300 C220 230 240 165 300 160 C360 165 378 230 365 300 C360 355 345 395 300 402 C255 395 240 355 235 300 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- big ears -->
+<path d="M250 190 C215 120 205 60 230 40 C260 60 270 130 272 175 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M236 70 C248 100 255 140 258 170" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 175 C335 125 350 60 378 42 C398 68 380 130 352 192 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M370 72 C360 105 352 140 344 170" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- forelock tuft -->
+<path d="M270 168 C280 150 292 150 300 165 C308 148 322 150 330 170" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- eye patches + eyes -->
+<path d="M245 245 C255 225 285 228 290 258 C290 285 262 290 250 275 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M355 245 C345 225 315 228 310 258 C310 285 338 290 350 275 Z" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="268" cy="258" rx="9" ry="11" fill="#000"/><ellipse cx="332" cy="258" rx="9" ry="11" fill="#000"/>
+<!-- muzzle -->
+<ellipse cx="300" cy="360" rx="50" ry="38" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="282" cy="360" rx="7" ry="9" fill="#000"/><ellipse cx="318" cy="360" rx="7" ry="9" fill="#000"/>
+<path d="M285 385 Q300 393 315 385" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 760 Q300 735 570 760" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="70" cy="790" rx="10" ry="6" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="140" cy="805" rx="7" ry="4" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="470" cy="795" rx="9" ry="5" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="530" cy="812" rx="6" ry="4" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="250" cy="815" rx="6" ry="4" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/><ellipse cx="380" cy="808" rx="8" ry="5" fill="#fff" stroke="#000" stroke-width="4" stroke-linecap="round"/></svg>

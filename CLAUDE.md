@@ -1,0 +1,80 @@
+# Lakota Ranch website: START HERE
+
+The guest website for Lakota Ranch: the Engh family's Red Devon cattle ranch in Remington, Virginia.
+It is live at **lakotaranch.com** on Squarespace (Core plan).
+
+## Who's who
+- **Jeremy Engh**: owner. (540) 718-1139
+- **Laurel Engh**: Jeremy's daughter and ranch manager. Owns this Claude account. (540) 216-4782
+- **Jill**: Farm Store, kennels and chapel. (540) 848-5298
+- **Cory Rouse**: designed and built the site with Claude.
+- Family email on the site: enghs@icloud.com
+
+## How to work with the family
+- Use short, confirmable steps at about a 5th-grade reading level. Go slow and wait for "done" before the next step.
+- Never ask for passwords in chat. Lakota owns every account.
+- Subscribers must opt in.
+- Keep things simple; the family is not technical.
+
+## Rules for content
+- DNA results: say they are "on file". Never publish the UC Davis DNA lab login.
+- Ignore lakotareddevons.com.
+- Only the Farm Store takes money, through the Squarespace store (Core plan: no Squarespace transaction fee, only card fees).
+  Weddings, kennels, hunts and visits stay "contact us".
+- Agritourism (petting zoo, visits, hunts): Virginia requires warning signs at the entrance and at each activity, plus the same notice
+  in written contracts (Va. Code § 3.2-6402).
+
+## Folders in this zip
+- **squarespace/**: the live pages. Each .txt file is the code for one Squarespace Code Block.
+  To change a page, edit its code, then paste the new code over the old in that page's Code Block and Save.
+  | File | Squarespace page (slug) |
+  |---|---|
+  | 1-home.txt | /lakota (homepage) |
+  | 2-cattle.txt | /lakota-cattle |
+  | 3-sire.txt | /lakota-sire |
+  | 4-farm-store.txt | /lakota-farm-store |
+  | 5-consulting.txt | /lakota-consulting |
+  | 6-junior-ranchers.txt | /lakota-junior-ranchers |
+  | 7-visit.txt | /lakota-visit |
+  | 8-graze-it.txt | /lakota-graze-it |
+  Code Block scripts do not run while you are logged in to Squarespace; check pages in a private window.
+- **design/**: the source pages (.dc.html) from the Claude design canvas. The squarespace/ files are built from these.
+  Main = home, Cattle, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
+  Feed = Who's Hungry? (removed from the site for now). AddAnimal, Admin, Chores and TeamApp are early ranch-app screens, not website pages.
+- **images/**: every photo and sprite. Pages refer to them as /_blob/<id>; images/blobmap.json maps id → file.
+- **brand/**: logos, favicons (skull with full horns, transparent), coloring pages PDF, petting zoo photos,
+  and the Jeremy and Laurel pixel characters.
+- **tools/**: build_sqs.py turns design/ pages into squarespace/ files (images are packed into the code).
+  dc-lite.js is the small runtime the pages use. build.py makes the wix/ single-file games. Paths in the scripts point to the old workspace; update them first.
+- **wix/**: single-file versions of Graze It! and Who's Hungry?.
+
+## Petting zoo (Junior Ranchers page)
+Lil' Pete (miniature horse), Mac (miniature donkey), Drumstick (brown pig), Barbie (cream pig).
+Cards without a photo are hidden. Jeremy and Laurel wave in the banner.
+
+## Brand
+Oxblood #7A2329, Espresso #2A1513, Cream #F3EAD7, Bone #E2C78E, Sage #3E5546.
+Fonts: Rye (headlines), Oswald (labels), Source Sans 3 (body).
+
+## Squarespace Custom CSS (already added: Website → Pages → Custom Code → Custom CSS)
+```
+#header, .header, .header-announcement-bar-wrapper, .header-display-mobile { display:none !important; }
+html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; margin-top:0 !important; }
+.page-section, .page-section .content-wrapper, .page-section .content { padding-top:0 !important; padding-bottom:0 !important; min-height:0 !important; }
+.fe-block, .sqs-block, .sqs-block-content { padding:0 !important; margin:0 !important; }
+.fluid-engine { row-gap:0 !important; }
+```
+
+## Still to confirm with Jeremy (marked [CONFIRM] or [TO COME] on the pages)
+- 2026 Bull Test dates and prices; current semen and cattle prices (H48 $75 and Crooked Tree $25 are 2012 prices)
+- Hunting season dates, photo and relic-dig prices, puppy availability
+- Sources for the beef health claims; buyer-comment wording
+- 1990 vs 1992 move to Remington; Isca Mustang photo; remaining registration numbers and pedigrees
+- Names for the other petting zoo animals (goats, sheep, ducks, chickens) and their photos
+- Whether Jill uses Square at the store counter
+
+## Plans in progress
+1. **Claude Team plan** for Lakota (3 Standard seats: Laurel, Jeremy, Cory). Needs a laurel@lakotaranch.com email first.
+2. **Automatic updates**: the site code moves to the GitHub folder LakotaRanch/website; each Squarespace Code Block
+   becomes a one-line loader, so changes made through Claude go live without copy-and-paste.
+3. **Ranch records**: Google Sheets and Drive for cattle, health, lineage and soil samples; AppSheet on the family's iPhones for notes in the field.

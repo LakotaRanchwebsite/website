@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Farm hand chores</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0}
+a{color:#8b2a1c}a:hover{color:#5e1a10}
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;background:#f6efe2;font-family:'Source Sans 3',sans-serif;color:#2b1a10;display:flex;flex-direction:column;overflow:hidden">
+<header style="background:#2f4a2c;color:#f6ead4;padding:18px 18px 14px">
+<div style="font-size:14px;color:#cfe0c0">Friday, Nov 27 · Sam (farm hand)</div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><div style="font-family:Oswald,sans-serif;font-size:26px;font-weight:600">Today's chores</div><div style="font-weight:700">{{doneCount}} of {{total}} done</div></div>
+<div style="height:8px;background:#24391f;border-radius:99px;margin-top:10px;overflow:hidden"><div style="height:100%;width:{{pct}};background:#e8b86b;border-radius:99px"></div></div>
+</header>
+
+<sc-if value="{{listView}}" hint-placeholder-val="{{ true }}">
+<div style="flex:1;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{chores}}" as="c" hint-placeholder-count="6">
+<div style="{{c.card}}">
+<button type="button" role="checkbox" aria-checked="{{c.done}}" aria-label="{{c.title}}" onClick="{{c.toggle}}" style="{{c.box}}">{{c.mark}}</button>
+<div style="flex:1;min-width:0">
+<div style="{{c.titleStyle}}">{{c.title}}</div>
+<div style="font-size:14px;color:#6d5a45">{{c.where}} · {{c.when}}</div>
+<sc-if value="{{c.hasNote}}" hint-placeholder-val="{{ false }}"><div style="font-size:14px;color:#2f4a2c;margin-top:2px">Note: {{c.note}}</div></sc-if>
+</div>
+<span style="{{c.tagStyle}}">{{c.tag}}</span>
+</div>
+</sc-for>
+</div>
+<div style="padding:10px 14px 14px;display:flex;gap:10px;background:#f6efe2;border-top:1px solid #e0d2ba">
+<button type="button" onClick="{{openReport}}" style="flex:1;min-height:52px;border:0;border-radius:12px;background:#8b2a1c;color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer">Report a problem</button>
+<button type="button" style="flex:1;min-height:52px;border:2px solid #2f4a2c;border-radius:12px;background:#fff;color:#2f4a2c;font:inherit;font-weight:700;font-size:16px">Pasture map</button>
+</div>
+</sc-if>
+
+<sc-if value="{{reportView}}" hint-placeholder-val="{{ false }}">
+<div style="flex:1;overflow-y:auto;padding:16px 18px;display:flex;flex-direction:column;gap:12px">
+<div style="font-family:Oswald,sans-serif;font-size:24px;font-weight:600">Report a problem</div>
+<div style="font-weight:600">What kind?</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{kinds}}" as="k" hint-placeholder-count="6"><button type="button" onClick="{{k.pick}}" style="{{k.style}}">{{k.label}}</button></sc-for></div>
+<button type="button" style="height:110px;border:2px dashed #8b2a1c;border-radius:12px;background:#fff8ec;color:#8b2a1c;font:inherit;font-weight:700;font-size:16px">Add a photo</button>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Where and what happened<textarea rows="3" placeholder="e.g. Fence down on the north side of LR19" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #cdb38c;border-radius:10px"></textarea></label>
+<button type="button" onClick="{{sendReport}}" style="min-height:52px;border:0;border-radius:12px;background:#8b2a1c;color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer">Send to Laurel</button>
+<button type="button" onClick="{{closeReport}}" style="min-height:44px;border:0;background:none;color:#2f4a2c;font:inherit;font-weight:700;font-size:16px;cursor:pointer">Cancel</button>
+</div>
+</sc-if>
+
+<sc-if value="{{sentView}}" hint-placeholder-val="{{ false }}">
+<div style="flex:1;padding:28px 18px;display:flex;flex-direction:column;gap:12px">
+<div style="width:60px;height:60px;border-radius:50%;background:#2f4a2c;color:#fff;font-size:32px;display:flex;align-items:center;justify-content:center">&#10003;</div>
+<div style="font-family:Oswald,sans-serif;font-size:26px;font-weight:600">Sent to Laurel</div>
+<p style="margin:0;font-size:16px">Your {{kindLabel}} report is now in her "Needs attention" list. She'll get a text too.</p>
+<button type="button" onClick="{{closeReport}}" style="min-height:52px;border:0;border-radius:12px;background:#2f4a2c;color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer">Back to chores</button>
+</div>
+</sc-if>
+<p style="margin:0;padding:4px 18px 10px;font-size:12px;color:#6d5a45;text-align:center">Mock-up with sample chores · works offline, syncs later</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+constructor(p){super(p);this.state={done:{0:true},view:'list',kind:'Fence'};}
+renderVals(){
+const s=this.state;
+const C=[
+['Feed and water the petting zoo','Petting zoo','7:00 am','Daily',null],
+['Move cow herd to LR19','LR13 to LR19','8:30 am','Today','Open the north gate first'],
+['Check water and fence at Sittenham','Sittenham rental','10:00 am','Overdue',null],
+['Pack farm store orders','Farm store','By 9:30 am','Today','3 orders on the freezer shelf'],
+['Fix gate latch at LR3','LR3','Any time','This week',null],
+['Count heifers in LR25','LR25','Afternoon','Today',null],
+['Collect eggs','Hen house','4:00 pm','Daily',null]];
+const tagC={Daily:['#e8efe0','#2f4a2c'],Today:['#fdf0d6','#7a4f0b'],Overdue:['#f9dcd3','#8b2a1c'],'This week':['#ece7f3','#4a3a6b']};
+const chores=C.map((c,i)=>{const d=!!s.done[i];const t=tagC[c[3]];return{title:c[0],where:c[1],when:c[2],tag:c[3],note:c[4]||'',hasNote:!!c[4],done:String(d),mark:d?'✓':'',
+toggle:()=>this.setState({done:{...s.done,[i]:!d}}),
+box:'width:48px;height:48px;flex:none;border-radius:12px;font-size:24px;font-weight:700;cursor:pointer;border:2px solid #2f4a2c;'+(d?'background:#2f4a2c;color:#fff':'background:#fff;color:#2f4a2c'),
+card:'display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e0d2ba;border-radius:12px;padding:10px 12px;'+(d?'opacity:.6':''),
+titleStyle:'font-weight:700;font-size:16px;'+(d?'text-decoration:line-through':''),
+tagStyle:'flex:none;font-size:12px;font-weight:700;padding:4px 8px;border-radius:99px;background:'+t[0]+';color:'+t[1]};});
+const doneCount=Object.values(s.done).filter(Boolean).length;
+const K=['Fence','Water','Sick animal','Equipment','Gate','Other'];
+return {chores,doneCount,total:C.length,pct:Math.round(doneCount/C.length*100)+'%',
+listView:s.view==='list',reportView:s.view==='report',sentView:s.view==='sent',
+kinds:K.map(k=>({label:k,pick:()=>this.setState({kind:k}),style:'font:inherit;font-weight:700;font-size:15px;padding:10px 14px;min-height:44px;border-radius:99px;cursor:pointer;border:2px solid #8b2a1c;'+(s.kind===k?'background:#8b2a1c;color:#fff':'background:#fff;color:#8b2a1c')})),
+kindLabel:s.kind.toLowerCase(),
+openReport:()=>this.setState({view:'report'}),sendReport:()=>this.setState({view:'sent'}),closeReport:()=>this.setState({view:'list'})};
+}
+}
+</script>
+</body>
+</html>

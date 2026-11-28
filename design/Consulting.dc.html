@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Farm consulting</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Oswald:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#efe6d3}
+a{color:#7a2329}a:hover{color:#561a1e}
+</style>
+</helmet>
+<div style="font-family:'Source Sans 3',sans-serif;color:#2a1513;background:#efe6d3;min-height:100vh">
+<header style="background:#2a1513;color:#f3ead7;padding:12px 4vw;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#f3ead7">
+<img src="/_blob/e3095547131e04eee134972171d56186" alt="Lakota Ranch logo" style="width:64px;height:48px;object-fit:cover;border-radius:4px;display:block">
+<span style="font-family:Rye,serif;font-size:24px">Lakota Ranch</span></a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:6px 22px;font-family:Oswald,sans-serif;font-size:16px;letter-spacing:.02em"><a href="Cattle.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Cattle &amp; Genetics</a><a href="Consulting.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Farm Health</a><a href="Main.dc.html#heritage" style="color:#f3ead7;text-decoration:none;padding:10px 0">Heritage</a><a href="Visit.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Visit Lakota</a><a href="Store.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Farm Store</a><a href="Main.dc.html#community" style="color:#f3ead7;text-decoration:none;padding:10px 0">Podcast</a></nav>
+<a href="Cattle.dc.html" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;min-height:44px;box-sizing:border-box">Shop genetics</a>
+</header>
+
+<section style="display:flex;flex-wrap:wrap;background:#3e5546;color:#f3ead7">
+<div style="flex:1 1 460px;padding:clamp(32px,5vw,72px) 4vw;display:flex;flex-direction:column;gap:14px;justify-content:center">
+<p style="margin:0;font-family:Oswald,sans-serif;font-size:17px;color:#e2c78e">Farm consulting with Jeremy Engh</p>
+<h1 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(34px,4.6vw,52px);line-height:1.05">Finish cattle on grass. Build soil while you do it.</h1>
+<p style="margin:0;font-size:18px;max-width:34em">Decades of breeding, grazing and performance records from Lakota, put to work on your farm. Jeremy and Jerry Engh have judged cattle and evaluated herds for more than 50 years, visiting over 500 farms across the country. Jeremy's daughter, Laurel, is training to join the work.</p>
+<p style="margin:0;font-size:15px;color:#d9e2d6">Day rate: [CONFIRM. The previous site listed $500 a day plus travel and expenses.] References available on request.</p>
+<a href="#book" style="align-self:flex-start;background:#e2c78e;color:#2a1513;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:8px">Request a consultation</a>
+</div>
+<div style="flex:1 1 360px;padding:clamp(28px,4vw,56px) 4vw;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:center;background:#2f4236">
+<div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">92%</div><div>of Lakota cattle finished Choice on grass, 2010s</div></div>
+<div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">636</div><div>average days to finish, down from 740 in the 1970s</div></div>
+<div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">3</div><div>counties of leased land managed and improved</div></div>
+<div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">2007</div><div>Lakota Bull Test began testing sires on forage</div></div>
+</div>
+</section>
+
+<section style="padding:clamp(40px,6vw,72px) 4vw;max-width:1240px;margin:0 auto">
+<h2 style="margin:0 0 6px;font-family:Oswald,sans-serif;font-weight:600;font-size:36px">How Jeremy can help</h2>
+<p style="margin:0 0 24px;font-size:17px;color:#5b4237">Pick what fits your operation. Every plan starts with a conversation about your land, your herd and your goals.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px">
+<sc-for list="{{services}}" as="s" hint-placeholder-count="6">
+<div style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-family:Oswald,sans-serif;font-weight:600;font-size:22px;color:#7a2329">{{s.name}}</h3>
+<p style="margin:0;font-size:15px;line-height:1.5">{{s.text}}</p>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="background:#2a1513;color:#f3ead7;padding:clamp(36px,5vw,64px) 4vw">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px">
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px">
+<h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:32px;color:#e2c78e">Proven here first</h2>
+<ul style="margin:0;padding-left:20px;line-height:1.8;font-size:17px">
+<li>Chesapeake Bay Friendly Farm award, 2000</li>
+<li>Farming lease at Historic Stratford Hall, 2012</li>
+<li>Decades of work with Mt. Vernon and Colonial Williamsburg</li>
+<li>Lakota Devon in the top 5% for carcass quality and days to finish, Virginia retained-ownership program, 1996–2001</li>
+<li>Jerry and Jeremy Engh have judged cattle around the world</li>
+</ul>
+</div>
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px">
+<h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:32px;color:#e2c78e">Field days at Lakota</h2>
+<p style="margin:0;font-size:17px">See the methods on the ground. Lakota hosts field days through the year; past events have brought in speakers such as Kit Pharo and Dr. Allen Williams.</p>
+<p style="margin:0;font-size:17px">Next field day: [DATE]</p>
+</div>
+</div>
+</section>
+
+<section id="book" style="padding:clamp(40px,6vw,72px) 4vw">
+<form style="max-width:760px;margin:0 auto;background:#fffaf1;border:2px solid #7a2329;border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px">
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:30px">Request a consultation</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<label style="flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-weight:600">Your name<input style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></label>
+<label style="flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-weight:600">Email or phone<input style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></label>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<label style="flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-weight:600">Acres<input inputmode="numeric" placeholder="e.g. 150" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></label>
+<label style="flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-weight:600">Head of cattle<input inputmode="numeric" placeholder="e.g. 40" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></label>
+</div>
+<div style="font-weight:600">What do you want help with?</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{topics}}" as="t" hint-placeholder-count="6"><button type="button" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for></div>
+<div style="font-weight:600">How would you like to meet?</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ways}}" as="t" hint-placeholder-count="3"><button type="button" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for></div>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Tell Jeremy about your farm<textarea rows="3" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></textarea></label>
+<button type="button" onClick="{{send}}" style="min-height:50px;border:0;border-radius:10px;background:#7a2329;color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer">Send request</button>
+<p style="margin:0;font-size:13px;color:#5b4237">Rates: [PRICE per visit / per call]. Jeremy gets an email with each request.</p>
+</sc-if>
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:30px;color:#3e5546">Thanks, your request is in</h2>
+<p style="margin:0;font-size:17px">Jeremy will reach out to set up a {{wayLabel}} about {{topicLabel}}. Prefer to talk now? Call (540) 718-1139.</p>
+<button type="button" onClick="{{reset}}" style="align-self:flex-start;border:2px solid #7a2329;background:transparent;color:#7a2329;border-radius:8px;padding:12px 18px;font:inherit;font-weight:700">Send another</button>
+</sc-if>
+</form>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2300}}'>
+class Component extends DCLogic {
+constructor(p){super(p);this.state={topics:{},way:0,sent:false};}
+renderVals(){
+const s=this.state;
+const pill=on=>'font:inherit;font-weight:700;font-size:15px;padding:10px 14px;min-height:44px;border-radius:99px;cursor:pointer;border:2px solid #3e5546;'+(on?'background:#3e5546;color:#fff':'background:#fff;color:#3e5546');
+const T=['Grass finishing','Grazing & rotation','Soil health','Devon genetics','Herd records & data','Leased land'];
+const W=['Farm visit','Video call','Phone call'];
+const picked=T.filter(t=>s.topics[t]);
+return {
+services:[
+{name:'Grass-finishing plans',text:'Get cattle to Choice on grass in 24 months or less, using the targets Lakota has tracked since the 1970s.'},
+{name:'Grazing & pasture rotation',text:'Holistic grazing plans that match herd size, paddocks and rest periods to your forage and season.'},
+{name:'Soil health',text:'Build organic matter, water infiltration and drought resilience through how and when you graze.'},
+{name:'Genetics & herd selection',text:'Choose sires and females for docility, fertility, longevity and finishing ability, including Devon genetics.'},
+{name:'Performance records',text:'Set up the weights, EPDs, ultrasound and carcass data that show which animals truly pay their way.'},
+{name:'Leased land & landowners',text:'Run cattle on rented ground in a way that improves the land and keeps landowners asking you back.'},
+{name:'Linear measurement & ultrasound',text:'On-farm measurement and ultrasound analysis to rank animals by the numbers.'},
+{name:'Business & marketing plans',text:'Breeding, business and marketing plans built around what your land and market can support.'},
+{name:'Judging & speaking',text:'Cattle show judging, field days, conference talks and lectures.'}],
+topics:T.map(t=>({label:t,style:pill(!!s.topics[t]),pick:()=>this.setState({topics:{...s.topics,[t]:!s.topics[t]}})})),
+ways:W.map((l,i)=>({label:l,style:pill(s.way===i),pick:()=>this.setState({way:i})})),
+notSent:!s.sent,sent:s.sent,wayLabel:W[s.way].toLowerCase(),topicLabel:picked.length?picked.join(', ').toLowerCase():'your farm',
+send:()=>this.setState({sent:true}),reset:()=>this.setState({sent:false,topics:{}})};
+}
+}
+</script>
+</body>
+</html>

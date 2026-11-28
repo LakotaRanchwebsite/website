@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lakota sire details</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Oswald:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#efe6d3}
+a{color:#7a2329}a:hover{color:#561a1e}
+</style>
+</helmet>
+<div style="font-family:'Source Sans 3',sans-serif;color:#2a1513;background:#efe6d3;min-height:100vh">
+<header style="background:#2a1513;color:#f3ead7;padding:12px 4vw;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#f3ead7">
+<img src="/_blob/e3095547131e04eee134972171d56186" alt="Lakota Ranch logo" style="width:64px;height:48px;object-fit:cover;border-radius:4px;display:block">
+<span style="font-family:Rye,serif;font-size:24px">Lakota Ranch</span></a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:6px 22px;font-family:Oswald,sans-serif;font-size:16px;letter-spacing:.02em"><a href="Cattle.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Cattle &amp; Genetics</a><a href="Consulting.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Farm Health</a><a href="Main.dc.html#heritage" style="color:#f3ead7;text-decoration:none;padding:10px 0">Heritage</a><a href="Visit.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Visit Lakota</a><a href="Store.dc.html" style="color:#f3ead7;text-decoration:none;padding:10px 0">Farm Store</a><a href="Main.dc.html#community" style="color:#f3ead7;text-decoration:none;padding:10px 0">Podcast</a></nav>
+<a href="Cattle.dc.html" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;min-height:44px;box-sizing:border-box">Shop genetics</a>
+</header>
+
+<div style="max-width:1240px;margin:0 auto;padding:20px 4vw 0">
+<a href="Cattle.dc.html#semen" style="display:inline-block;font-weight:700;padding:10px 0">&#8592; All Lakota sires</a>
+<nav aria-label="Choose a sire" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="11"><button type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}" style="{{t.style}}">{{t.name}}</button></sc-for>
+</nav>
+</div>
+
+<section aria-label="{{b.name}}" style="max-width:1240px;margin:0 auto;padding:24px 4vw 40px;display:flex;flex-wrap:wrap;gap:28px 40px">
+<div style="flex:1 1 480px;display:flex;flex-direction:column;gap:12px">
+<img src="{{mainImg}}" alt="{{b.name}}" style="width:100%;aspect-ratio:4/3;object-fit:contain;background:#2f4236;border-radius:12px;display:block">
+<sc-if value="{{hasGallery}}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<sc-for list="{{gallery}}" as="g" hint-placeholder-count="3"><button type="button" onClick="{{g.pick}}" aria-label="{{g.cap}}" style="{{g.style}}"><img src="{{g.src}}" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></button></sc-for>
+</div>
+<p style="margin:0;font-size:14px;color:#5b4237">{{mainCap}}</p>
+</sc-if>
+</div>
+
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:14px">
+<p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">{{b.status}}</p>
+<h1 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(34px,4.5vw,50px);line-height:1.05;color:#7a2329">{{b.name}}</h1>
+<p style="margin:0;font-size:18px;line-height:1.5">{{b.summary}}</p>
+
+<dl style="margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:16px 18px;font-size:16px">
+<sc-for list="{{facts}}" as="f" hint-placeholder-count="5"><dt style="color:#5b4237;font-weight:600">{{f.k}}</dt><dd style="margin:0">{{f.v}}</dd></sc-for>
+</dl>
+
+<div style="background:#3e5546;color:#f3ead7;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:22px">Pedigree</h2>
+<sc-for list="{{ped}}" as="p" hint-placeholder-count="3"><div style="display:flex;gap:12px;font-size:16px"><span style="flex:none;width:72px;color:#e2c78e;font-weight:700">{{p.k}}</span><span>{{p.v}}</span></div></sc-for>
+<a href="https://www.reddevonusa.com/" style="align-self:flex-start;color:#e2c78e;font-weight:700;margin-top:4px">Full pedigree on the Red Devon USA registry &#8594;</a>
+</div>
+
+<sc-if value="{{hasVideos}}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:22px">Videos</h2>
+<sc-for list="{{videos}}" as="v" hint-placeholder-count="2"><a href="{{v.url}}" style="display:flex;align-items:center;gap:10px;background:#fffaf1;border:1px solid #d8c7a6;border-radius:10px;padding:12px 14px;text-decoration:none;color:#2a1513;font-weight:600;min-height:44px"><span aria-hidden="true" style="flex:none;width:32px;height:32px;border-radius:50%;background:#7a2329;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px">&#9654;</span>{{v.t}}</a></sc-for>
+</div>
+</sc-if>
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<span style="font-family:Oswald,sans-serif;font-size:24px;font-weight:600;color:#7a2329">{{b.price}}</span>
+<a href="Cattle.dc.html#semen" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">{{b.cta}}</a>
+</div>
+<p style="margin:0;font-size:13px;color:#6a5546">Details from the Lakota Catalog of Genetics and the previous Lakota website. [CONFIRM WITH JEREMY]</p>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1500}}'>
+class Component extends DCLogic {
+constructor(p){super(p);this.state={id:'king-henry',img:0};}
+componentDidMount(){this.fromHash=()=>{try{const h=(window.location.hash||'').slice(1);if(h&&this.bulls().some(b=>b.id===h))this.setState({id:h,img:0});}catch(e){}};this.fromHash();try{window.addEventListener('hashchange',this.fromHash);}catch(e){}}
+componentWillUnmount(){try{window.removeEventListener('hashchange',this.fromHash);}catch(e){}}
+bulls(){const B='/_blob/',Y='https://www.youtube.com/watch?v=';return [
+{id:'king-henry',name:"Lakota's King Henry A176",status:'ACTIVE SEMEN SIRE',summary:'A foundation Lakota herd sire, still working at 14 years old. His sons and daughters are throughout the herd and in bulls offered for sale.',
+ imgs:[[B+'7db51fd0821f8e0f0c26830aed959ac7','King Henry as a mature herd sire'],[B+'937e957663efd8e58c7307567d3b8918','King Henry with Laurel Engh, 2017 Grass Fed Exchange, Albany, NY'],[B+'cf232eb54c6bdc801229c9720d35c996','King Henry as a young bull']],
+ facts:[['Registration','44104 (listed as p44014 on the old semen page) [CONFIRM]'],['Line','Founding line'],['Offspring for sale','Sire of bulls E119 and G153']],
+ ped:[['Sire','Fishleigh Fieldsman the 8th, all-breeds champion in England, 1975 [CONFIRM]'],['Dam','[TO COME]']],
+ vids:[[Y+'Hb1CGmm0Vco',"King Henry A176 at 14 years of age"],[Y+'Z-scSo8GJg4','2026 Bulls at Lakota Ranch (his sons)']],price:'$50 / straw · 10 minimum',cta:'Order semen'},
+{id:'buckeye-p60',name:"Lakota's Buckeye P60",status:'ACTIVE SEMEN SIRE',summary:'The top-selling Lakota semen sire five years running. All old American genetics: longevity, heavy muscle and great carcasses.',
+ imgs:[[B+'9938a29f38ff2647a88433cd9eb280ed','Buckeye P60']],
+ facts:[['Registration','P22126'],['Line','Buckeye (with Albion)'],['Size','2,300 lb, frame 4'],['Calf birth weight','68 lb average'],['Days to finish on grass','595 average'],['Polled','Yes']],
+ ped:[['Line','Herd of T. Everett Leedom, Ohio'],['Sire',"Kinloch's Albion A20"],['Dam',"Buckeye's T60"]],vids:[],price:'$50 / straw · 10 minimum',cta:'Order semen'},
+{id:'h48',name:"Lakota's H48",status:'ACTIVE SEMEN SIRE',summary:'Homozygous polled and A2/A2, tracing to top breed genetics of the 1950s and 1960s. His daughters are still producing into their high teens.',
+ imgs:[[B+'8b2e4c22dd9d7078dfea7de69284733a','H48']],
+ facts:[['Registration','P21991'],['Line','Noyl Boy'],['Size','1,850 lb, frame 4'],['Calf birth weight','71 lb average'],['Days to finish on grass','640 average'],['Polled','Homozygous'],['Milk protein','A2/A2']],
+ ped:[['Line','Red Sunset cattle of Tomotley Plantation, through Noyl Boy M78'],['Sire',"Lakota's 53C (Noyl Boy line)"],['Dam','A Tomotley Red Sunset daughter who stayed in the herd until age 19']],vids:[],price:'$75 / straw · 10 minimum [CONFIRM: 2012 catalog price]',cta:'Order semen'},
+{id:'crooked-tree-n10',name:'Crooked Tree N10',status:'ACTIVE SEMEN SIRE',summary:'2014 National Champion Devon beef sire from the Bayou line. Polled, deep bodied, with exceptional loin muscle and the heat tolerance of the Deep South cattle.',
+ imgs:[[B+'7d086f23e8b9c7d850af26155b60e53c','Crooked Tree N10']],
+ facts:[['Registration','P22105'],['Line','Bayou'],['Size','2,200 lb, frame 4.5'],['Calf birth weight','66 lb average'],['Days to finish on grass','624 average'],['Honors','2010 National Grand Champion Devon bull; 2014 National Champion Devon beef sire']],
+ ped:[['Sire side','A son of the late "Bud" bull from the Womack herd'],['Dam side','A Devonshire great on the dam side'],['Line','Bayou Farms and Crooked Tree']],
+ vids:[[Y+'4kj-6HwbKI4','The Devon Corner: Devons in the Deep South, pt. 1'],[Y+'0gyf1fJXmnE','Devons in the Deep South, pt. 2'],[Y+'XTVsMQfqQWc','Devons in the Deep South, pt. 3']],price:'$25 / straw · 10 minimum [CONFIRM: 2012 catalog price]',cta:'Order semen'},
+{id:'keystone-daniel-t56',name:'Keystone Daniel T56',status:'ACTIVE SEMEN SIRE',summary:'Western Devon genetics for carcass quality, volume and calving ease.',
+ imgs:[[B+'aee6616114221d0f113f4cbd1fc428e2','Keystone Daniel T56']],
+ facts:[['Registration','[TO COME]'],['Line','Western Devon'],['Known for','Carcass quality, volume, calving ease']],ped:[['Sire','[TO COME]'],['Dam','[TO COME]']],vids:[],price:'$35 / straw · 10 minimum',cta:'Order semen'},
+{id:'isca-mustang',name:'Isca Mustang',status:'IMPORTED SEMEN SIRE',summary:"A popular New Zealand sire from Joan Powers' herd. He adds muscle and volume while moderating frame size. Lakota was the first to import New Zealand Devon genetics.",
+ imgs:[[B+'52f2b67d53d6966f339ecad5c255e2a9','Isca Mustang [CONFIRM PHOTO]']],
+ facts:[['Registration','H22442'],['Line','Kiwi (New Zealand)'],['Origin','Herd of Joan Powers, New Zealand'],['Known for','Muscle and volume, moderate frame']],ped:[['Sire','[TO COME]'],['Dam','[TO COME]']],vids:[],price:'Call for price',cta:'Ask about semen'},
+{id:'belmur-clay',name:'BelMur Clay B13',status:'IMPORTED SEMEN SIRE',summary:'Imported from Australia. Bought in 2008, during the World Devon Congress, together with five Brazilian breeders.',
+ imgs:[[B+'769cb3ce133a9599e08dad768a9b9d19','BelMur Clay B13 in Australia']],
+ facts:[['Registration','D42593'],['Origin','Australia'],['Size','2,400 lb, frame 5.5, fine bone'],['Calf birth weight','80 lb average']],ped:[['Sire','[TO COME]'],['Dam','[TO COME]']],vids:[],price:'$35 / straw · 10 minimum',cta:'Order semen'},
+{id:'tbone-u119',name:"Lakota's T Bone U119",status:'RETIRED SIRE · SOLD OUT',summary:'Described as the culmination of fifty years of Devon breeding in the Lakota herd. Known for carcass, low birth weights and polled calves.',
+ imgs:[[B+'65c5ec06d6a05a79edf029bcbda7ffe0','T Bone U119']],
+ facts:[['Registration','U119'],['Line','Favorite'],['Known for','Carcass, low birth weights, polled calves']],ped:[['Line','The Favorite line, back to Devonacres'],['Sire',"Lakota's Buckeye P60"],['Dam',"Lakota's 29K of Trailblazer"]],vids:[],price:'Sold out',cta:'Ask about other sires'},
+{id:'noyl-boy-m78',name:'Noyl Boy M78',status:'RETIRED SIRE · LIMITED STRAWS',summary:'Founder of the Noyl Boy line: deep red coat, short broad snout and deep body, with cows known for milk, longevity and docility.',
+ imgs:[[B+'dd55fd677af3a592e2b5b8da7bcf31d0','Noyl Boy M78']],
+ facts:[['Registration','P20988'],['Line','Noyl Boy'],['Known for','Outperforming his paddock mates']],ped:[['Sire','Fishleigh Fieldsman the 8th [CONFIRM]'],['Dam','A 12-year-old cow [TO COME]'],['Line','Red Sunset cattle of Tomotley Plantation'],['Bred by','Bill Coutts herd, Maine; semen sold to breeders in Brazil']],vids:[],price:'$50 / straw · 10 minimum',cta:'Order semen'},
+{id:'virginian-x57',name:"Lakota's Virginian X57",status:'RETIRED SIRE',summary:'A retired Lakota herd sire. [DETAILS TO COME FROM JEREMY]',
+ imgs:[[B+'8e815133f5d05527e0eee084f1924136','Virginian X57']],facts:[['Registration','X57'],['Line','[TO COME]']],ped:[['Sire','[TO COME]'],['Dam','[TO COME]']],vids:[],price:'[CONFIRM AVAILABILITY]',cta:'Ask about semen'},
+{id:'albion-16n',name:"Albion's 16N",status:'RETIRED SIRE · SOLD OUT',summary:'A Kinloch Albion A20 son from the Albion line: fine-boned, heavily muscled, longer cattle. His daughters are known for exceptional udders.',
+ imgs:[[B+'fc5b61dac3a33733242a137140dee13f',"Albion's 16N"]],
+ facts:[['Registration','P22107'],['Line','Albion'],['Size','2,000 lb, frame 4'],['Calf birth weight','72 lb average'],['Days to finish on grass','614 average']],ped:[['Sire','Kinlochs Albion A20'],['Dam','[TO COME]'],['Line','Holbrook 55 and the Kinloch herd']],vids:[],price:'Sold out',cta:'Ask about other sires'}];}
+renderVals(){
+const s=this.state,L=this.bulls(),b=L.find(x=>x.id===s.id)||L[0];const im=b.imgs[Math.min(s.img,b.imgs.length-1)];
+const pill=on=>'font:inherit;font-weight:700;font-size:14px;padding:10px 14px;min-height:44px;border-radius:99px;cursor:pointer;border:2px solid #7a2329;'+(on?'background:#7a2329;color:#fff':'background:#fffaf1;color:#7a2329');
+return {b,mainImg:im[0],mainCap:im[1],hasGallery:b.imgs.length>1,
+gallery:b.imgs.map((g,i)=>({src:g[0],cap:'Show photo: '+g[1],pick:()=>this.setState({img:i}),style:'width:96px;height:72px;padding:0;border-radius:8px;overflow:hidden;cursor:pointer;border:3px solid '+(i===s.img?'#7a2329':'transparent')})),
+facts:b.facts.map(f=>({k:f[0],v:f[1]})),ped:b.ped.map(f=>({k:f[0],v:f[1]})),hasVideos:b.vids.length>0,videos:b.vids.map(v=>({url:v[0],t:v[1]})),
+tabs:L.map(x=>({name:x.name.replace("Lakota's ",''),on:x.id===b.id?'true':'false',style:pill(x.id===b.id),pick:()=>{this.setState({id:x.id,img:0});try{history.replaceState(null,'','#'+x.id);}catch(e){}}}))};
+}
+}
+</script>
+</body>
+</html>

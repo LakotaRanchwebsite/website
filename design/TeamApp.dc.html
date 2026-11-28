@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ranch team phone app</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0}
+a{color:#8b2a1c}a:hover{color:#5e1a10}
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;background:#f6efe2;font-family:'Source Sans 3',sans-serif;color:#2b1a10;display:flex;flex-direction:column;overflow:hidden">
+<header style="background:#2b1a10;color:#f6ead4;padding:16px 16px 12px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><div style="font-family:Oswald,sans-serif;font-size:26px;font-weight:600">Hi, {{who}}</div><div style="font-size:14px;color:#e8d9bd">Fri, Nov 27</div></div>
+<div role="group" aria-label="Demo: switch person" style="display:flex;background:#3d2a1b;border-radius:10px;padding:3px"><sc-for list="{{people}}" as="p" hint-placeholder-count="3"><button type="button" onClick="{{p.pick}}" style="{{p.style}}">{{p.label}}</button></sc-for></div>
+</header>
+
+<div style="flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:14px">
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<sc-for list="{{actions}}" as="a" hint-placeholder-count="4"><button type="button" style="min-height:64px;border:0;border-radius:14px;background:{{a.bg}};color:#fff;font:inherit;font-weight:700;font-size:16px;padding:10px;cursor:pointer;text-align:left">{{a.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{hasAlerts}}" hint-placeholder-val="{{ true }}">
+<div style="background:#fff5ee;border:2px solid #c9542f;border-radius:14px;padding:12px 14px">
+<div style="font-family:Oswald,sans-serif;font-size:19px;font-weight:600;color:#8b2a1c;margin-bottom:4px">Needs attention</div>
+<sc-for list="{{alerts}}" as="x" hint-placeholder-count="2"><div style="padding:6px 0;border-top:1px solid #f1d6c8;font-size:15px">{{x}}</div></sc-for>
+</div>
+</sc-if>
+
+<div style="background:#fff;border:1px solid #e0d2ba;border-radius:14px;padding:12px 14px">
+<div style="font-family:Oswald,sans-serif;font-size:19px;font-weight:600;margin-bottom:4px">Today</div>
+<sc-for list="{{today}}" as="t" hint-placeholder-count="4">
+<div style="display:flex;gap:10px;padding:9px 0;border-top:1px solid #efe4d2"><div style="width:68px;flex:none;font-weight:700;color:#2f4a2c;font-size:15px">{{t.when}}</div><div style="flex:1;min-width:0"><div style="font-weight:600;font-size:15px">{{t.what}}</div><div style="font-size:13px;color:#6d5a45">{{t.detail}}</div></div></div>
+</sc-for>
+</div>
+
+<div style="background:#fff;border:1px solid #e0d2ba;border-radius:14px;padding:12px 14px">
+<div style="font-family:Oswald,sans-serif;font-size:19px;font-weight:600;margin-bottom:4px">New requests · {{reqCount}}</div>
+<sc-for list="{{requests}}" as="r" hint-placeholder-count="3">
+<div style="padding:9px 0;border-top:1px solid #efe4d2"><div style="display:flex;justify-content:space-between;gap:8px"><b style="font-size:15px">{{r.kind}}</b><span style="font-size:12px;color:#6d5a45">{{r.ago}}</span></div><div style="font-size:14px">{{r.text}}</div></div>
+</sc-for>
+</div>
+</div>
+
+<nav aria-label="App sections" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#fff;border-top:1px solid #e0d2ba;padding:6px 4px 10px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button type="button" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+constructor(p){super(p);this.state={who:'Laurel',tab:'Today'};}
+renderVals(){
+const s=this.state;
+const people=['Laurel','Jeremy','Jill'].map(l=>({label:l,pick:()=>this.setState({who:l}),style:'flex:1;font:inherit;font-weight:700;font-size:15px;min-height:40px;border:0;border-radius:8px;cursor:pointer;'+(s.who===l?'background:#e8b86b;color:#2b1a10':'background:transparent;color:#f6ead4')}));
+const G='#2f4a2c',R='#8b2a1c',B='#5a4330';
+const D={
+Laurel:{actions:[['Add a calf',R],['Assign a chore',G],['Post to Instagram',B],['Report a problem',R]],
+alerts:['Sittenham water check is 4 days overdue','Truck 2 has a flat tire'],
+today:[['7:00','Chores: 2 of 7 done','Sam is on the petting zoo and herd move'],['8:30','Move cow herd to LR19','Open the north gate first'],['Tue 10:00','Mobile petting zoo','Remington library story time']],
+req:[['Mobile petting zoo','2 h','Pearson Elementary, a visit in March'],['Event inquiry','Yesterday','Birthday for 40 at the pavilion, May 9'],['Photography','Yesterday','Family portraits, early December']]},
+Jeremy:{actions:[['Add a calf',R],['Weigh-in',G],['Mark semen sold',B],['Post to Instagram',B]],
+alerts:['Bull Test weigh-in due Monday','4 herd rows still marked Check'],
+today:[['6:00 Sat','Guided whitetail hunt','2 hunters · north woods stand'],['11:00','Consulting call','150 acres, 40 head, grass finishing'],['2:00','Record Devon Corner','Episode on summer heat']],
+req:[['Semen order','1 h','10 straws of Buckeye P60, ship to Ohio'],['Consulting','3 h','Wants a grass-finishing plan'],['Guided hunt','Yesterday','2 hunters, first week of December'],['Podcast question','2 days','How do Devons handle summer heat?']]},
+Jill:{actions:[['Mark sold out',R],['Pickups list',G],['Boarding check-in',B],['Store QR code',B]],
+alerts:['Ribeye down to 3 packages'],
+today:[['10:00','Pickup: Maria G.','Ribeye x2, ground beef x3 · Venmo'],['12:30','Pickup: Tom R.','Bulk Special, 25 lb ground chuck · Cash'],['4:00','Pickup: Dana W.','Pork chops x2, eggs x2 · Venmo'],['Sun 9:00','Boarding check-in','Max, 3 nights']],
+req:[['Farm store order','10 min','Dana W., pork chops and eggs for 4 pm'],['Dog boarding','30 min','Bella, Dec 20 to 27'],['Chapel','Yesterday','Small wedding, about 30 guests']]}};
+const d=D[s.who];
+const tabs=['Today','Herd','Map','Store','More'].map(l=>({label:l,pick:()=>this.setState({tab:l}),style:'font:inherit;font-weight:700;font-size:13px;min-height:48px;border:0;background:none;cursor:pointer;border-top:3px solid '+(s.tab===l?'#8b2a1c':'transparent')+';color:'+(s.tab===l?'#8b2a1c':'#6d5a45')}));
+return {who:s.who,people,tabs,
+actions:d.actions.map(a=>({label:a[0],bg:a[1]})),
+alerts:d.alerts,hasAlerts:d.alerts.length>0,
+today:d.today.map(t=>({when:t[0],what:t[1],detail:t[2]})),
+requests:d.req.map(r=>({kind:r[0],ago:r[1],text:r[2]})),reqCount:d.req.length};
+}
+}
+</script>
+</body>
+</html>
