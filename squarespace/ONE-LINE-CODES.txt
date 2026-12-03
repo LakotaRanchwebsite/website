@@ -25,3 +25,5 @@ Visit (/lakota-visit)
 Graze It! (/lakota-graze-it)
 <script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="8-graze-it"></script>
 
+The Lakota Story (/lakota-story)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="9-lakota-story"></script>
