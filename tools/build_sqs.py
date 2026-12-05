@@ -51,5 +51,5 @@ dcMount(document.getElementById('lk-{key}'),'lk-tpl-{key}',Component);
 }})();</script>
 '''
   open(OUT+out,'w').write(snip);print(f'{out:34s}{len(snip)//1024:6d} KB missing {miss}')
-for n,f,t in [('Main','1-home.html','Home'),('Cattle','2-cattle.html','Cattle & Genetics'),('Bull','3-sire.html','Sire detail'),('Store','4-farm-store.html','Farm Store'),('Consulting','5-consulting.html','Consulting'),('Junior','6-junior-ranchers.html','Junior Ranchers'),('Visit','7-visit.html','Visit Lakota'),('Game','8-graze-it.html','Graze It!')]:
+for n,f,t in [('Main','1-home.html','Home'),('Cattle','2-cattle.html','Cattle & Genetics'),('Bull','3-sire.html','Sire detail'),('Store','4-farm-store.html','Farm Store'),('Consulting','5-consulting.html','Consulting'),('Junior','6-junior-ranchers.html','Junior Ranchers'),('Visit','7-visit.html','Booking at Lakota'),('Game','8-graze-it.html','Graze It!')]:
   build(n,f,t)
