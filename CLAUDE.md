@@ -39,9 +39,10 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 6-junior-ranchers.txt | /lakota-junior-ranchers |
   | 7-visit.txt | /lakota-visit |
   | 8-graze-it.txt | /lakota-graze-it |
+  | 9-lakota-story.txt | /lakota-story (history: catalog story merged with the old site) |
   Code Block scripts do not run while you are logged in to Squarespace; check pages in a private window.
 - **design/**: the source pages (.dc.html) from the Claude design canvas. The squarespace/ files are built from these.
-  Main = home, Cattle, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
+  Main = home, Story = The Lakota Story, Cattle, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
   Feed = Who's Hungry? (removed from the site for now). AddAnimal, Admin, Chores and TeamApp are early ranch-app screens, not website pages.
 - **images/**: every photo and sprite. Pages refer to them as /_blob/<id>; images/blobmap.json maps id → file.
 - **brand/**: logos, favicons (skull with full horns, transparent), coloring pages PDF, petting zoo photos,
