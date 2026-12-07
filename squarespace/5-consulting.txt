@@ -32,7 +32,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <div style="flex:1 1 460px;padding:clamp(32px,5vw,72px) 4vw;display:flex;flex-direction:column;gap:14px;justify-content:center">
 <p style="margin:0;font-family:Oswald,sans-serif;font-size:17px;color:#e2c78e">Farm consulting with Jeremy Engh</p>
 <h1 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(34px,4.6vw,52px);line-height:1.05">Finish cattle on grass. Build soil while you do it.</h1>
-<p style="margin:0;font-size:18px;max-width:34em">Decades of breeding, grazing and performance records from Lakota, put to work on your farm. Jeremy and Jerry Engh have judged cattle and evaluated herds for more than 50 years, visiting over 500 farms across the country. Jeremy's daughter, Laurel, is training to join the work.</p>
+<p style="margin:0;font-size:18px;max-width:34em">At Lakota we work with nature, not against it, and Jeremy can help you do the same. Decades of breeding, grazing and performance records from Lakota, put to work on your farm. Jeremy and Jerry Engh have judged cattle and evaluated herds for more than 50 years, visiting over 500 farms across the country. Jeremy's daughter, Laurel, is training to join the work.</p>
 <p style="margin:0;font-size:15px;color:#d9e2d6">Day rate: [CONFIRM. The previous site listed $500 a day plus travel and expenses.] References available on request.</p>
 <a href="#book" style="align-self:flex-start;background:#e2c78e;color:#2a1513;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:8px">Request a consultation</a>
 </div>
