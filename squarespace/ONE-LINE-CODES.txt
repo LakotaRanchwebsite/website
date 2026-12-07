@@ -27,3 +27,6 @@ Graze It! (/lakota-graze-it)
 
 The Lakota Story (/lakota-story)
 <script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="9-lakota-story"></script>
+
+Management Philosophy (/lakota-management)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="10-management"></script>
