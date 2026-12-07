@@ -30,7 +30,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <section style="background:#7a2329;color:#f3ead7;padding:clamp(44px,6vw,80px) 4vw"><div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:14px">
 <p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#e2c78e">VISIT LAKOTA</p>
 <h1 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(38px,5vw,60px);line-height:1.05">726 acres of Virginia, open to visitors</h1>
-<p style="margin:0;font-size:19px;max-width:40em;line-height:1.5">Celebrate in the Lakota Chapel, board your dog, book a hunt, shop the Farm Store or just come say hello to the animals.</p>
+<p style="margin:0;font-size:19px;max-width:40em;line-height:1.5">Come see a family ranch that works with nature, not against it. Celebrate in the Lakota Chapel, board your dog, book a hunt, shop the Farm Store or just come say hello to the animals.</p>
 <nav aria-label="On this page" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px"><a href="#weddings" style="background:#f3ead7;color:#7a2329;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:99px">Weddings</a><a href="#kennels" style="background:#f3ead7;color:#7a2329;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:99px">Kennels &amp; dogs</a><a href="#hunt" style="background:#f3ead7;color:#7a2329;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:99px">Hunting</a><a href="#more" style="background:#f3ead7;color:#7a2329;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:99px">Photos, digs &amp; filming</a><a href="#find-us" style="background:#f3ead7;color:#7a2329;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:99px">Find us</a><a href="/lakota-farm-store" style="background:#f3ead7;color:#7a2329;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:99px">Farm Store</a><a href="/lakota-junior-ranchers" style="background:#f3ead7;color:#7a2329;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:99px">Petting zoo</a></nav>
 </div></section>
 <section id="weddings" style="background:#fffaf1;color:#2a1513;padding:clamp(40px,5vw,72px) 4vw;border-top:1px solid #e3d8c3">
@@ -88,7 +88,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </form>
 </div></section>
 <footer style="background:#2a1513;color:#e6dcc7;padding:36px 4vw;display:flex;flex-wrap:wrap;gap:24px 48px;font-size:15px">
-<div><div style="font-family:Rye,serif;font-size:22px;color:#f3ead7">Lakota Ranch</div>9272 Big Horn Rd, Remington, VA 22734<br>Farm store open daily, sunup to sundown</div>
+<div><div style="font-family:Rye,serif;font-size:22px;color:#f3ead7">Lakota Ranch</div><div style="font-style:italic;color:#e2c78e;margin:2px 0 6px">Working with nature, not against it.</div>9272 Big Horn Rd, Remington, VA 22734<br>Farm store open daily, sunup to sundown</div>
 <div>Cattle, hunts, stock dogs, wholesale<br>Jeremy Engh · (540) 718-1139</div>
 <div>Farm store, boarding, weddings<br>Jill Engh · (540) 848-5298</div>
 <div>Events &amp; puppies<br>Laurel Engh · (540) 216-4782</div>

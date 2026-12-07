@@ -31,7 +31,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <section style="padding:clamp(32px,5vw,64px) 4vw 24px;max-width:1240px;margin:0 auto">
 <p style="margin:0;font-family:Oswald,sans-serif;color:#3e5546;font-size:16px">Lakota's Devon Genetics</p>
 <h1 style="margin:4px 0 10px;font-family:Rye,serif;font-weight:400;font-size:clamp(36px,5vw,54px);line-height:1.05">Proven on grass, ready when you are</h1>
-<p style="margin:0;font-size:18px;max-width:40em">Bulls for sale or lease, semen, embryos, females and feeders from the largest grass-fed Devon herd in the U.S. Every animal is registered with Red Devon USA and backed by decades of weights, scans and carcass data.</p>
+<p style="margin:0;font-size:18px;max-width:40em">Bulls for sale or lease, semen, embryos, females and feeders from the largest grass-fed Devon herd in the U.S. Every animal is registered with Red Devon USA and backed by decades of weights, scans and carcass data. Like the land they graze, Lakota cattle are bred to work with nature: they thrive on grass alone, with no grain and no supplemental feed.</p>
 <div role="tablist" aria-label="Product type" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:24px">
 <sc-for list="{{tabs}}" as="tb" hint-placeholder-count="6">
 <button type="button" role="tab" aria-selected="{{tb.on}}" onClick="{{tb.pick}}" style="{{tb.style}}">{{tb.label}}</button>
