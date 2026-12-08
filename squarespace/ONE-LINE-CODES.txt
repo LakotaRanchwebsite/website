@@ -30,3 +30,15 @@ The Lakota Story (/lakota-story)
 
 Management Philosophy (/lakota-management)
 <script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="10-management"></script>
+
+Kennels & Stock Dogs (/lakota-kennels)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="11-kennels"></script>
+
+Lakota Weddings (/lakota-weddings)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="12-weddings"></script>
+
+Lakota Hunt Club (/lakota-hunt-club)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="13-hunt-club"></script>
+
+Pop-Up Petting Zoo (/lakota-petting-zoo)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="14-petting-zoo"></script>
