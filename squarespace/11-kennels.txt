@@ -58,7 +58,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:12px">
 <p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#e2c78e">CONTACT US</p>
 <h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(30px,4vw,44px);color:#e2c78e">Book boarding or ask about puppies</h2>
-<p style="margin:0;font-size:18px;line-height:1.5">Call or send a message. Puppies, training and boarding are all handled by Laurel.</p><p style="margin:0;font-size:17px;line-height:1.7">9272 Big Horn Rd, Remington, VA 22734<br>Laurel Engh · <a href="tel:5402164782" style="color:#e2c78e">(540) 216-4782</a><br>Email: <a href="mailto:enghs@icloud.com" style="color:#e2c78e">enghs@icloud.com</a></p>
+<p style="margin:0;font-size:18px;line-height:1.5">Call or send a message. Puppies, training and boarding are all handled by Laurel.</p><p style="margin:0;font-size:17px;line-height:1.7">9272 Big Horn Rd, Remington, VA 22734<br>Laurel Engh · <a href="tel:5402164782" style="color:#e2c78e">(540) 216-4782</a><br>Email: <a href="mailto:laurelengh08@gmail.com" style="color:#e2c78e">laurelengh08@gmail.com</a></p>
 </div>
 <form style="flex:1 1 420px;background:#fffaf1;color:#2a1513;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px">
 <sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
