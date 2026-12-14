@@ -12,3 +12,6 @@ Code to paste back in (design/Main.dc.html and squarespace/1-home.txt):
 ```
 
 The footer link "Red Devon USA registry search" is still on the home page.
+
+Update Dec 14, 2026: a "Red Devon USA website & registry" link now sits under "Join the Devon community"
+in the Cattle & Farming section of the home page, next to a link to devoncattle.com.
