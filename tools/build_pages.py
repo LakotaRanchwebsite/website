@@ -15,7 +15,7 @@ PAGES = {
   'Bull': ('3-sire', 'Sire detail', '/lakota-sire'),
   'Store': ('4-farm-store', 'Farm Store', '/lakota-farm-store'),
   'Consulting': ('5-consulting', 'Consulting', '/lakota-consulting'),
-  'Junior': ('6-junior-ranchers', 'Junior Ranchers', '/lakota-junior-ranchers'),
+  'Junior': ('6-junior-ranchers', 'Junior Ranchers and Petting Zoo', '/lakota-junior-ranchers'),
   'Visit': ('7-visit', 'Booking at Lakota', '/lakota-visit'),
   'Game': ('8-graze-it', 'Graze It!', '/lakota-graze-it'),
   'Story': ('9-lakota-story', 'The Lakota Story', '/lakota-story'),
