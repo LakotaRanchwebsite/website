@@ -57,6 +57,17 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </div>
 </section>
 
+<section style="padding:0 4vw clamp(40px,6vw,72px);max-width:1240px;margin:0 auto">
+<figure style="margin:0;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:20px">
+<img src="https://lakotaranchwebsite.github.io/website/images/981c7a39394916c4e2918c7f552640fa.jpg" alt="Jeremy Engh, Ty Foster and Susan Simmons standing in a green pasture with red cattle grazing behind them at Edgewood Operations" loading="lazy" width="323" height="323" style="flex:0 1 323px;width:100%;max-width:323px;height:auto;border-radius:8px;display:block">
+<figcaption style="flex:1 1 300px;display:flex;flex-direction:column;gap:8px">
+<p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">ON THE ROAD</p>
+<p style="margin:0;font-family:Rye,serif;font-size:clamp(22px,3vw,28px);color:#7a2329;line-height:1.2">Edgewood Operations, Monticello, Florida</p>
+<p style="margin:0;font-size:17px;line-height:1.5">Jeremy Engh, Ty Foster and Susan Simmons at Susan's farm, Edgewood Operations, in Monticello, Florida.</p>
+</figcaption>
+</figure>
+</section>
+
 <section id="management" style="padding:clamp(32px,5vw,56px) 4vw;max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between"><div style="flex:1 1 420px"><p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">LAND &amp; HERD MANAGEMENT</p><h2 style="margin:4px 0 6px;font-family:Rye,serif;font-weight:400;font-size:clamp(28px,4vw,38px);color:#7a2329">Our management philosophy</h2><p style="margin:0;font-size:17px;line-height:1.5">Holistic land management, cattle that must finish on grass, and decades of records to prove it. Everything Jeremy teaches, Lakota does first.</p></div><a href="/lakota-management" style="background:#3e5546;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">Read our management philosophy</a></section>
 <section style="background:#2a1513;color:#f3ead7;padding:clamp(36px,5vw,64px) 4vw">
 <div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px">
