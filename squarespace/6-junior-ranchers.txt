@@ -122,6 +122,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <li>Help support the farm by picking something up in the store</li>
 </ul>
 <p style="margin:0;font-size:15px">9272 Big Horn Rd, Remington, VA</p>
+<video src="https://lakotaranchwebsite.github.io/website/images/petting-zoo/hen-and-chicks.mp4" poster="https://lakotaranchwebsite.github.io/website/images/petting-zoo/hen-and-chicks-poster.jpg" controls muted playsinline preload="none" aria-label="Video: a hen and her fluffy chicks pecking at a red feeder in the grass" style="width:220px;max-width:100%;aspect-ratio:9/16;border-radius:12px;background:#000;display:block;margin:8px auto 0"></video>
 </div>
 <div id="zuber" style="flex:2 1 560px;background:#eaefe6;border:2px solid #5d7356;border-radius:16px;padding:20px;display:flex;flex-wrap:wrap;align-items:flex-start;gap:18px">
 <div style="flex:1 1 280px;display:flex;flex-direction:column;gap:8px"><h2 style="margin:0;font-family:Oswald,sans-serif;font-size:26px;color:#3e5546">Zoo-ber Eats: scraps for the animals</h2>
