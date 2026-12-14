@@ -25,6 +25,7 @@ PAGES = {
   'Hunt': ('13-hunt-club', 'Lakota Hunt Club', '/lakota-hunt-club'),
   # 'Zoo' (14-petting-zoo) was merged into Junior Ranchers (#popup) on Dec 14, 2026; 14-petting-zoo.txt now just forwards there.
   'Wildlife': ('15-wildlife', 'Lakota Wildlife', '/lakota-wildlife'),
+  'Podcast': ('16-podcast', 'The Devon Corner Podcast', '/lakota-podcast'),
 }
 SLUG = {k: v[2] for k, v in PAGES.items()}
 SLUG['Feed'] = '/lakota-junior-ranchers'
