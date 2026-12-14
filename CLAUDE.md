@@ -44,7 +44,7 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 11-kennels.txt | /lakota-kennels (Kennels & Stock Dogs) |
   | 12-weddings.txt | /lakota-weddings (Lakota Weddings and the chapel) |
   | 13-hunt-club.txt | /lakota-hunt-club (Lakota Hunt Club) |
-  | 14-petting-zoo.txt | /lakota-petting-zoo (Pop-Up Petting Zoo: the mobile zoo; the free on-ranch zoo stays on Junior Ranchers) |
+  | 14-petting-zoo.txt | /lakota-petting-zoo: now only forwards to /lakota-junior-ranchers#popup (the Pop-Up Petting Zoo was merged into Junior Ranchers Dec 14, 2026) |
   | 15-wildlife.txt | /lakota-wildlife (Lakota Wildlife: the wild animals on the ranch; photos and info to come) |
   Code Block scripts do not run while you are logged in to Squarespace; check pages in a private window.
 - **design/**: the source pages (.dc.html) from the Claude design canvas. The squarespace/ files are built from these.

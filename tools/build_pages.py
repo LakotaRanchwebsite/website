@@ -23,11 +23,12 @@ PAGES = {
   'Kennels': ('11-kennels', 'Kennels & Stock Dogs', '/lakota-kennels'),
   'Weddings': ('12-weddings', 'Lakota Weddings', '/lakota-weddings'),
   'Hunt': ('13-hunt-club', 'Lakota Hunt Club', '/lakota-hunt-club'),
-  'Zoo': ('14-petting-zoo', 'Pop-Up Petting Zoo', '/lakota-petting-zoo'),
+  # 'Zoo' (14-petting-zoo) was merged into Junior Ranchers (#popup) on Dec 14, 2026; 14-petting-zoo.txt now just forwards there.
   'Wildlife': ('15-wildlife', 'Lakota Wildlife', '/lakota-wildlife'),
 }
 SLUG = {k: v[2] for k, v in PAGES.items()}
 SLUG['Feed'] = '/lakota-junior-ranchers'
+SLUG['Zoo'] = '/lakota-junior-ranchers#popup'
 HEAD = '''<style>
 html,body{overflow-x:hidden}
 /* hide the Squarespace site header and footer on this page; the Lakota menu is built in */
