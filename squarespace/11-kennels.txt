@@ -67,7 +67,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </form>
 </div></section>
 <footer style="background:#2a1513;color:#e6dcc7;padding:36px 4vw;display:flex;flex-wrap:wrap;gap:24px 48px;font-size:15px">
-<div><div style="font-family:Rye,serif;font-size:22px;color:#f3ead7">Lakota Ranch</div><div style="font-style:italic;color:#e2c78e;margin:2px 0 6px">Working with nature, not against it.</div>9272 Big Horn Rd, Remington, VA 22734<br>Farm store open daily, sunup to sundown</div>
+<div><img src="https://lakotaranchwebsite.github.io/website/brand/logo_decal_cream_web.png" alt="Lakota Ranch, Remington, Virginia: longhorn skull logo" style="width:180px;height:auto;display:block;margin:0 0 10px"><div style="font-style:italic;color:#e2c78e;margin:2px 0 6px">Working with nature, not against it.</div>9272 Big Horn Rd, Remington, VA 22734<br>Farm store open daily, sunup to sundown</div>
 <div>Cattle, hunts, stock dogs, wholesale<br>Jeremy Engh · (540) 718-1139</div>
 <div>Farm store, boarding, weddings<br>Jill Engh · (540) 848-5298</div>
 <div>Events &amp; puppies<br>Laurel Engh · (540) 216-4782</div>
