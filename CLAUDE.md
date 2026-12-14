@@ -5,8 +5,8 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
 
 ## Who's who
 - **Jeremy Engh**: owner. (540) 718-1139
-- **Laurel Engh**: Jeremy's daughter and ranch manager. Owns this Claude account. (540) 216-4782
-- **Jill**: Farm Store, kennels and chapel. (540) 848-5298
+- **Laurel Engh**: Jeremy's daughter and ranch manager; Farm Store, boarding, kennels and puppies. Owns this Claude account. (540) 216-4782
+- **Jill**: weddings and the chapel. (540) 848-5298
 - **Cory Rouse**: designed and built the site with Claude.
 - Family email on the site: enghs@icloud.com
 
