@@ -24,6 +24,7 @@ PAGES = {
   'Weddings': ('12-weddings', 'Lakota Weddings', '/lakota-weddings'),
   'Hunt': ('13-hunt-club', 'Lakota Hunt Club', '/lakota-hunt-club'),
   'Zoo': ('14-petting-zoo', 'Pop-Up Petting Zoo', '/lakota-petting-zoo'),
+  'Wildlife': ('15-wildlife', 'Lakota Wildlife', '/lakota-wildlife'),
 }
 SLUG = {k: v[2] for k, v in PAGES.items()}
 SLUG['Feed'] = '/lakota-junior-ranchers'

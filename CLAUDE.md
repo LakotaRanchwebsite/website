@@ -45,10 +45,11 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 12-weddings.txt | /lakota-weddings (Lakota Weddings and the chapel) |
   | 13-hunt-club.txt | /lakota-hunt-club (Lakota Hunt Club) |
   | 14-petting-zoo.txt | /lakota-petting-zoo (Pop-Up Petting Zoo: the mobile zoo; the free on-ranch zoo stays on Junior Ranchers) |
+  | 15-wildlife.txt | /lakota-wildlife (Lakota Wildlife: the wild animals on the ranch; photos and info to come) |
   Code Block scripts do not run while you are logged in to Squarespace; check pages in a private window.
 - **design/**: the source pages (.dc.html) from the Claude design canvas. The squarespace/ files are built from these.
   Main = home, Story = The Lakota Story, Management = Management Philosophy, Cattle, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
-  Kennels, Weddings, Hunt = Hunt Club, Zoo = Pop-Up Petting Zoo, Feed = Who's Hungry? (removed from the site for now). AddAnimal, Admin, Chores and TeamApp are early ranch-app screens, not website pages.
+  Kennels, Weddings, Hunt = Hunt Club, Zoo = Pop-Up Petting Zoo, Wildlife = Lakota Wildlife, Feed = Who's Hungry? (removed from the site for now). AddAnimal, Admin, Chores and TeamApp are early ranch-app screens, not website pages.
 - **images/**: every photo and sprite. Pages refer to them as /_blob/<id>; images/blobmap.json maps id → file.
   The bloodline photo galleries on 2-cattle.txt load straight from https://lakotaranchwebsite.github.io/website/images/ to keep the page small.
 - **brand/**: logos, favicons (skull with full horns, transparent), coloring pages PDF, petting zoo photos,

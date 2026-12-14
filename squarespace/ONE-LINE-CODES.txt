@@ -42,3 +42,6 @@ Lakota Hunt Club (/lakota-hunt-club)
 
 Pop-Up Petting Zoo (/lakota-petting-zoo)
 <script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="14-petting-zoo"></script>
+
+Lakota Wildlife (/lakota-wildlife)
+<script src="https://lakotaranchwebsite.github.io/website/loader.js" data-page="15-wildlife"></script>
