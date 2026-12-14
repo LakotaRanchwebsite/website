@@ -1,4 +1,4 @@
 # Home page slideshow: one photo per line, shown in this order, looping.
 # Format: file name (without -1600.jpg / -800.jpg) | short description for screen readers
 # Add a photo with: python3 tools/add_slide.py photo.jpg "Description"
-01-the-lakota-crew-out-in-a-summer-pasture | The Lakota crew out in a summer pasture
+01-lakota-crew-in-the-meadow | The Lakota crew out in a summer pasture
