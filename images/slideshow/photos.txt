@@ -3,3 +3,15 @@
 # Add a photo with: python3 tools/add_slide.py photo.jpg "Description"
 01-lakota-crew-in-the-meadow | The Lakota crew out in a summer pasture
 02-lakota-devon-herd-grazing-under-a-sunset | Lakota Devon herd grazing under a sunset sky
+03-three-generations-of-the-engh-family-at | Three generations of the Engh family at Lakota
+04-the-engh-family-on-the-lakota-circa-1990 | The Engh family on the Lakota Circa 1990 stone
+05-the-engh-family-in-the-pasture-with-the | The Engh family in the pasture with the Devon herd
+06-the-lakota-family-and-crew-together-on-t | The Lakota family and crew together on the ranch
+07-kids-riding-a-four-wheeler-along-the-ran | Kids riding a four-wheeler along the ranch fence
+08-the-lakota-team-with-their-ribbons-at-a | The Lakota team with their ribbons at a Devon show
+09-bottle-feeding-a-devon-calf-in-the-barn | Bottle-feeding a Devon calf in the barn
+10-laurel-and-jeremy-engh-with-a-blue-ribbo | Laurel and Jeremy Engh with a blue ribbon
+11-laurel-with-her-ribbon-winning-devon-hei | Laurel with her ribbon-winning Devon heifer
+12-the-lakota-ranch-display-at-a-devon-catt | The Lakota Ranch display at a Devon cattle show
+13-the-lakota-family-with-ribbons-at-a-red | The Lakota family with ribbons at a Red Devon show
+14-the-crew-at-the-cattle-pens-on-a-working | The crew at the cattle pens on a working day

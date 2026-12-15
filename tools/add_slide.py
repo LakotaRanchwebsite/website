@@ -3,7 +3,7 @@
 Run from the repo root:
     python3 tools/add_slide.py path/to/photo.jpg "Short description of the photo"
 
-It makes two resized copies in images/slideshow/ (1600 px and 800 px wide, GPS and
+It makes two resized copies in images/slideshow/ (fit inside 1600x1200 and 800x600, GPS and
 camera data removed) and adds a line to images/slideshow/photos.txt. Push to main and
 the new photo joins the loop in about 10 minutes. To remove a photo, delete its line
 in photos.txt. To change the order, move the lines.
@@ -27,8 +27,7 @@ def main():
     im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
     for w in (1600, 800):
         c = im.copy()
-        if c.width > w:
-            c = c.resize((w, round(c.height * w / c.width)), Image.LANCZOS)
+        c.thumbnail((w, w * 3 // 4), Image.LANCZOS)  # tall photos are capped by height, so they stay small
         c.save(os.path.join(DIR, '%s-%d.jpg' % (name, w)), 'JPEG', quality=80, optimize=True, progressive=True)
     lines = [l for l in lines if l.strip()] + ['%s | %s' % (name, alt)]
     open(LIST, 'w').write('\n'.join(lines) + '\n')

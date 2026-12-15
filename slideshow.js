@@ -10,16 +10,39 @@
   var DELAY = 5000, FADE = 1200;
   var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function img(name, alt, eager) {
-    var i = document.createElement('img');
-    i.src = base + name + '-1600.jpg';
-    i.srcset = base + name + '-800.jpg 800w, ' + base + name + '-1600.jpg 1600w';
-    i.sizes = '(max-width: 1000px) 100vw, 1000px';
-    i.alt = alt;
-    i.loading = eager ? 'eager' : 'lazy';
-    i.decoding = 'async';
-    i.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity ' + FADE + 'ms ease';
-    return i;
+  // Each slide: a blurred, darkened copy fills the frame, and the photo sits on top whole,
+  // so tall and square photos are never cropped.
+  var IMG_CSS = 'position:absolute;inset:0;width:100%;height:100%;display:block;';
+  function slide(name, alt, eager, photo) {
+    var wrap = document.createElement('div');
+    wrap.style.cssText = 'position:absolute;inset:0;opacity:0;transition:opacity ' + FADE + 'ms ease';
+    var bg = document.createElement('img');
+    bg.setAttribute('data-src', base + name + '-800.jpg');
+    bg.alt = '';
+    bg.setAttribute('aria-hidden', 'true');
+    bg.style.cssText = IMG_CSS + 'object-fit:cover;filter:blur(18px) brightness(.55);transform:scale(1.15)';
+    if (!photo) {
+      photo = document.createElement('img');
+      photo.sizes = '(max-width: 1000px) 100vw, 1000px';
+      photo.setAttribute('data-srcset', base + name + '-800.jpg 800w, ' + base + name + '-1600.jpg 1600w');
+      photo.setAttribute('data-src', base + name + '-1600.jpg');
+      photo.alt = alt;
+      photo.decoding = 'async';
+    }
+    photo.style.cssText = IMG_CSS + 'object-fit:contain';
+    wrap.appendChild(bg);
+    wrap.appendChild(photo);
+    if (eager) load(wrap);
+    return wrap;
+  }
+  // Photos are only downloaded when their turn is near, so visitors don't pay for the whole loop.
+  function load(wrap) {
+    var ims = wrap.querySelectorAll('img[data-src]');
+    for (var i = 0; i < ims.length; i++) {
+      if (ims[i].getAttribute('data-srcset')) ims[i].srcset = ims[i].getAttribute('data-srcset');
+      ims[i].src = ims[i].getAttribute('data-src');
+      ims[i].removeAttribute('data-src');
+    }
   }
 
   fetch(base + 'photos.txt', { cache: 'no-cache' })
@@ -31,14 +54,13 @@
         .filter(function (p) { return /^[0-9A-Za-z-]+$/.test(p.name); });
       if (!list.length) return;
       var first = box.querySelector('img');
-      var slides = [];
-      list.forEach(function (p, k) {
-        var el = (first && slides.indexOf(first) < 0 && first.getAttribute('data-name') === p.name) ? first : img(p.name, p.alt, k === 0);
-        el.style.transition = 'opacity ' + FADE + 'ms ease';
-        if (el !== first) box.appendChild(el);
-        slides.push(el);
+      if (first) first.parentNode.removeChild(first);
+      var slides = list.map(function (p, k) {
+        var reuse = (k === 0 && first && first.getAttribute('data-name') === p.name) ? first : null;
+        var el = slide(p.name, p.alt, k === 0, reuse);
+        box.appendChild(el);
+        return el;
       });
-      if (first && slides.indexOf(first) < 0) first.parentNode.removeChild(first);
       slides.forEach(function (s, k) { s.style.opacity = k === 0 ? '1' : '0'; s.setAttribute('aria-hidden', k === 0 ? 'false' : 'true'); });
       if (slides.length < 2) return;
 
@@ -59,8 +81,8 @@
       function show(k) {
         slides[cur].style.opacity = '0'; slides[cur].setAttribute('aria-hidden', 'true');
         cur = (k + slides.length) % slides.length;
-        slides[cur].loading = 'eager';
-        slides[(cur + 1) % slides.length].loading = 'eager'; // fetch the next one ahead of time
+        load(slides[cur]);
+        load(slides[(cur + 1) % slides.length]); // fetch the next one ahead of time
         slides[cur].style.opacity = '1'; slides[cur].setAttribute('aria-hidden', 'false');
         btns.forEach(function (b, j) { b.style.background = j === cur ? '#f3ead7' : 'transparent'; });
       }
