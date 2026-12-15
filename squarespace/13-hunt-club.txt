@@ -28,6 +28,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <div style="display:flex;flex-direction:column;gap:6px"><a href="/lakota-story" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;min-height:44px;box-sizing:border-box;text-align:center">The Lakota Story</a><a href="/lakota-management" style="background:#3e5546;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;min-height:44px;box-sizing:border-box;text-align:center">Management Philosophy</a></div>
 </header>
 <section style="background:#3e5546;color:#f3ead7;padding:clamp(44px,6vw,80px) 4vw"><div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:14px">
+<img src="https://lakotaranchwebsite.github.io/website/brand/lakota-hunt-club-logo-cream.png" alt="Lakota Hunt Club, Remington, VA: logo with a turkey and a whitetail buck" style="width:clamp(140px,18vw,200px);height:auto;display:block;margin:0 0 4px">
 <p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#e2c78e">LAKOTA HUNT CLUB</p>
 <h1 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(38px,5vw,60px);line-height:1.05">Hunting at Lakota Ranch</h1>
 <p style="margin:0;font-size:19px;max-width:40em;line-height:1.5">A 302-acre shooting preserve, established in 2015, on one of three landlocked farms between the Rappahannock and Hazel Rivers. Improved grass-fed pastures sit beside neighbors' soybean, corn and small grain fields.</p>
