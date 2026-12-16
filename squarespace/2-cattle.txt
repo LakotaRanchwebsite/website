@@ -146,6 +146,47 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </div>
 </section>
 
+<section id="lakota-g1" aria-label="Lakota G1" style="background:#f3ead7;color:#2a1513;padding:clamp(40px,5vw,72px) 4vw;border-top:1px solid #e3d8c3">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:24px 48px">
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">STILL WORKING IN THE LAKOTA HERD</p>
+<h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.08;color:#7a2329">Lakota G1</h2>
+<p style="margin:0;font-size:18px;line-height:1.5">Born on New Year's Day 2005, G1 is a purebred, horned Red Devon cow, bred and raised here at Lakota Ranch, and she is still an active cow in our herd today. She is what we breed for: a cow that does her job on grass, year after year, for well over a decade.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:8px 18px;font-size:15px;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:14px 16px">
+<div><b style="display:block;font-family:Oswald,sans-serif;font-size:13px;letter-spacing:.06em;color:#3e5546">REGISTRATION</b>USDF39587</div>
+<div><b style="display:block;font-family:Oswald,sans-serif;font-size:13px;letter-spacing:.06em;color:#3e5546">BORN</b>January 1, 2005</div>
+<div><b style="display:block;font-family:Oswald,sans-serif;font-size:13px;letter-spacing:.06em;color:#3e5546">BREED</b>Purebred Red Devon, horned</div>
+<div><b style="display:block;font-family:Oswald,sans-serif;font-size:13px;letter-spacing:.06em;color:#3e5546">BREEDER &amp; OWNER</b>Lakota Ranch, Remington, Va.</div>
+</div>
+</div>
+<figure style="flex:1 1 380px;margin:0"><img src="https://lakotaranchwebsite.github.io/website/images/cattle/lakota-g1.jpg" alt="Lakota G1, a horned red Devon cow, standing in tall summer grass under the trees at Lakota Ranch" loading="lazy" style="width:100%;aspect-ratio:1179/730;object-fit:cover;border-radius:12px;display:block"><figcaption style="margin-top:6px;font-size:14px;color:#5b4237">Lakota G1 on summer pasture at Lakota Ranch.</figcaption></figure>
+</div>
+<div>
+<h3 style="margin:0 0 4px;font-family:Oswald,sans-serif;font-size:26px">Her pedigree</h3>
+<p style="margin:0 0 14px;color:#5b4237">Three generations, as recorded with Red Devon USA.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px">
+<div style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:16px 18px">
+<div style="font-family:Oswald,sans-serif;font-size:13px;letter-spacing:.06em;color:#3e5546">SIRE</div>
+<div style="font-family:Oswald,sans-serif;font-size:22px;font-weight:600;color:#7a2329">Tomotley's Red Sunset <span style="font-family:'Source Sans 3',sans-serif;font-weight:400;font-size:14px;color:#5b4237">USDM14798</span></div>
+<ul style="list-style:none;margin:10px 0 0;padding:0 0 0 14px;border-left:2px solid #d8c7a6;display:flex;flex-direction:column;gap:10px;font-size:15px">
+<li><span style="color:#5b4237">Sire:</span> <b>Wadhayes Sunshine</b> <span style="color:#5b4237;font-size:14px">USDM13831</span><ul style="list-style:none;margin:4px 0 0;padding:0 0 0 14px;border-left:2px solid #e3d8c3"><li><span style="color:#5b4237">Sire:</span> Brightly Sunshine 22nd <span style="color:#5b4237;font-size:14px">GBRM22953</span></li></ul></li>
+<li><span style="color:#5b4237">Dam:</span> <b>Devonshire's K94</b> <span style="color:#5b4237;font-size:14px">USDF23196</span><ul style="list-style:none;margin:4px 0 0;padding:0 0 0 14px;border-left:2px solid #e3d8c3"><li><span style="color:#5b4237">Sire:</span> GR218 <span style="color:#5b4237;font-size:14px">USDM11281</span></li><li><span style="color:#5b4237">Dam:</span> Parker's California Belle <span style="color:#5b4237;font-size:14px">USDF19600</span></li></ul></li>
+</ul>
+</div>
+<div style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:16px 18px">
+<div style="font-family:Oswald,sans-serif;font-size:13px;letter-spacing:.06em;color:#3e5546">DAM</div>
+<div style="font-family:Oswald,sans-serif;font-size:22px;font-weight:600;color:#7a2329">Lakota's Miss BCG B28 <span style="font-family:'Source Sans 3',sans-serif;font-weight:400;font-size:14px;color:#5b4237">USDF38656</span></div>
+<ul style="list-style:none;margin:10px 0 0;padding:0 0 0 14px;border-left:2px solid #d8c7a6;display:flex;flex-direction:column;gap:10px;font-size:15px">
+<li><span style="color:#5b4237">Sire:</span> <b>Desire BCG Big George</b> <span style="color:#5b4237;font-size:14px">USDM21241</span><ul style="list-style:none;margin:4px 0 0;padding:0 0 0 14px;border-left:2px solid #e3d8c3"><li><span style="color:#5b4237">Sire:</span> GRO-615 Big George <span style="color:#5b4237;font-size:14px">USDM19330</span></li><li><span style="color:#5b4237">Dam:</span> Wymont Desire <span style="color:#5b4237;font-size:14px">USDF32665</span></li></ul></li>
+<li><span style="color:#5b4237">Dam:</span> <b>Alona CF Angel</b> <span style="color:#5b4237;font-size:14px">USDF35214</span><ul style="list-style:none;margin:4px 0 0;padding:0 0 0 14px;border-left:2px solid #e3d8c3"><li><span style="color:#5b4237">Sire:</span> Calgary Frank <span style="color:#5b4237;font-size:14px">USDM19312</span></li><li><span style="color:#5b4237">Dam:</span> Bel Devon Amy <span style="color:#5b4237;font-size:14px">USDF30134</span></li></ul></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
 <section id="lineage" style="background:#3e5546;color:#f3ead7;padding:clamp(36px,5vw,64px) 4vw">
 <div style="max-width:1240px;margin:0 auto">
 <p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#e2c78e">THE LAKOTA DEVON LINEAGE</p>
