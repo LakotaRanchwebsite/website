@@ -1,7 +1,10 @@
-"""Add a photo to the home page slideshow.
+"""Add a photo to a slideshow.
 
 Run from the repo root:
     python3 tools/add_slide.py path/to/photo.jpg "Short description of the photo"
+        (home page slideshow, images/slideshow/)
+    python3 tools/add_slide.py --folder snow path/to/photo.jpg "Short description"
+        (Devons in the Virginia snow, on the Lakota Genetics page, images/snow/)
 
 It makes two resized copies in images/slideshow/ (fit inside 1600x1200 and 800x600, GPS and
 camera data removed) and adds a line to images/slideshow/photos.txt. Push to main and
@@ -11,14 +14,18 @@ in photos.txt. To change the order, move the lines.
 import os, re, sys
 from PIL import Image, ImageOps
 
-DIR = os.path.join('images', 'slideshow')
-LIST = os.path.join(DIR, 'photos.txt')
-
-
 def main():
-    if len(sys.argv) < 3:
+    args = sys.argv[1:]
+    folder = 'slideshow'
+    if args[:1] == ['--folder'] and len(args) > 1:
+        folder, args = args[1], args[2:]
+    if len(args) < 2 or not re.match(r'^[a-z0-9-]+$', folder):
         sys.exit(__doc__)
-    src, alt = sys.argv[1], sys.argv[2].replace('|', '-').strip()
+    DIR = os.path.join('images', folder)
+    LIST = os.path.join(DIR, 'photos.txt')
+    if not os.path.isdir(DIR):
+        sys.exit('No folder %s (make it first, with a photos.txt inside)' % DIR)
+    src, alt = args[0], args[1].replace('|', '-').strip()
     lines = open(LIST).read().splitlines() if os.path.exists(LIST) else []
     used = [int(m.group(1)) for l in lines for m in [re.match(r'\s*(\d+)-', l)] if m]
     n = max(used, default=0) + 1

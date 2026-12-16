@@ -1,0 +1,8 @@
+# Devons in the Virginia snow (Lakota Genetics page): one photo per line, shown in this order, looping.
+# Format: file name (without -1600.jpg / -800.jpg) | short description for screen readers
+# Add a photo with: python3 tools/add_slide.py --folder snow photo.jpg "Description"
+01-a-horned-devon-cow-coated-in-snow-and-fr | A horned Devon cow coated in snow and frost
+02-devon-cows-standing-in-falling-snow-back | Devon cows standing in falling snow, backs covered in frost
+03-the-devon-herd-walking-through-a-snowy-p | The Devon herd walking through a snowy pasture
+04-a-devon-bull-standing-alone-in-the-snow | A Devon bull standing alone in the snow
+05-kneeling-in-the-snow-beside-a-young-devo | Kneeling in the snow beside a young Devon calf
