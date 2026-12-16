@@ -198,9 +198,10 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </div>
 </section>
 
-<section style="padding:36px 4vw;max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
-<div><h2 style="margin:0;font-family:Oswald,sans-serif;font-size:28px">Consulting with Jeremy Engh</h2><p style="margin:4px 0 0">Grass-based breeding and grazing advice for your herd.</p></div>
-<a href="/lakota-consulting" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">See consulting services</a>
+<section id="consulting" style="padding:clamp(36px,5vw,64px) 4vw;max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center">
+<figure style="flex:0 1 300px;width:100%;max-width:340px;margin:0 auto"><img src="https://lakotaranchwebsite.github.io/website/images/cattle/jeremy-crimson-clover.jpg" alt="Jeremy Engh kneeling in a field of blooming crimson clover, holding a handful of clover" loading="lazy" style="width:100%;aspect-ratio:900/1117;object-fit:cover;border-radius:12px;display:block"><figcaption style="margin-top:6px;font-size:14px;color:#5b4237">Jeremy in a stand of crimson clover.</figcaption></figure>
+<div style="flex:1 1 320px;display:flex;flex-direction:column;gap:12px;align-items:flex-start"><h2 style="margin:0;font-family:Oswald,sans-serif;font-size:28px">Consulting with Jeremy Engh</h2><p style="margin:0;font-size:17px;line-height:1.5">Grass-based breeding and grazing advice for your herd.</p><p style="margin:0;font-size:16px;font-weight:600;color:#7a2329">Contact Jeremy for pricing.</p>
+<a href="/lakota-consulting" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">See consulting services</a></div>
 </section>
 </div>
 </template>
