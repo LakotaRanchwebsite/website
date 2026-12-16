@@ -52,6 +52,8 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   Main = home, Story = The Lakota Story, Management = Management Philosophy, Cattle, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
   Kennels, Weddings, Hunt = Hunt Club, Zoo = Pop-Up Petting Zoo, Wildlife = Lakota Wildlife, Podcast = The Devon Corner episode list, Feed = Who's Hungry? (removed from the site for now). AddAnimal, Admin, Chores and TeamApp are early ranch-app screens, not website pages.
 - **images/**: every photo and sprite. Pages refer to them as /_blob/<id>; images/blobmap.json maps id → file.
+  Slideshows: the home page loop lives in images/slideshow/, and "Devons in the Virginia snow" (Lakota Genetics page) in images/snow/.
+  Each folder's photos.txt lists the photos; add one with `python3 tools/add_slide.py [--folder snow] photo.jpg "Description"`.
   The bloodline photo galleries on 2-cattle.txt load straight from https://lakotaranchwebsite.github.io/website/images/ to keep the page small.
 - **brand/**: logos, favicons (skull with full horns, transparent), coloring pages PDF, petting zoo photos,
   and the Jeremy and Laurel pixel characters.

@@ -1,12 +1,19 @@
-/* Lakota Ranch home page slideshow.
-   The page holds <div id="lk-slides"> with the first photo already in it, then loads this file.
-   The photo list lives in images/slideshow/photos.txt (one "name | description" per line),
-   so adding a photo never needs a page edit: see tools/add_slide.py. */
+/* Lakota Ranch photo slideshows.
+   A page holds <div id="lk-slides"> (home page) or <div data-lk-slides data-folder="snow">,
+   with the first photo already in it, then loads this file.
+   Each slideshow's photo list lives in images/<folder>/photos.txt (one "name | description" per line;
+   the home page uses the folder "slideshow"), so adding a photo never needs a page edit:
+   see tools/add_slide.py. */
 (function () {
-  var box = document.getElementById('lk-slides');
-  if (!box || box.getAttribute('data-ready')) return;
+  var boxes = document.querySelectorAll('#lk-slides, [data-lk-slides]');
+  for (var i = 0; i < boxes.length; i++) start(boxes[i]);
+
+  function start(box) {
+  if (box.getAttribute('data-ready')) return;
   box.setAttribute('data-ready', '1');
-  var base = 'https://lakotaranchwebsite.github.io/website/images/slideshow/';
+  var folder = box.getAttribute('data-folder') || 'slideshow';
+  if (!/^[a-z0-9-]+$/.test(folder)) return;
+  var base = 'https://lakotaranchwebsite.github.io/website/images/' + folder + '/';
   var DELAY = 5000, FADE = 1200;
   var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -94,5 +101,6 @@
       show(0);
       restart();
     })
-    .catch(function (e) { if (window.console) console.error('Lakota slideshow', e); });
+    .catch(function (e) { if (window.console) console.error('Lakota slideshow', folder, e); });
+  }
 })();
