@@ -33,7 +33,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <p style="margin:0;font-family:Oswald,sans-serif;font-size:17px;color:#e2c78e">Farm consulting with Jeremy Engh</p>
 <h1 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(34px,4.6vw,52px);line-height:1.05">Finish cattle on grass. Build soil while you do it.</h1>
 <p style="margin:0;font-size:18px;max-width:34em">At Lakota we work with nature, not against it, and Jeremy can help you do the same. Decades of breeding, grazing and performance records from Lakota, put to work on your farm. Jeremy and Jerry Engh have judged cattle and evaluated herds for more than 50 years, visiting over 500 farms across the country. Jeremy's daughter, Laurel, is training to join the work.</p>
-<p style="margin:0;font-size:15px;color:#d9e2d6">Day rate: [CONFIRM. The previous site listed $500 a day plus travel and expenses.] References available on request.</p>
+<p style="margin:0;font-size:15px;color:#d9e2d6">Contact Jeremy for pricing. References available on request.</p>
 <a href="#book" style="align-self:flex-start;background:#e2c78e;color:#2a1513;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:8px">Request a consultation</a>
 </div>
 <div style="flex:1 1 360px;padding:clamp(28px,4vw,56px) 4vw;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:center;background:#2f4236">
@@ -159,7 +159,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ways}}" as="t" hint-placeholder-count="3"><button type="button" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for></div>
 <label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Tell Jeremy about your farm<textarea rows="3" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></textarea></label>
 <button type="button" onClick="{{send}}" style="min-height:50px;border:0;border-radius:10px;background:#7a2329;color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer">Send request</button>
-<p style="margin:0;font-size:13px;color:#5b4237">Rates: [PRICE per visit / per call]. Jeremy gets an email with each request.</p>
+<p style="margin:0;font-size:13px;color:#5b4237">Contact Jeremy for pricing. Jeremy gets an email with each request.</p>
 </sc-if>
 <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
 <h2 style="margin:0;font-family:Oswald,sans-serif;font-size:30px;color:#3e5546">Thanks, your request is in</h2>
