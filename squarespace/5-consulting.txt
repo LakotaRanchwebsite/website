@@ -100,7 +100,10 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </figcaption>
 </figure>
 <figure style="margin:16px 0 0;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:20px">
-<img src="https://lakotaranchwebsite.github.io/website/images/40c988f6661f1cf51879bccde3f4dfa6.jpg" alt="Laurel Engh standing with John and Cary Robbs on a gravel drive under tall trees" loading="lazy" width="600" height="792" style="flex:0 1 323px;width:100%;max-width:323px;height:auto;border-radius:8px;display:block">
+<div style="flex:1 1 420px;max-width:620px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
+<img src="https://lakotaranchwebsite.github.io/website/images/40c988f6661f1cf51879bccde3f4dfa6.jpg" alt="Laurel Engh standing with John and Cary Robbs on a gravel drive under tall trees" loading="lazy" width="600" height="792" style="width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:8px;display:block">
+<img src="https://lakotaranchwebsite.github.io/website/images/fb7804e66c12d419ea63add8f9ec1a07.jpg" alt="A red Devon bull standing in a grassy pasture in Talladega, Alabama" loading="lazy" width="600" height="800" style="width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:8px;display:block">
+</div>
 <figcaption style="flex:1 1 300px;display:flex;flex-direction:column;gap:8px">
 <p style="margin:0;font-family:Rye,serif;font-size:clamp(22px,3vw,28px);color:#7a2329;line-height:1.2">Talladega, Alabama</p>
 <p style="margin:0;font-size:17px;line-height:1.5">Laurel with John &amp; Cary Robbs in Talladega, Alabama.</p>
