@@ -77,7 +77,8 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <sc-if value="{{isFemales}}" hint-placeholder-val="{{ true }}">
 <article style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:10px;align-items:flex-start">
 <h2 style="margin:0;font-family:Oswald,sans-serif;font-weight:600;font-size:26px;color:#7a2329">Heifers and cow-calf pairs</h2>
-<p style="margin:0;font-size:17px;line-height:1.5">Photos of our heifers and cow-calf pairs are coming soon. To ask what is available now, call Jeremy.</p>
+<p style="margin:0;font-size:17px;line-height:1.5">More photos of our heifers and cow-calf pairs are coming soon. To ask what is available now, call Jeremy.</p>
+<img src="https://lakotaranchwebsite.github.io/website/images/cattle/cow-calf-pair-1.jpg" alt="A horned Lakota Devon cow on winter pasture with her calf nursing behind her" loading="lazy" style="display:block;width:100%;max-width:800px;height:auto;border-radius:10px;border:1px solid #d8c7a6">
 <a href="tel:+15407181139" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">Call Jeremy: (540) 718-1139</a>
 </article>
 </sc-if>
