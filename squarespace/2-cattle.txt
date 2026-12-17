@@ -39,7 +39,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </figure>
 </div>
 <div role="tablist" aria-label="Product type" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:24px">
-<sc-for list="{{tabs}}" as="tb" hint-placeholder-count="6">
+<sc-for list="{{tabs}}" as="tb" hint-placeholder-count="5">
 <button type="button" role="tab" aria-selected="{{tb.on}}" onClick="{{tb.pick}}" style="{{tb.style}}">{{tb.label}}</button>
 </sc-for>
 </div>
@@ -262,9 +262,8 @@ semen:[['King Henry','Son of Fishleigh Fieldsman the 8th, the 1975 all-breeds ch
 bulls:[['Lakota Bull Test graduates','Tested on grass for temperament, fertility, foraging and carcass','Lakota Bull Test','Claim price from $5,000 [CONFIRM 2026]','bull'],['Devon bulls, private treaty','2015 to 2020 average: $5,200','Lakota-developed','Call for current bulls','bull']],
 embryos:[['Grade 1 and Grade 2 embryos','From the top 10% of the herd and top 5% of the breed. Available year-round.','Lakota-developed','$400 to $1,000 / embryo','embryos'],['Custom collection','Choose the donor and sire. Call Jeremy to plan it.','Your choice','Call for pricing','flushes']],
 females:[['Purebred Devon cows','2015 to 2020 average: $5,970','Lakota-developed','Call for availability','head'],['Purebred Devon heifers','2015 to 2020 average: $3,750','Lakota-developed','Call for availability','head'],['Devon cross heifers','2015 to 2020 average: $1,950','Devon cross','Call for availability','head']],
-feeders:[['Grass-only stockers, 500 lb class','For finishing on grass','Lakota-developed','$1.60 / lb [CONFIRM]','head'],['Grass-only stockers, 600 lb class','For finishing on grass','Lakota-developed','$1.50 / lb [CONFIRM]','head'],['Grass-only stockers, 700 lb and up','For finishing on grass','Lakota-developed','$1.40 / lb [CONFIRM]','head'],['Grass-fed cull cows','Under 8 years old','Lakota-developed','$1.30 / lb [CONFIRM]','head']],
-consult:[['Herd consultation','Genetics and grazing plan','Jeremy Engh','[PRICE]','sessions']]};
-const L={semen:'Semen',bulls:'Bulls',embryos:'Embryos',females:'Heifers & pairs',feeders:'Stockers & feeders',consult:'Consulting'};
+feeders:[['Grass-only stockers, 500 lb class','For finishing on grass','Lakota-developed','$1.60 / lb [CONFIRM]','head'],['Grass-only stockers, 600 lb class','For finishing on grass','Lakota-developed','$1.50 / lb [CONFIRM]','head'],['Grass-only stockers, 700 lb and up','For finishing on grass','Lakota-developed','$1.40 / lb [CONFIRM]','head'],['Grass-fed cull cows','Under 8 years old','Lakota-developed','$1.30 / lb [CONFIRM]','head']]};
+const L={semen:'Semen',bulls:'Bulls',embryos:'Embryos',females:'Heifers & pairs',feeders:'Stockers & feeders'};
 const on='font:inherit;font-weight:700;font-size:15px;padding:12px 18px;min-height:44px;border-radius:99px;border:2px solid #7a2329;background:#7a2329;color:#fff;cursor:pointer';
 const off='font:inherit;font-weight:700;font-size:15px;padding:12px 18px;min-height:44px;border-radius:99px;border:2px solid #7a2329;background:transparent;color:#7a2329;cursor:pointer';
 const tabs=Object.keys(L).map(k=>({label:L[k],on:String(s.tab===k),style:s.tab===k?on:off,pick:()=>this.setState({tab:k})}));
