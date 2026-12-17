@@ -109,6 +109,13 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <p style="margin:0;font-size:17px;line-height:1.5">Laurel with John &amp; Cary Robbs in Talladega, Alabama.</p>
 </figcaption>
 </figure>
+<figure style="margin:16px 0 0;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:20px">
+<img src="https://lakotaranchwebsite.github.io/website/images/d9482c1b6d70405182000bd5f96486e0.jpg" alt="Jeremy Engh with Richard and Nancy Evans in front of the red Lakota Ranch Farm Store shed" loading="lazy" width="600" height="800" style="flex:0 1 323px;width:100%;max-width:323px;height:auto;border-radius:8px;display:block">
+<figcaption style="flex:1 1 300px;display:flex;flex-direction:column;gap:8px">
+<p style="margin:0;font-family:Rye,serif;font-size:clamp(22px,3vw,28px);color:#7a2329;line-height:1.2">What a surprise</p>
+<p style="margin:0;font-size:17px;line-height:1.5">Devon breeders Richard and Nancy Evans stopped by. I haven&#8217;t seen these wonderful folks in over 20 years. Their herd was the Dove farm, and Richard and I converted the Devon herd book from paper to computer 25 years ago. This history is a big piece of the story of the oldest herd book in American cattle history and the world.</p>
+</figcaption>
+</figure>
 </section>
 
 <section id="management" style="padding:clamp(32px,5vw,56px) 4vw;max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between"><div style="flex:1 1 420px"><p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">LAND &amp; HERD MANAGEMENT</p><h2 style="margin:4px 0 6px;font-family:Rye,serif;font-weight:400;font-size:clamp(28px,4vw,38px);color:#7a2329">Our management philosophy</h2><p style="margin:0;font-size:17px;line-height:1.5">Holistic land management, cattle that must finish on grass, and decades of records to prove it. Everything Jeremy teaches, Lakota does first.</p></div><a href="/lakota-management" style="background:#3e5546;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">Read our management philosophy</a></section>
@@ -138,7 +145,6 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <figure style="margin:0;display:flex;flex-direction:column;gap:8px"><img src="https://lakotaranchwebsite.github.io/website/images/658c7fefd94c949c62cc862c652a6c39.jpg" alt="Tables set for lunch under a large open-sided pavilion" loading="lazy" width="414" height="414" style="width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center 35%;border-radius:8px;display:block"><figcaption style="font-size:16px;color:#e2c78e">Lunch under the pavilion</figcaption></figure>
 <figure style="margin:0;display:flex;flex-direction:column;gap:8px"><img src="https://lakotaranchwebsite.github.io/website/images/458d2333f46a4b8fbf61869a5cb8042f.jpg" alt="Two women standing in a pasture with red cattle grazing behind them" loading="lazy" width="414" height="414" style="width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center 35%;border-radius:8px;display:block"><figcaption style="font-size:16px;color:#e2c78e">Out with the herd</figcaption></figure>
 <figure style="margin:0;display:flex;flex-direction:column;gap:8px"><img src="https://lakotaranchwebsite.github.io/website/images/cd73acf763ffe901005d0a169d4b8793.jpg" alt="A crowd of visitors walking among booths inside a large barn" loading="lazy" width="414" height="414" style="width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center 35%;border-radius:8px;display:block"><figcaption style="font-size:16px;color:#e2c78e">At the show</figcaption></figure>
-<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><img src="https://lakotaranchwebsite.github.io/website/images/d9482c1b6d70405182000bd5f96486e0.jpg" alt="Three visitors standing in front of the red Lakota Ranch Farm Store shed" loading="lazy" width="600" height="800" style="width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center 14%;border-radius:8px;display:block"><figcaption style="font-size:16px;color:#e2c78e">Visitors at the Lakota Ranch Farm Store</figcaption></figure>
 </div>
 </div>
 </section>
