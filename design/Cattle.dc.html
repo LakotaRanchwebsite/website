@@ -50,12 +50,14 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <p style="margin:0;font-size:15px;color:#5b4237">{{it.line}}</p>
 <dl style="margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px"><dt style="color:#5b4237">Line</dt><dd style="margin:0;font-weight:600">{{it.lineage}}</dd><dt style="color:#5b4237">Price</dt><dd style="margin:0;font-weight:600">{{it.price}}</dd></dl>
 <sc-if value="{{it.hasMore}}" hint-placeholder-val="{{ true }}"><a href="{{it.more}}" style="align-self:flex-start;border:2px solid #3e5546;color:#3e5546;text-decoration:none;font-weight:700;font-size:15px;padding:8px 14px;border-radius:8px;margin-top:4px">More information &#8594;</a></sc-if>
+<sc-if value="{{it.buy}}" hint-placeholder-val="{{ true }}">
 <div style="display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px">
 <button type="button" aria-label="Fewer" onClick="{{it.minus}}" style="width:44px;height:44px;border-radius:8px;border:1px solid #d8c7a6;background:#fff;font-size:22px">&#8722;</button>
 <span style="min-width:2.5em;text-align:center;font-weight:700">{{it.qty}} {{it.unit}}</span>
 <button type="button" aria-label="More" onClick="{{it.plus}}" style="width:44px;height:44px;border-radius:8px;border:1px solid #d8c7a6;background:#fff;font-size:22px">+</button>
 <button type="button" onClick="{{it.add}}" style="margin-left:auto;background:#7a2329;color:#fff;border:0;border-radius:8px;padding:12px 16px;font:700 15px 'Source Sans 3',sans-serif">{{it.cta}}</button>
 </div>
+</sc-if>
 </div>
 </article>
 </sc-for>
@@ -186,7 +188,7 @@ const on='font:inherit;font-weight:700;font-size:15px;padding:12px 18px;min-heig
 const off='font:inherit;font-weight:700;font-size:15px;padding:12px 18px;min-height:44px;border-radius:99px;border:2px solid #7a2329;background:transparent;color:#7a2329;cursor:pointer';
 const tabs=Object.keys(L).map(k=>({label:L[k],on:String(s.tab===k),style:s.tab===k?on:off,pick:()=>this.setState({tab:k})}));
 const items=D[s.tab].map((r,i)=>{const key=s.tab+i;const q=s.qty[key]??(r[4]==='straws'?10:1);const set=v=>this.setState({qty:{...s.qty,[key]:Math.max(1,v)}});
-return {img:r[5]?'/_blob/'+r[5]:'/_blob/e4107b183805a66a7295eb5a4796e78a',fit:r[5]==='8b2e4c22dd9d7078dfea7de69284733a'?'contain':'cover',more:'Bull.dc.html#'+(({'King Henry':'king-henry',"Lakota's Buckeye P60":'buckeye-p60',"Lakota's H48":'h48','Crooked Tree N10':'crooked-tree-n10','Keystone Daniel T56':'keystone-daniel-t56','Isca Mustang':'isca-mustang','BelMur Clay':'belmur-clay'})[r[0]]||''),hasMore:s.tab==='semen'&&r[0]!=="Lakota's Red Dude A113",name:r[0],line:r[1],lineage:r[2],price:r[3],unit:r[4],qty:q,minus:()=>set(q-1),plus:()=>set(q+1),cta:s.tab==='bulls'?'Inquire':'Add to cart',add:()=>this.setState({cart:s.cart+q})};});
+return {img:r[5]?'/_blob/'+r[5]:'/_blob/e4107b183805a66a7295eb5a4796e78a',fit:r[5]==='8b2e4c22dd9d7078dfea7de69284733a'?'contain':'cover',more:'Bull.dc.html#'+(({'King Henry':'king-henry',"Lakota's Buckeye P60":'buckeye-p60',"Lakota's H48":'h48','Crooked Tree N10':'crooked-tree-n10','Keystone Daniel T56':'keystone-daniel-t56','Isca Mustang':'isca-mustang','BelMur Clay':'belmur-clay'})[r[0]]||''),buy:s.tab!=='embryos',hasMore:s.tab==='semen'&&r[0]!=="Lakota's Red Dude A113",name:r[0],line:r[1],lineage:r[2],price:r[3],unit:r[4],qty:q,minus:()=>set(q-1),plus:()=>set(q+1),cta:s.tab==='bulls'?'Inquire':'Add to cart',add:()=>this.setState({cart:s.cart+q})};});
 return {tabs,items,cartCount:s.cart,isBulls:s.tab==='bulls'};
 }
 }
