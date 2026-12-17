@@ -62,6 +62,13 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </article>
 </sc-for>
 </div>
+<sc-if value="{{isFemales}}" hint-placeholder-val="{{ true }}">
+<article style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:10px;align-items:flex-start">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-weight:600;font-size:26px;color:#7a2329">Heifers and cow-calf pairs</h2>
+<p style="margin:0;font-size:17px;line-height:1.5">Photos of our heifers and cow-calf pairs are coming soon. To ask what is available now, call Jeremy.</p>
+<a href="tel:+15407181139" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">Call Jeremy: (540) 718-1139</a>
+</article>
+</sc-if>
 <sc-if value="{{isBulls}}" hint-placeholder-val="{{ true }}">
 <div style="display:flex;flex-direction:column;gap:16px">
 <article style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:10px">
@@ -181,7 +188,7 @@ const D={
 semen:[['King Henry','Son of Fishleigh Fieldsman the 8th, the 1975 all-breeds champion in England','Founding line','$50 / straw · 10 min.','straws','7db51fd0821f8e0f0c26830aed959ac7'],['Lakota\'s Buckeye P60','Frame 4, 2,300 lb. Calves average 68 lb at birth and finish on grass in 595 days. Polled.','Lakota-developed','$50 / straw · 10 min.','straws','9938a29f38ff2647a88433cd9eb280ed'],['Lakota\'s H48','Homozygous polled and A2/A2. Daughters still producing into their high teens.','Lakota-developed','[$40 or $75, confirm] / straw','straws','8b2e4c22dd9d7078dfea7de69284733a'],['Crooked Tree N10','2014 National Champion Devon beef sire, Bayou line. Exceptional loin muscle.','Bayou line','[$25 or $35, confirm] / straw','straws','7d086f23e8b9c7d850af26155b60e53c'],['Keystone Daniel T56','Western Devon genetics for carcass quality, volume and calving ease.','Western Devon','$35 / straw · 10 min.','straws','aee6616114221d0f113f4cbd1fc428e2'],['Isca Mustang','From Joan Powers\' herd in New Zealand. Adds muscle and volume while moderating frame.','Imported, New Zealand','Call for price','straws','52f2b67d53d6966f339ecad5c255e2a9'],['Lakota\'s Red Dude A113','Frame 4, about 2,200 lb, 50 cm scrotal circumference. Exceptionally docile. At stud at Lakota Ranch.','Lakota-developed','Call for price','straws','38738064516fea3e6fd235b086bce23a'],['BelMur Clay','Frame 5.5, 2,400 lb, fine bone. Calves average 80 lb at birth.','Imported','$35 / straw · 10 min.','straws','769cb3ce133a9599e08dad768a9b9d19']],
 bulls:[],
 embryos:[['Grade 1 and Grade 2 embryos','From the top 10% of the herd and top 5% of the breed. Available year-round.','Lakota-developed','$400 to $1,000 / embryo','embryos'],['Custom collection','Choose the donor and sire. Call Jeremy to plan it.','Your choice','Call for pricing','flushes']],
-females:[['Purebred Devon cows','2015 to 2020 average: $5,970','Lakota-developed','Call for availability','head'],['Purebred Devon heifers','2015 to 2020 average: $3,750','Lakota-developed','Call for availability','head'],['Devon cross heifers','2015 to 2020 average: $1,950','Devon cross','Call for availability','head']],
+females:[],
 feeders:[['Grass-only stockers, 500 lb class','For finishing on grass','Lakota-developed','$1.60 / lb [CONFIRM]','head'],['Grass-only stockers, 600 lb class','For finishing on grass','Lakota-developed','$1.50 / lb [CONFIRM]','head'],['Grass-only stockers, 700 lb and up','For finishing on grass','Lakota-developed','$1.40 / lb [CONFIRM]','head'],['Grass-fed cull cows','Under 8 years old','Lakota-developed','$1.30 / lb [CONFIRM]','head']]};
 const L={semen:'Semen',bulls:'Bulls',embryos:'Embryos',females:'Heifers & pairs',feeders:'Stockers & feeders'};
 const on='font:inherit;font-weight:700;font-size:15px;padding:12px 18px;min-height:44px;border-radius:99px;border:2px solid #7a2329;background:#7a2329;color:#fff;cursor:pointer';
@@ -189,7 +196,7 @@ const off='font:inherit;font-weight:700;font-size:15px;padding:12px 18px;min-hei
 const tabs=Object.keys(L).map(k=>({label:L[k],on:String(s.tab===k),style:s.tab===k?on:off,pick:()=>this.setState({tab:k})}));
 const items=D[s.tab].map((r,i)=>{const key=s.tab+i;const q=s.qty[key]??(r[4]==='straws'?10:1);const set=v=>this.setState({qty:{...s.qty,[key]:Math.max(1,v)}});
 return {img:r[5]?'/_blob/'+r[5]:'/_blob/e4107b183805a66a7295eb5a4796e78a',fit:r[5]==='8b2e4c22dd9d7078dfea7de69284733a'?'contain':'cover',more:'Bull.dc.html#'+(({'King Henry':'king-henry',"Lakota's Buckeye P60":'buckeye-p60',"Lakota's H48":'h48','Crooked Tree N10':'crooked-tree-n10','Keystone Daniel T56':'keystone-daniel-t56','Isca Mustang':'isca-mustang','BelMur Clay':'belmur-clay'})[r[0]]||''),buy:s.tab!=='embryos',hasMore:s.tab==='semen'&&r[0]!=="Lakota's Red Dude A113",name:r[0],line:r[1],lineage:r[2],price:r[3],unit:r[4],qty:q,minus:()=>set(q-1),plus:()=>set(q+1),cta:s.tab==='bulls'?'Inquire':'Add to cart',add:()=>this.setState({cart:s.cart+q})};});
-return {tabs,items,cartCount:s.cart,isBulls:s.tab==='bulls'};
+return {tabs,items,cartCount:s.cart,isBulls:s.tab==='bulls',isFemales:s.tab==='females'};
 }
 }
 </script>
