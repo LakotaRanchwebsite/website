@@ -62,6 +62,13 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </article>
 </sc-for>
 </div>
+<sc-if value="{{isFeeders}}" hint-placeholder-val="{{ true }}">
+<article style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:10px;align-items:flex-start">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-weight:600;font-size:26px;color:#7a2329">Stockers and feeders</h2>
+<p style="margin:0;font-size:17px;line-height:1.5">Photos and videos of our stockers and feeders are coming soon. To ask what is available now, call Jeremy.</p>
+<a href="tel:+15407181139" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">Call Jeremy: (540) 718-1139</a>
+</article>
+</sc-if>
 <sc-if value="{{isFemales}}" hint-placeholder-val="{{ true }}">
 <article style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:10px;align-items:flex-start">
 <h2 style="margin:0;font-family:Oswald,sans-serif;font-weight:600;font-size:26px;color:#7a2329">Heifers and cow-calf pairs</h2>
@@ -77,7 +84,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </article>
 <article style="background:#2f4236;color:#f3ead7;border-radius:12px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:10px;align-items:flex-start">
 <h2 style="margin:0;font-family:Oswald,sans-serif;font-weight:600;font-size:26px;color:#e2c78e">Bulls available for lease</h2>
-<p style="margin:0;font-size:17px;line-height:1.5">Need a bull for the breeding season but not ready to buy? Ask us about leasing a Lakota Devon bull. Call Jeremy to talk about which bull fits your herd, the dates, and the terms. [CONFIRM lease details]</p>
+<p style="margin:0;font-size:17px;line-height:1.5">Need a bull for the breeding season but not ready to buy? Ask us about leasing a Lakota Devon bull. Call Jeremy to talk about which bull fits your herd, the dates, and the terms.</p>
 <a href="tel:+15407181139" style="background:#e2c78e;color:#2a1513;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">Call Jeremy: (540) 718-1139</a>
 </article>
 </div>
@@ -189,14 +196,14 @@ semen:[['King Henry','Son of Fishleigh Fieldsman the 8th, the 1975 all-breeds ch
 bulls:[],
 embryos:[['Grade 1 and Grade 2 embryos','From the top 10% of the herd and top 5% of the breed. Available year-round.','Lakota-developed','$400 to $1,000 / embryo','embryos'],['Custom collection','Choose the donor and sire. Call Jeremy to plan it.','Your choice','Call for pricing','flushes']],
 females:[],
-feeders:[['Grass-only stockers, 500 lb class','For finishing on grass','Lakota-developed','$1.60 / lb [CONFIRM]','head'],['Grass-only stockers, 600 lb class','For finishing on grass','Lakota-developed','$1.50 / lb [CONFIRM]','head'],['Grass-only stockers, 700 lb and up','For finishing on grass','Lakota-developed','$1.40 / lb [CONFIRM]','head'],['Grass-fed cull cows','Under 8 years old','Lakota-developed','$1.30 / lb [CONFIRM]','head']]};
+feeders:[]};
 const L={semen:'Semen',bulls:'Bulls',embryos:'Embryos',females:'Heifers & pairs',feeders:'Stockers & feeders'};
 const on='font:inherit;font-weight:700;font-size:15px;padding:12px 18px;min-height:44px;border-radius:99px;border:2px solid #7a2329;background:#7a2329;color:#fff;cursor:pointer';
 const off='font:inherit;font-weight:700;font-size:15px;padding:12px 18px;min-height:44px;border-radius:99px;border:2px solid #7a2329;background:transparent;color:#7a2329;cursor:pointer';
 const tabs=Object.keys(L).map(k=>({label:L[k],on:String(s.tab===k),style:s.tab===k?on:off,pick:()=>this.setState({tab:k})}));
 const items=D[s.tab].map((r,i)=>{const key=s.tab+i;const q=s.qty[key]??(r[4]==='straws'?10:1);const set=v=>this.setState({qty:{...s.qty,[key]:Math.max(1,v)}});
 return {img:r[5]?'/_blob/'+r[5]:'/_blob/e4107b183805a66a7295eb5a4796e78a',fit:r[5]==='8b2e4c22dd9d7078dfea7de69284733a'?'contain':'cover',more:'Bull.dc.html#'+(({'King Henry':'king-henry',"Lakota's Buckeye P60":'buckeye-p60',"Lakota's H48":'h48','Crooked Tree N10':'crooked-tree-n10','Keystone Daniel T56':'keystone-daniel-t56','Isca Mustang':'isca-mustang','BelMur Clay':'belmur-clay'})[r[0]]||''),buy:s.tab!=='embryos',hasMore:s.tab==='semen'&&r[0]!=="Lakota's Red Dude A113",name:r[0],line:r[1],lineage:r[2],price:r[3],unit:r[4],qty:q,minus:()=>set(q-1),plus:()=>set(q+1),cta:s.tab==='bulls'?'Inquire':'Add to cart',add:()=>this.setState({cart:s.cart+q})};});
-return {tabs,items,cartCount:s.cart,isBulls:s.tab==='bulls',isFemales:s.tab==='females'};
+return {tabs,items,cartCount:s.cart,isBulls:s.tab==='bulls',isFemales:s.tab==='females',isFeeders:s.tab==='feeders'};
 }
 }
 </script>
