@@ -48,7 +48,7 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 15-wildlife.txt | /lakota-wildlife (Lakota Wildlife: the wild animals on the ranch; photos and info to come) |
   | 16-podcast.txt | /lakota-podcast (The Devon Corner podcast: episode list with Spotify and YouTube links; the menu's Podcast link goes here) |
   | 17-bulls.txt | /lakota-cattle?page=bulls (Bulls, Semen & Embryos; split off from Lakota Genetics Dec 28, 2026) |
-  | 18-awards.txt | /lakota-podcast?page=awards (Awards, Talks & Articles, with the podcast question box; split off from the home page Dec 28, 2026. No Squarespace page of its own: loader.js shows it when the podcast address ends in ?page=awards) |
+  | 18-awards.txt | /lakota-podcast?page=awards (Awards, Talks & Articles; split off from the home page Dec 28, 2026. No Squarespace page of its own: loader.js shows it when the podcast address ends in ?page=awards) |
   Lakota Genetics (2-cattle.txt) holds the genetic lines and the Lakota G1 story. Bulls, Semen & Embryos (17-bulls.txt) holds the Semen / Bulls / Embryos tabs
   and the snow slideshow. It has no Squarespace page of its own: loader.js shows it when the Genetics address ends in ?page=bulls. The semen and
   embryo program info sits under the cards on the Semen and Embryos tabs. Bull Test, retired sires and bull videos are inside the Bulls tab;
