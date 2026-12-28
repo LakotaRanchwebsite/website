@@ -82,6 +82,8 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 
 ## Settled facts
 - The Lakota Bull Test ran from 2007 to 2020 and has ended. Write about it in the past tense.
+- Lakota Genetics has 11 genetic lines. The Aussie line (11th, added Dec 28, 2026) still needs photos of Vix Jatz, Gowan Ross Johann and Lakotas Gibson;
+  the old lakotaranchva.com site never had real photos of the first two (it shows placeholders).
 
 ## Still to confirm with Jeremy (marked [CONFIRM] or [TO COME] on the pages)
 - Current cattle prices (Laurel set the semen prices Dec 28, 2026)
