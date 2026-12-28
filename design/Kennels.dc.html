@@ -15,6 +15,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 @media (max-width:640px){.lk-top{grid-template-columns:1fr!important}}
 @media (max-width:760px){.lk-pups{grid-template-columns:1fr 1fr!important}.lk-pups2{grid-template-columns:1fr!important}}
 </style>
+<script src="https://lakotaranchwebsite.github.io/website/forms.js"></script>
 </helmet>
 <div style="font-family:'Source Sans 3',sans-serif;color:#2a1513;background:#efe6d3">
 <header style="background:#2a1513;color:#f3ead7;padding:12px 4vw;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between">
@@ -98,7 +99,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3200}}'>
 class Component extends DCLogic {
 constructor(p){super(p);this.state={sent:false};}
-renderVals(){return {notSent:!this.state.sent,sent:this.state.sent,send:()=>this.setState({sent:true}),reset:()=>this.setState({sent:false})};}
+renderVals(){return {notSent:!this.state.sent,sent:this.state.sent,send:e=>lakotaSend(e,'Kennels and boarding','(540) 216-4782',()=>this.setState({sent:true})),reset:()=>this.setState({sent:false})};}
 }
 </script>
 </body>

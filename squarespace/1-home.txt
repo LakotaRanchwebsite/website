@@ -17,6 +17,7 @@ html,body{overflow-x:hidden}
 .lk-root{margin:0;background:#efe6d3}
 a{color:#7a2329}a:hover{color:#561a1e}
 </style>
+<script src="https://lakotaranchwebsite.github.io/website/forms.js"></script>
 <div class="lk-root" id="lk-main"></div>
 <template id="lk-tpl-main">
 <div style="font-family:'Source Sans 3',sans-serif;color:#2a1513;background:#efe6d3;min-height:100vh">
@@ -108,8 +109,8 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <p style="margin:0;font-size:15px">Red Devon USA keeps the breed registry, show results and breeder directory. Every registered Lakota animal can be looked up there.</p>
 <a href="https://www.reddevonusa.com/" style="align-self:flex-start;color:#e2c78e;font-weight:700">Visit Red Devon USA →</a>
 </div>
-<label for="ask" style="font-weight:600">Send a question for the podcast</label>
-<div style="display:flex;gap:8px;flex-wrap:wrap"><input id="ask" placeholder="What makes Devon cattle thrive on grass?" style="flex:1 1 200px;font-size:16px;padding:12px;border-radius:8px;border:0"><button type="button" style="background:#7a2329;color:#fff;border:0;border-radius:8px;padding:12px 18px;font:700 16px 'Source Sans 3',sans-serif">Send</button></div>
+<div data-lk-form style="display:flex;flex-direction:column;gap:12px"><label for="ask" style="font-weight:600">Send a question for the podcast</label>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><input id="ask" placeholder="What makes Devon cattle thrive on grass?" style="flex:1 1 200px;font-size:16px;padding:12px;border-radius:8px;border:0"><button type="button" onClick="{{ask}}" style="background:#7a2329;color:#fff;border:0;border-radius:8px;padding:12px 18px;font:700 16px 'Source Sans 3',sans-serif">Send</button></div></div>
 </div>
 </div>
 <div id="jeremy-record" style="margin-top:24px;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:14px">
@@ -253,10 +254,10 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </section>
 
 <section style="background:#7a2329;color:#fff;padding:40px 4vw">
-<form style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px">
+<form onSubmit="{{join}}" style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px">
 <h2 style="margin:0;font-family:Oswald,sans-serif;font-size:30px">Get Lakota news</h2>
 <p style="margin:0">New calves, beef sales, hunt dates and events. We only email people who sign up.</p>
-<div style="display:flex;flex-wrap:wrap;gap:10px"><label for="em" style="position:absolute;left:-9999px">Email</label><input id="em" type="email" placeholder="you@example.com" style="flex:1 1 240px;font-size:16px;padding:12px;border-radius:8px;border:0"><button type="button" style="background:#2a1513;color:#fff;border:0;border-radius:8px;padding:12px 22px;font:700 16px 'Source Sans 3',sans-serif">Sign me up</button></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><label for="em" style="position:absolute;left:-9999px">Email</label><input id="em" type="email" placeholder="you@example.com" style="flex:1 1 240px;font-size:16px;padding:12px;border-radius:8px;border:0"><button type="button" onClick="{{join}}" style="background:#2a1513;color:#fff;border:0;border-radius:8px;padding:12px 22px;font:700 16px 'Source Sans 3',sans-serif">Sign me up</button></div>
 <label style="display:flex;gap:8px;align-items:center;font-size:15px"><input type="checkbox" style="width:20px;height:20px">Yes, email me updates from Lakota Ranch</label>
 </form>
 </section>
@@ -330,7 +331,7 @@ const kids=[
 {name:'Pop-Up Petting Zoo',text:'Laurel brings the animals to schools, libraries and community events.',cta:'Request a visit',href:'/lakota-junior-ranchers#popup'},
 {name:'Educational Visits',text:'Schools, homeschool groups, colleges, seniors and clubs. Tell us you are coming and we will make it special.',cta:'Plan a visit',href:'/lakota-junior-ranchers#visit-form'}];
 const kidsL=kids.map(k=>({...k,href:k.href||'/lakota-junior-ranchers'}));
-return { kids:kidsL };
+return { kids:kidsL, ask:e=>lakotaSend(e,'Podcast question','(540) 216-4782'), join:e=>lakotaSend(e,'Newsletter sign-up','(540) 216-4782') };
 }
 }
 
