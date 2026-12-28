@@ -48,13 +48,14 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 15-wildlife.txt | /lakota-wildlife (Lakota Wildlife: the wild animals on the ranch; photos and info to come) |
   | 16-podcast.txt | /lakota-podcast (The Devon Corner podcast: episode list with Spotify and YouTube links; the menu's Podcast link goes here) |
   | 17-bulls.txt | /lakota-cattle?page=bulls (Bulls, Semen & Embryos; split off from Lakota Genetics Dec 28, 2026) |
+  | 18-awards.txt | /lakota-podcast?page=awards (Awards, Talks & Articles, with the podcast question box; split off from the home page Dec 28, 2026. No Squarespace page of its own: loader.js shows it when the podcast address ends in ?page=awards) |
   Lakota Genetics (2-cattle.txt) holds the genetic lines and the Lakota G1 story. Bulls, Semen & Embryos (17-bulls.txt) holds the Semen / Bulls / Embryos tabs
   and the snow slideshow. It has no Squarespace page of its own: loader.js shows it when the Genetics address ends in ?page=bulls. The semen and
   embryo program info sits under the cards on the Semen and Embryos tabs. Bull Test, retired sires and bull videos are inside the Bulls tab;
   links like /lakota-cattle?page=bulls#bull-test open that tab, and old /lakota-cattle#bull-test links are sent there. Semen has a 10-straw minimum on every bull. Heifers, pairs, stockers and feeders are not sold on the site.
   Code Block scripts do not run while you are logged in to Squarespace; check pages in a private window.
 - **design/**: the source pages (.dc.html) from the Claude design canvas. The squarespace/ files are built from these.
-  Main = home, Story = The Lakota Devon Story, Management = Management Philosophy, Cattle = Lakota Genetics, Bulls = Bulls, Semen & Embryos, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
+  Main = home, Awards = Awards, Talks & Articles, Story = The Lakota Devon Story, Management = Management Philosophy, Cattle = Lakota Genetics, Bulls = Bulls, Semen & Embryos, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
   Kennels, Weddings, Hunt = Hunt Club, Zoo = Pop-Up Petting Zoo, Wildlife = Lakota Wildlife, Podcast = The Devon Corner episode list, Feed = Who's Hungry? (removed from the site for now). AddAnimal, Admin, Chores and TeamApp are early ranch-app screens, not website pages.
 - **images/**: every photo and sprite. Pages refer to them as /_blob/<id>; images/blobmap.json maps id → file.
   Slideshows: the home page loop lives in images/slideshow/, and "Devons in the Virginia snow" (Lakota Genetics page) in images/snow/.

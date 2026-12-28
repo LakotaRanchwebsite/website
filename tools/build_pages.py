@@ -13,6 +13,7 @@ PAGES = {
   'Main': ('1-home', 'Home', '/lakota'),
   'Cattle': ('2-cattle', 'Cattle & Genetics', '/lakota-cattle'),
   'Bulls': ('17-bulls', 'Bulls, Semen & Embryos', '/lakota-cattle?page=bulls'),  # loader.js picks this page from ?page=bulls
+  'Awards': ('18-awards', 'Awards, Talks & Articles', '/lakota-podcast?page=awards'),  # loader.js picks this page from ?page=awards
   'Bull': ('3-sire', 'Sire detail', '/lakota-sire'),
   'Store': ('4-farm-store', 'Farm Store', '/lakota-farm-store'),
   'Consulting': ('5-consulting', 'Consulting', '/lakota-consulting'),
