@@ -87,6 +87,11 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 - Lakota Genetics has 11 genetic lines. The Aussie line (11th, added Dec 28, 2026) still needs photos of Vix Jatz and Gowan Ross Johann (two separate bulls; Laurel will send them) and Tirranah (a bull of his own);
   the old lakotaranchva.com site never had real photos of the first two (it shows placeholders).
 
+- Animal photos on the Genetics and sire pages link to each animal's public page on the Red Devon USA registry
+  (search: https://ncbe.cgenregistry.ca/rdusa/Animal_Search.aspx; page: Anilk.aspx?Anikey=...). King Henry A176 is USDM44014.
+  Not matched yet: Devonacres Big George, Effinghams Miss D25, Imp. Tisted Count, Lakotas G4, Tomotley Insignia, Effingham Guardsman,
+  Lakota Guardsman W5, Lakotas Miss Double Olivia, Kinlochs Miss Q182, Lakotas Bayou Girl H12, L140, W423, Presidents U44.
+
 ## Still to confirm with Jeremy (marked [CONFIRM] or [TO COME] on the pages)
 - Current cattle prices (Laurel set the semen prices Dec 28, 2026)
 - Hunting season dates, photo and relic-dig prices, puppy availability
