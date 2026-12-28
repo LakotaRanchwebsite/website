@@ -28,6 +28,7 @@
     for(var i=0;i<news.length;i++){var n=news[i],o=old[i];
       if(o&&o.nodeType===n.nodeType&&(n.nodeType===3||(o.tagName===n.tagName&&o.namespaceURI===n.namespaceURI))){
         if(n.nodeType===3){if(o.nodeValue!==n.nodeValue)o.nodeValue=n.nodeValue;continue;}
+        if(o.hasAttribute('data-ready'))continue; /* a running slideshow looks after its own photos */
         for(var a=o.attributes.length-1;a>=0;a--){var an=o.attributes[a].name;if(!n.hasAttribute(an))o.removeAttribute(an);}
         for(var b=0;b<n.attributes.length;b++){var at=n.attributes[b];if(o.getAttribute(at.name)!==at.value)o.setAttribute(at.name,at.value);}
         EV.forEach(function(e){o['_dc_'+e]=n['_dc_'+e];});wire(o);

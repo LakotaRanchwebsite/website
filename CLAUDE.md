@@ -47,6 +47,8 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 14-petting-zoo.txt | /lakota-petting-zoo: now only forwards to /lakota-junior-ranchers#popup (the Pop-Up Petting Zoo was merged into Junior Ranchers Dec 14, 2026) |
   | 15-wildlife.txt | /lakota-wildlife (Lakota Wildlife: the wild animals on the ranch; photos and info to come) |
   | 16-podcast.txt | /lakota-podcast (The Devon Corner podcast: episode list with Spotify and YouTube links; the menu's Podcast link goes here) |
+  Lakota Genetics (2-cattle.txt) order since Dec 28, 2026: genetic lines, Lakota G1, then the Semen / Bulls / Embryos tabs. Bull Test, retired sires
+  and bull videos are inside the Bulls tab; links like /lakota-cattle#bull-test open that tab. Semen has a 10-straw minimum on every bull. Heifers, pairs, stockers and feeders are not sold on the site.
   Code Block scripts do not run while you are logged in to Squarespace; check pages in a private window.
 - **design/**: the source pages (.dc.html) from the Claude design canvas. The squarespace/ files are built from these.
   Main = home, Story = The Lakota Story, Management = Management Philosophy, Cattle, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
@@ -79,7 +81,7 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 ```
 
 ## Still to confirm with Jeremy (marked [CONFIRM] or [TO COME] on the pages)
-- 2026 Bull Test dates and prices; current semen and cattle prices (H48 $75 and Crooked Tree $25 are 2012 prices)
+- 2026 Bull Test dates and prices; semen price for Red Dude A113, and current cattle prices (Laurel set the other semen prices Dec 28, 2026)
 - Hunting season dates, photo and relic-dig prices, puppy availability
 - Sources for the beef health claims; buyer-comment wording
 - 1990 vs 1992 move to Remington; Isca Mustang photo; remaining registration numbers and pedigrees
