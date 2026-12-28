@@ -42,7 +42,7 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 9-lakota-story.txt | /lakota-story (history: catalog story merged with the old site) |
   | 10-management.txt | /lakota-management (Management Philosophy, catalog pp. 10-11) |
   | 11-kennels.txt | /lakota-kennels (Kennels & Stock Dogs) |
-  | 12-weddings.txt | /lakota-weddings (Lakota Weddings and the chapel) |
+  | 12-weddings.txt | /lakota-weddings (Lakota Weddings and the chapel; since Dec 28, 2026 also photography, relic digs, Eat with Pete and the Laila Rose Foundation, copied from 7-visit.txt, so change both pages) |
   | 13-hunt-club.txt | /lakota-hunt-club (Lakota Hunt Club) |
   | 14-petting-zoo.txt | /lakota-petting-zoo: now only forwards to /lakota-junior-ranchers#popup (the Pop-Up Petting Zoo was merged into Junior Ranchers Dec 14, 2026) |
   | 15-wildlife.txt | /lakota-wildlife (Lakota Wildlife: the wild animals on the ranch; photos and info to come) |
