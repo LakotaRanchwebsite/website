@@ -8,6 +8,8 @@
   if (!me) return;
   var page = me.getAttribute('data-page');
   if (!/^[0-9a-z-]+$/.test(page || '')) return;
+  // Bulls, Semen & Embryos shares the Genetics page's Squarespace page: /lakota-cattle?page=bulls
+  if (page === '2-cattle' && /[?&]page=bulls(&|$)/.test(location.search)) page = '17-bulls';
   var base = me.src.replace(/loader\.js.*$/, '');
   var box = document.createElement('div');
   box.className = 'lk-loader';
