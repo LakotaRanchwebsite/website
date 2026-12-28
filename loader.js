@@ -10,6 +10,8 @@
   if (!/^[0-9a-z-]+$/.test(page || '')) return;
   // Bulls, Semen & Embryos shares the Genetics page's Squarespace page: /lakota-cattle?page=bulls
   if (page === '2-cattle' && /[?&]page=bulls(&|$)/.test(location.search)) page = '17-bulls';
+  // Awards, Talks & Articles shares the podcast page's Squarespace page: /lakota-podcast?page=awards
+  if (page === '16-podcast' && /[?&]page=awards(&|$)/.test(location.search)) page = '18-awards';
   var base = me.src.replace(/loader\.js.*$/, '');
   var box = document.createElement('div');
   box.className = 'lk-loader';
