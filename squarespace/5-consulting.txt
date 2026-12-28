@@ -24,7 +24,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <a href="/lakota" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#f3ead7">
 <img src="https://lakotaranchwebsite.github.io/website/brand/logo_decal_cream_web.png" alt="Lakota Ranch logo" style="width:84px;height:auto;display:block">
 <span style="font-family:Rye,serif;font-size:24px">Lakota Ranch</span></a>
-<nav aria-label="Main" style="order:3;flex:1 1 100%;display:flex;flex-wrap:wrap;gap:0 20px;font-family:Oswald,sans-serif;font-size:16px;letter-spacing:.02em"><a href="/lakota" style="color:#f3ead7;text-decoration:none;padding:10px 0">Home</a><a href="/lakota-story" style="color:#f3ead7;text-decoration:none;padding:10px 0">The Lakota Story</a><a href="/lakota-management" style="color:#f3ead7;text-decoration:none;padding:10px 0">Management Philosophy</a><a href="/lakota-cattle" style="color:#f3ead7;text-decoration:none;padding:10px 0">Lakota Genetics</a><a href="/lakota-consulting" style="color:#f3ead7;text-decoration:none;padding:10px 0">Consultations</a><a href="/lakota-wildlife" style="color:#f3ead7;text-decoration:none;padding:10px 0">Wildlife at Lakota</a><a href="/lakota-visit" style="color:#f3ead7;text-decoration:none;padding:10px 0">Booking at Lakota</a><a href="/lakota-kennels" style="color:#f3ead7;text-decoration:none;padding:10px 0">Kennels &amp; Stock Dogs</a><a href="/lakota-weddings" style="color:#f3ead7;text-decoration:none;padding:10px 0">Weddings on the Ranch</a><a href="/lakota-hunt-club" style="color:#f3ead7;text-decoration:none;padding:10px 0">Lakota Hunt Club</a><a href="/lakota-junior-ranchers" style="color:#f3ead7;text-decoration:none;padding:10px 0">Junior Ranchers and Petting Zoo</a><a href="/lakota-farm-store" style="color:#f3ead7;text-decoration:none;padding:10px 0">Shop the Farm Store</a><a href="/lakota-podcast" style="color:#f3ead7;text-decoration:none;padding:10px 0">The Devon Corner Podcast</a></nav>
+<nav aria-label="Main" style="order:3;flex:1 1 100%;display:flex;flex-wrap:wrap;gap:0 20px;font-family:Oswald,sans-serif;font-size:16px;letter-spacing:.02em"><a href="/lakota" style="color:#f3ead7;text-decoration:none;padding:10px 0">Home</a><a href="/lakota-story" style="color:#f3ead7;text-decoration:none;padding:10px 0">The Lakota Story</a><a href="/lakota-management" style="color:#f3ead7;text-decoration:none;padding:10px 0">Management Philosophy</a><a href="/lakota-cattle" style="color:#f3ead7;text-decoration:none;padding:10px 0">Lakota Genetics</a><a href="/lakota-consulting" style="color:#f3ead7;text-decoration:none;padding:10px 0">Consultations</a><a href="/lakota-wildlife" style="color:#f3ead7;text-decoration:none;padding:10px 0">Wildlife at Lakota</a><a href="/lakota-kennels" style="color:#f3ead7;text-decoration:none;padding:10px 0">Kennels &amp; Stock Dogs</a><a href="/lakota-weddings" style="color:#f3ead7;text-decoration:none;padding:10px 0">Weddings and Events at Lakota</a><a href="/lakota-hunt-club" style="color:#f3ead7;text-decoration:none;padding:10px 0">Lakota Hunt Club</a><a href="/lakota-junior-ranchers" style="color:#f3ead7;text-decoration:none;padding:10px 0">Junior Ranchers and Petting Zoo</a><a href="/lakota-farm-store" style="color:#f3ead7;text-decoration:none;padding:10px 0">Shop the Farm Store</a><a href="/lakota-podcast" style="color:#f3ead7;text-decoration:none;padding:10px 0">The Devon Corner Podcast</a></nav>
 </header>
 
 <section style="display:flex;flex-wrap:wrap;background:#3e5546;color:#f3ead7">
@@ -33,13 +33,13 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <h1 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(34px,4.6vw,52px);line-height:1.05">Finish cattle on grass. Build soil while you do it.</h1>
 <p style="margin:0;font-size:18px;max-width:34em">At Lakota we work with nature, not against it, and Jeremy can help you do the same. Decades of breeding, grazing and performance records from Lakota, put to work on your farm. Jeremy and Jerry Engh have judged cattle and evaluated herds for more than 50 years, visiting over 500 farms across the country. Jeremy's daughter, Laurel, is training to join the work.</p>
 <p style="margin:0;font-size:15px;color:#d9e2d6">Contact Jeremy for pricing. References available on request.</p>
-<a href="#book" style="align-self:flex-start;background:#e2c78e;color:#2a1513;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:8px">Request a consultation</a>
+<p style="margin:0;font-size:18px;font-weight:700;color:#e2c78e">To set up a consultation, call Jeremy at <a href="tel:5407181139" style="color:#e2c78e;text-decoration:underline;white-space:nowrap">(540) 718-1139</a>.</p>
 </div>
 <div style="flex:1 1 360px;padding:clamp(28px,4vw,56px) 4vw;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:center;background:#2f4236">
 <div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">92%</div><div>of Lakota cattle finished Choice on grass, 2010s</div></div>
 <div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">636</div><div>average days to finish, down from 740 in the 1970s</div></div>
-<div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">3</div><div>counties of leased land managed and improved</div></div>
-<div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">2007</div><div>Lakota Bull Test began testing sires on forage</div></div>
+<div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">2,000+</div><div>acres of leased land managed and improved</div></div>
+<div><div style="font-family:Oswald,sans-serif;font-size:44px;font-weight:600;color:#e2c78e">2007</div><div>Lakota Bull Test began testing sires on forage. The test ended in 2020.</div></div>
 </div>
 </section>
 
@@ -148,34 +148,6 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </div>
 </div>
 </section>
-
-<section id="book" style="padding:clamp(40px,6vw,72px) 4vw">
-<form style="max-width:760px;margin:0 auto;background:#fffaf1;border:2px solid #7a2329;border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px">
-<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
-<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:30px">Request a consultation</h2>
-<div style="display:flex;flex-wrap:wrap;gap:12px">
-<label style="flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-weight:600">Your name<input style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></label>
-<label style="flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-weight:600">Email or phone<input style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></label>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:12px">
-<label style="flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-weight:600">Acres<input inputmode="numeric" placeholder="e.g. 150" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></label>
-<label style="flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-weight:600">Head of cattle<input inputmode="numeric" placeholder="e.g. 40" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></label>
-</div>
-<div style="font-weight:600">What do you want help with?</div>
-<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{topics}}" as="t" hint-placeholder-count="6"><button type="button" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for></div>
-<div style="font-weight:600">How would you like to meet?</div>
-<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ways}}" as="t" hint-placeholder-count="3"><button type="button" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for></div>
-<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Tell Jeremy about your farm<textarea rows="3" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px"></textarea></label>
-<button type="button" onClick="{{send}}" style="min-height:50px;border:0;border-radius:10px;background:#7a2329;color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer">Send request</button>
-<p style="margin:0;font-size:13px;color:#5b4237">Contact Jeremy for pricing. Jeremy gets an email with each request.</p>
-</sc-if>
-<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
-<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:30px;color:#3e5546">Thanks, your request is in</h2>
-<p style="margin:0;font-size:17px">Jeremy will reach out to set up a {{wayLabel}} about {{topicLabel}}. Prefer to talk now? Call (540) 718-1139.</p>
-<button type="button" onClick="{{reset}}" style="align-self:flex-start;border:2px solid #7a2329;background:transparent;color:#7a2329;border-radius:8px;padding:12px 18px;font:inherit;font-weight:700">Send another</button>
-</sc-if>
-</form>
-</section>
 </div>
 </template>
 <script>if(!window.dcMount){/* dc-lite: a tiny renderer for the Lakota mock-up pages, so they run on their own (e.g. in a Wix "Embed HTML" box). */
@@ -228,13 +200,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <script>(function(){
 
 class Component extends DCLogic {
-constructor(p){super(p);this.state={topics:{},way:0,sent:false};}
 renderVals(){
-const s=this.state;
-const pill=on=>'font:inherit;font-weight:700;font-size:15px;padding:10px 14px;min-height:44px;border-radius:99px;cursor:pointer;border:2px solid #3e5546;'+(on?'background:#3e5546;color:#fff':'background:#fff;color:#3e5546');
-const T=['Grass finishing','Grazing & rotation','Soil health','Devon genetics','Herd records & data','Leased land'];
-const W=['Farm visit','Video call','Phone call'];
-const picked=T.filter(t=>s.topics[t]);
 return {
 services:[
 {name:'Grass-finishing plans',text:'Get cattle to Choice on grass in 24 months or less, using the targets Lakota has tracked since the 1970s.'},
@@ -245,11 +211,7 @@ services:[
 {name:'Leased land & landowners',text:'Run cattle on rented ground in a way that improves the land and keeps landowners asking you back.'},
 {name:'Linear measurement & ultrasound',text:'On-farm measurement and ultrasound analysis to rank animals by the numbers.'},
 {name:'Business & marketing plans',text:'Breeding, business and marketing plans built around what your land and market can support.'},
-{name:'Judging & speaking',text:'Cattle show judging, field days, conference talks and lectures.'}],
-topics:T.map(t=>({label:t,style:pill(!!s.topics[t]),pick:()=>this.setState({topics:{...s.topics,[t]:!s.topics[t]}})})),
-ways:W.map((l,i)=>({label:l,style:pill(s.way===i),pick:()=>this.setState({way:i})})),
-notSent:!s.sent,sent:s.sent,wayLabel:W[s.way].toLowerCase(),topicLabel:picked.length?picked.join(', ').toLowerCase():'your farm',
-send:()=>this.setState({sent:true}),reset:()=>this.setState({sent:false,topics:{}})};
+{name:'Judging & speaking',text:'Cattle show judging, field days, conference talks and lectures.'}]};
 }
 }
 
