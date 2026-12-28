@@ -96,7 +96,7 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 ## Still to confirm with Jeremy (marked [CONFIRM] or [TO COME] on the pages)
 - Current cattle prices (Laurel set the semen prices Dec 28, 2026)
 - Hunting season dates, photo and relic-dig prices, puppy availability
-- Sources for the beef health claims; buyer-comment wording
+- Sources for the beef health claims
 - Isca Mustang photo; remaining registration numbers and pedigrees
 - Names for the other petting zoo animals (goats, sheep, ducks, chickens) and their photos
 - Whether Jill uses Square at the store counter
