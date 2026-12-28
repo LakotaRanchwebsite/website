@@ -12,6 +12,7 @@ RT = open(os.path.join(ROOT, 'tools', 'dc-lite.js')).read()
 PAGES = {
   'Main': ('1-home', 'Home', '/lakota'),
   'Cattle': ('2-cattle', 'Cattle & Genetics', '/lakota-cattle'),
+  'Bulls': ('17-bulls', 'Bulls, Semen & Embryos', '/lakota-cattle?page=bulls'),  # loader.js picks this page from ?page=bulls
   'Bull': ('3-sire', 'Sire detail', '/lakota-sire'),
   'Store': ('4-farm-store', 'Farm Store', '/lakota-farm-store'),
   'Consulting': ('5-consulting', 'Consulting', '/lakota-consulting'),
