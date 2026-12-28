@@ -44,7 +44,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </section>
 
 <section style="padding:clamp(40px,6vw,72px) 4vw;max-width:1240px;margin:0 auto">
-<h2 style="margin:0 0 6px;font-family:Oswald,sans-serif;font-weight:600;font-size:36px">How Jeremy can help</h2>
+<h2 style="margin:0 0 6px;font-family:Oswald,sans-serif;font-weight:600;font-size:36px">How Jeremy and the Lakota staff can help</h2>
 <p style="margin:0 0 24px;font-size:17px;color:#5b4237">Pick what fits your operation. Every plan starts with a conversation about your land, your herd and your goals.</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:16px">
 <sc-for list="{{services}}" as="s" hint-placeholder-count="6">
@@ -206,10 +206,9 @@ services:[
 {name:'Grass-finishing plans',text:'Get cattle to Choice on grass in 24 months or less, using the targets Lakota has tracked since the 1970s.'},
 {name:'Grazing & pasture rotation',text:'Holistic grazing plans that match herd size, paddocks and rest periods to your forage and season.'},
 {name:'Soil health',text:'Build organic matter, water infiltration and drought resilience through how and when you graze.'},
-{name:'Genetics & herd selection',text:'Choose sires and females for docility, fertility, longevity and finishing ability, including Devon genetics.'},
+{name:'Genetics & herd selection',text:'Choose genetic lines to include sires and females for docility, fertility, longevity and finishing ability. We have managed Devon genetics in this country since the 1950s. No one has more knowledge.'},
 {name:'Performance records',text:'Set up the weights, EPDs, ultrasound and carcass data that show which animals truly pay their way.'},
 {name:'Leased land & landowners',text:'Run cattle on rented ground in a way that improves the land and keeps landowners asking you back.'},
-{name:'Linear measurement & ultrasound',text:'On-farm measurement and ultrasound analysis to rank animals by the numbers.'},
 {name:'Business & marketing plans',text:'Breeding, business and marketing plans built around what your land and market can support.'},
 {name:'Judging & speaking',text:'Cattle show judging, field days, conference talks and lectures.'}]};
 }
