@@ -52,7 +52,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <div style="background:#3e5546;color:#f3ead7;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px">
 <h2 style="margin:0;font-family:Oswald,sans-serif;font-size:22px">Pedigree</h2>
 <sc-for list="{{ped}}" as="p" hint-placeholder-count="3"><div style="display:flex;gap:12px;font-size:16px"><span style="flex:none;width:72px;color:#e2c78e;font-weight:700">{{p.k}}</span><span>{{p.v}}</span></div></sc-for>
-<a href="https://www.reddevonusa.com/" style="align-self:flex-start;color:#e2c78e;font-weight:700;margin-top:4px">Full pedigree on the Red Devon USA registry &#8594;</a>
+<a href="{{b.reg}}" target="_blank" rel="noopener" style="align-self:flex-start;color:#e2c78e;font-weight:700;margin-top:4px">Full pedigree on the Red Devon USA registry &#8594;</a>
 </div>
 
 <sc-if value="{{hasVideos}}" hint-placeholder-val="{{ false }}">
@@ -77,44 +77,44 @@ constructor(p){super(p);this.state={id:'king-henry',img:0};}
 componentDidMount(){this.fromHash=()=>{try{const h=(window.location.hash||'').slice(1);if(h&&this.bulls().some(b=>b.id===h))this.setState({id:h,img:0});}catch(e){}};this.fromHash();try{window.addEventListener('hashchange',this.fromHash);}catch(e){}}
 componentWillUnmount(){try{window.removeEventListener('hashchange',this.fromHash);}catch(e){}}
 bulls(){const B='/_blob/',Y='https://www.youtube.com/watch?v=';return [
-{id:'king-henry',name:"Lakota's King Henry A176",status:'ACTIVE SEMEN SIRE',summary:'A foundation Lakota herd sire, still working at 14 years old. His sons and daughters are throughout the herd and in bulls offered for sale.',
+{id:'king-henry',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=2hM1cvaj%2Fa8rS%2F4TryKcWw%3D%3D',name:"Lakota's King Henry A176",status:'ACTIVE SEMEN SIRE',summary:'A foundation Lakota herd sire, still working at 14 years old. His sons and daughters are throughout the herd and in bulls offered for sale.',
  imgs:[[B+'7db51fd0821f8e0f0c26830aed959ac7','King Henry as a mature herd sire'],[B+'937e957663efd8e58c7307567d3b8918','King Henry with Laurel Engh, 2017 Grass Fed Exchange, Albany, NY'],[B+'cf232eb54c6bdc801229c9720d35c996','King Henry as a young bull']],
- facts:[['Registration','44104 (listed as p44014 on the old semen page) [CONFIRM]'],['Line','Lakota line'],['Offspring for sale','Sire of bulls E119 and G153']],
- ped:[['Sire','Fishleigh Fieldsman the 8th, all-breeds champion in England, 1975 [CONFIRM]'],['Dam','[TO COME]']],
+ facts:[['Registration','USDM44014'],['Line','Lakota line'],['Offspring for sale','Sire of bulls E119 and G153']],
+ ped:[['Sire','Fishleigh Fieldsman the 8th, all-breeds champion in England, 1975'],['Dam','Lakota P400']],
  vids:[[Y+'Hb1CGmm0Vco',"King Henry A176 at 14 years of age"],[Y+'Z-scSo8GJg4','2026 Bulls at Lakota Ranch (his sons)']],price:'$50 / straw · 10 minimum',cta:'Order semen'},
-{id:'buckeye-p60',name:"Lakota's Buckeye P60",status:'RETIRED SIRE · SOLD OUT',summary:'The top-selling Lakota semen sire five years running. All old American genetics: longevity, heavy muscle and great carcasses.',
+{id:'buckeye-p60',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=ppha1KTadG3LE%2FI3%2Bzqwmg%3D%3D',name:"Lakota's Buckeye P60",status:'RETIRED SIRE · SOLD OUT',summary:'The top-selling Lakota semen sire five years running. All old American genetics: longevity, heavy muscle and great carcasses.',
  imgs:[[B+'9938a29f38ff2647a88433cd9eb280ed','Buckeye P60']],
- facts:[['Registration','P22126'],['Line','Buckeye (with Albion)'],['Size','2,300 lb, frame 4'],['Calf birth weight','68 lb average'],['Days to finish on grass','595 average'],['Polled','Yes']],
+ facts:[['Registration','USDM22126'],['Line','Buckeye (with Albion)'],['Size','2,300 lb, frame 4'],['Calf birth weight','68 lb average'],['Days to finish on grass','595 average'],['Polled','Yes']],
  ped:[['Line','Herd of T. Everett Leedom, Ohio'],['Sire',"Kinloch's Albion A20"],['Dam',"Buckeye's T60"]],vids:[],price:'Sold out',cta:'Ask about other sires'},
-{id:'h48',name:"Lakota's H48",status:'ACTIVE SEMEN SIRE',summary:'Homozygous polled and A2/A2, tracing to top breed genetics of the 1950s and 1960s. His daughters are still producing into their high teens.',
+{id:'h48',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=mkMwpp6cyOjVRQOO9%2FxCvg%3D%3D',name:"Lakota's H48",status:'ACTIVE SEMEN SIRE',summary:'Homozygous polled and A2/A2, tracing to top breed genetics of the 1950s and 1960s. His daughters are still producing into their high teens.',
  imgs:[[B+'8b2e4c22dd9d7078dfea7de69284733a','H48']],
- facts:[['Registration','P21991'],['Line','Noyl Boy'],['Size','1,850 lb, frame 4'],['Calf birth weight','71 lb average'],['Days to finish on grass','640 average'],['Polled','Homozygous'],['Milk protein','A2/A2']],
+ facts:[['Registration','USDM21991'],['Line','Noyl Boy'],['Size','1,850 lb, frame 4'],['Calf birth weight','71 lb average'],['Days to finish on grass','640 average'],['Polled','Homozygous'],['Milk protein','A2/A2']],
  ped:[['Line','Red Sunset cattle of Tomotley Plantation, through Noyl Boy M78'],['Sire',"Lakota's 53C (Noyl Boy line)"],['Dam','A Tomotley Red Sunset daughter who stayed in the herd until age 19']],vids:[],price:'$50 / straw · 10 minimum',cta:'Order semen'},
-{id:'crooked-tree-n10',name:'Crooked Tree N10',status:'ACTIVE SEMEN SIRE',summary:'2014 National Champion Devon beef sire from the Bayou line. Polled, deep bodied, with exceptional loin muscle and the heat tolerance of the Deep South cattle.',
+{id:'crooked-tree-n10',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=2FZSoGG2LYQGyC%2BLg6YbRQ%3D%3D',name:'Crooked Tree N10',status:'ACTIVE SEMEN SIRE',summary:'2014 National Champion Devon beef sire from the Bayou line. Polled, deep bodied, with exceptional loin muscle and the heat tolerance of the Deep South cattle.',
  imgs:[[B+'7d086f23e8b9c7d850af26155b60e53c','Crooked Tree N10']],
- facts:[['Registration','P22105'],['Line','Bayou'],['Size','2,200 lb, frame 4.5'],['Calf birth weight','66 lb average'],['Days to finish on grass','624 average'],['Honors','2010 National Grand Champion Devon bull; 2014 National Champion Devon beef sire']],
+ facts:[['Registration','USDM22105'],['Line','Bayou'],['Size','2,200 lb, frame 4.5'],['Calf birth weight','66 lb average'],['Days to finish on grass','624 average'],['Honors','2010 National Grand Champion Devon bull; 2014 National Champion Devon beef sire']],
  ped:[['Sire side','A son of the late "Bud" bull from the Womack herd'],['Dam side','A Devonshire great on the dam side'],['Line','Bayou Farms and Crooked Tree']],
  vids:[[Y+'4kj-6HwbKI4','The Devon Corner: Devons in the Deep South, pt. 1'],[Y+'0gyf1fJXmnE','Devons in the Deep South, pt. 2'],[Y+'XTVsMQfqQWc','Devons in the Deep South, pt. 3']],price:'$35 / straw · 10 minimum',cta:'Order semen'},
-{id:'keystone-daniel-t56',name:'Keystone Daniel T56',status:'ACTIVE SEMEN SIRE',summary:'Western Devon genetics for carcass quality, volume and calving ease.',
+{id:'keystone-daniel-t56',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=FMcPCJZk%2Fbqd%2Fz53MeZ2IA%3D%3D',name:'Keystone Daniel T56',status:'ACTIVE SEMEN SIRE',summary:'Western Devon genetics for carcass quality, volume and calving ease.',
  imgs:[[B+'aee6616114221d0f113f4cbd1fc428e2','Keystone Daniel T56']],
- facts:[['Registration','[TO COME]'],['Line','Western Devon'],['Known for','Carcass quality, volume, calving ease']],ped:[['Sire','[TO COME]'],['Dam','[TO COME]']],vids:[],price:'$35 / straw · 10 minimum',cta:'Order semen'},
-{id:'isca-mustang',name:'Isca Mustang',status:'IMPORTED SEMEN SIRE',summary:"A popular New Zealand sire from Joan Powers' herd. He adds muscle and volume while moderating frame size. Lakota was the first to import New Zealand Devon genetics.",
+ facts:[['Registration','USDM22441'],['Line','Western Devon'],['Known for','Carcass quality, volume, calving ease']],ped:[['Sire','J&S Boaz'],['Dam','Lakota M21']],vids:[],price:'$35 / straw · 10 minimum',cta:'Order semen'},
+{id:'isca-mustang',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=FMcPCJZk%2Fbok9rTU2%2FeZ7w%3D%3D',name:'Isca Mustang',status:'IMPORTED SEMEN SIRE',summary:"A popular New Zealand sire from Joan Powers' herd. He adds muscle and volume while moderating frame size. Lakota was the first to import New Zealand Devon genetics.",
  imgs:[[B+'52f2b67d53d6966f339ecad5c255e2a9','Isca Mustang [CONFIRM PHOTO]']],
- facts:[['Registration','H22442'],['Line','Kiwi (New Zealand)'],['Origin','Herd of Joan Powers, New Zealand'],['Known for','Muscle and volume, moderate frame']],ped:[['Sire','[TO COME]'],['Dam','[TO COME]']],vids:[],price:'$75 / straw · 10 minimum',cta:'Order semen'},
-{id:'belmur-clay',name:'BelMur Clay B13',status:'IMPORTED SEMEN SIRE',summary:'Imported from Australia. Bought in 2008, during the World Devon Congress, together with five Brazilian breeders.',
+ facts:[['Registration','USDM22442'],['Line','Kiwi (New Zealand)'],['Origin','Herd of Joan Powers, New Zealand'],['Known for','Muscle and volume, moderate frame']],ped:[['Sire','Rotokawa 565/93'],['Dam','Matahaia Tammy 3rd']],vids:[],price:'$75 / straw · 10 minimum',cta:'Order semen'},
+{id:'belmur-clay',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=0D2LC0jg%2FXjP751OeS3K1w%3D%3D',name:'BelMur Clay B13',status:'IMPORTED SEMEN SIRE',summary:'Imported from Australia. Bought in 2008, during the World Devon Congress, together with five Brazilian breeders.',
  imgs:[[B+'769cb3ce133a9599e08dad768a9b9d19','BelMur Clay B13 in Australia']],
- facts:[['Registration','D42593'],['Line','Aussie'],['Origin','Australia'],['Size','2,400 lb, frame 5.5, fine bone'],['Calf birth weight','80 lb average']],ped:[['Sire','[TO COME]'],['Dam','[TO COME]']],vids:[],price:'$40 / straw · 10 minimum',cta:'Order semen'},
-{id:'tbone-u119',name:"Lakota's T Bone U119",status:'RETIRED SIRE · SOLD OUT',summary:'Described as the culmination of fifty years of Devon breeding in the Lakota herd. Known for carcass, low birth weights and polled calves.',
+ facts:[['Registration','USDM42593'],['Line','Aussie'],['Origin','Australia'],['Size','2,400 lb, frame 5.5, fine bone'],['Calf birth weight','80 lb average']],ped:[['Sire','BelMur W'],['Dam','Havilah Dainty S46']],vids:[],price:'$40 / straw · 10 minimum',cta:'Order semen'},
+{id:'tbone-u119',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=xClq%2BSrNqoWKG%2F2ILjGy2g%3D%3D',name:"Lakota's T Bone U119",status:'RETIRED SIRE · SOLD OUT',summary:'Described as the culmination of fifty years of Devon breeding in the Lakota herd. Known for carcass, low birth weights and polled calves.',
  imgs:[[B+'65c5ec06d6a05a79edf029bcbda7ffe0','T Bone U119']],
- facts:[['Registration','U119'],['Line','Favorite'],['Known for','Carcass, low birth weights, polled calves']],ped:[['Line','The Favorite line, back to Devonacres'],['Sire',"Lakota's Buckeye P60"],['Dam',"Lakota's 29K of Trailblazer"]],vids:[],price:'Sold out',cta:'Ask about other sires'},
-{id:'noyl-boy-m78',name:'Noyl Boy M78',status:'RETIRED SIRE · LIMITED STRAWS',summary:'Founder of the Noyl Boy line: deep red coat, short broad snout and deep body, with cows known for milk, longevity and docility.',
+ facts:[['Registration','USDM22606'],['Line','Favorite'],['Known for','Carcass, low birth weights, polled calves']],ped:[['Line','The Favorite line, back to Devonacres'],['Sire',"Lakota's Buckeye P60"],['Dam',"Lakota's 29K of Trailblazer"]],vids:[],price:'Sold out',cta:'Ask about other sires'},
+{id:'noyl-boy-m78',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=Cnf53FLx7KVLsi8Ju5GVIQ%3D%3D',name:'Noyl Boy M78',status:'RETIRED SIRE · LIMITED STRAWS',summary:'Founder of the Noyl Boy line: deep red coat, short broad snout and deep body, with cows known for milk, longevity and docility.',
  imgs:[[B+'dd55fd677af3a592e2b5b8da7bcf31d0','Noyl Boy M78']],
- facts:[['Registration','P20988'],['Line','Noyl Boy'],['Known for','Outperforming his paddock mates']],ped:[['Sire','Fishleigh Fieldsman the 8th [CONFIRM]'],['Dam','A 12-year-old cow [TO COME]'],['Line','Red Sunset cattle of Tomotley Plantation'],['Bred by','Bill Coutts herd, Maine; semen sold to breeders in Brazil']],vids:[],price:'$50 / straw · 10 minimum',cta:'Order semen'},
-{id:'virginian-x57',name:"Lakota's Virginian X57",status:'RETIRED SIRE',summary:'A retired Lakota herd sire. [DETAILS TO COME FROM JEREMY]',
- imgs:[[B+'8e815133f5d05527e0eee084f1924136','Virginian X57']],facts:[['Registration','X57'],['Line','[TO COME]']],ped:[['Sire','[TO COME]'],['Dam','[TO COME]']],vids:[],price:'[CONFIRM AVAILABILITY]',cta:'Ask about semen'},
-{id:'albion-16n',name:"Albion's 16N",status:'RETIRED SIRE · SOLD OUT',summary:'A Kinloch Albion A20 son from the Albion line: fine-boned, heavily muscled, longer cattle. His daughters are known for exceptional udders.',
+ facts:[['Registration','USDM20988'],['Line','Noyl Boy'],['Known for','Outperforming his paddock mates']],ped:[['Sire','Fishleigh Fieldsman the 8th [CONFIRM]'],['Dam','A 12-year-old cow [TO COME]'],['Line','Red Sunset cattle of Tomotley Plantation'],['Bred by','Bill Coutts herd, Maine; semen sold to breeders in Brazil']],vids:[],price:'$50 / straw · 10 minimum',cta:'Order semen'},
+{id:'virginian-x57',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=M2mK%2BvL93FDKkO%2FH7FzQsQ%3D%3D',name:"Lakota's Virginian X57",status:'RETIRED SIRE',summary:'A retired Lakota herd sire. [DETAILS TO COME FROM JEREMY]',
+ imgs:[[B+'8e815133f5d05527e0eee084f1924136','Virginian X57']],facts:[['Registration','USDM43357'],['Line','[TO COME]']],ped:[['Sire','Isca Mustang'],['Dam','Stonebridge P1']],vids:[],price:'[CONFIRM AVAILABILITY]',cta:'Ask about semen'},
+{id:'albion-16n',reg:'https://ncbe.cgenregistry.ca/rdusa/Anilk.aspx?Anikey=2FZSoGG2LYRyKa8OF2BuIg%3D%3D',name:"Albion's 16N",status:'RETIRED SIRE · SOLD OUT',summary:'A Kinloch Albion A20 son from the Albion line: fine-boned, heavily muscled, longer cattle. His daughters are known for exceptional udders.',
  imgs:[[B+'fc5b61dac3a33733242a137140dee13f',"Albion's 16N"]],
- facts:[['Registration','P22107'],['Line','Albion'],['Size','2,000 lb, frame 4'],['Calf birth weight','72 lb average'],['Days to finish on grass','614 average']],ped:[['Sire','Kinlochs Albion A20'],['Dam','[TO COME]'],['Line','Holbrook 55 and the Kinloch herd']],vids:[],price:'Sold out',cta:'Ask about other sires'}];}
+ facts:[['Registration','USDM22107'],['Line','Albion'],['Size','2,000 lb, frame 4'],['Calf birth weight','72 lb average'],['Days to finish on grass','614 average']],ped:[['Sire','Kinlochs Albion A20'],['Dam',"Kinloch's Miss Lily"],['Line','Holbrook 55 and the Kinloch herd']],vids:[],price:'Sold out',cta:'Ask about other sires'}];}
 renderVals(){
 const s=this.state,L=this.bulls(),b=L.find(x=>x.id===s.id)||L[0];const im=b.imgs[Math.min(s.img,b.imgs.length-1)];
 const pill=on=>'font:inherit;font-weight:700;font-size:14px;padding:10px 14px;min-height:44px;border-radius:99px;cursor:pointer;border:2px solid #7a2329;'+(on?'background:#7a2329;color:#fff':'background:#fffaf1;color:#7a2329');
