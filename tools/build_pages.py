@@ -12,13 +12,14 @@ RT = open(os.path.join(ROOT, 'tools', 'dc-lite.js')).read()
 PAGES = {
   'Main': ('1-home', 'Home', '/lakota'),
   'Cattle': ('2-cattle', 'Cattle & Genetics', '/lakota-cattle'),
+  'Bulls': ('17-bulls', 'Bulls, Semen & Embryos', '/lakota-cattle?page=bulls'),  # loader.js picks this page from ?page=bulls
   'Bull': ('3-sire', 'Sire detail', '/lakota-sire'),
   'Store': ('4-farm-store', 'Farm Store', '/lakota-farm-store'),
   'Consulting': ('5-consulting', 'Consulting', '/lakota-consulting'),
   'Junior': ('6-junior-ranchers', 'Junior Ranchers and Petting Zoo', '/lakota-junior-ranchers'),
   'Visit': ('7-visit', 'Booking at Lakota', '/lakota-visit'),
   'Game': ('8-graze-it', 'Graze It!', '/lakota-graze-it'),
-  'Story': ('9-lakota-story', 'The Lakota Story', '/lakota-story'),
+  'Story': ('9-lakota-story', 'The Lakota Devon Story', '/lakota-story'),
   'Management': ('10-management', 'Management Philosophy', '/lakota-management'),
   'Kennels': ('11-kennels', 'Kennels & Stock Dogs', '/lakota-kennels'),
   'Weddings': ('12-weddings', 'Lakota Weddings', '/lakota-weddings'),

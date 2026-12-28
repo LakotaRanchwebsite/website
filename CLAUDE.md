@@ -39,7 +39,7 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 6-junior-ranchers.txt | /lakota-junior-ranchers |
   | 7-visit.txt | /lakota-visit |
   | 8-graze-it.txt | /lakota-graze-it |
-  | 9-lakota-story.txt | /lakota-story (history: catalog story merged with the old site) |
+  | 9-lakota-story.txt | /lakota-story (The Lakota Devon Story, renamed Dec 28, 2026; history: catalog story merged with the old site) |
   | 10-management.txt | /lakota-management (Management Philosophy, catalog pp. 10-11) |
   | 11-kennels.txt | /lakota-kennels (Kennels & Stock Dogs) |
   | 12-weddings.txt | /lakota-weddings (Lakota Weddings and the chapel; since Dec 28, 2026 also photography, relic digs, Eat with Pete and the Laila Rose Foundation, copied from 7-visit.txt, so change both pages) |
@@ -47,12 +47,14 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 14-petting-zoo.txt | /lakota-petting-zoo: now only forwards to /lakota-junior-ranchers#popup (the Pop-Up Petting Zoo was merged into Junior Ranchers Dec 14, 2026) |
   | 15-wildlife.txt | /lakota-wildlife (Lakota Wildlife: the wild animals on the ranch; photos and info to come) |
   | 16-podcast.txt | /lakota-podcast (The Devon Corner podcast: episode list with Spotify and YouTube links; the menu's Podcast link goes here) |
-  Lakota Genetics (2-cattle.txt) order since Dec 28, 2026: genetic lines, Lakota G1, then the Semen / Bulls / Embryos tabs. The semen and
-  embryo program info sits under the cards on the Semen and Embryos tabs. Bull Test, retired sires
-  and bull videos are inside the Bulls tab; links like /lakota-cattle#bull-test open that tab. Semen has a 10-straw minimum on every bull. Heifers, pairs, stockers and feeders are not sold on the site.
+  | 17-bulls.txt | /lakota-cattle?page=bulls (Bulls, Semen & Embryos; split off from Lakota Genetics Dec 28, 2026) |
+  Lakota Genetics (2-cattle.txt) holds the genetic lines and the Lakota G1 story. Bulls, Semen & Embryos (17-bulls.txt) holds the Semen / Bulls / Embryos tabs
+  and the snow slideshow. It has no Squarespace page of its own: loader.js shows it when the Genetics address ends in ?page=bulls. The semen and
+  embryo program info sits under the cards on the Semen and Embryos tabs. Bull Test, retired sires and bull videos are inside the Bulls tab;
+  links like /lakota-cattle?page=bulls#bull-test open that tab, and old /lakota-cattle#bull-test links are sent there. Semen has a 10-straw minimum on every bull. Heifers, pairs, stockers and feeders are not sold on the site.
   Code Block scripts do not run while you are logged in to Squarespace; check pages in a private window.
 - **design/**: the source pages (.dc.html) from the Claude design canvas. The squarespace/ files are built from these.
-  Main = home, Story = The Lakota Story, Management = Management Philosophy, Cattle, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
+  Main = home, Story = The Lakota Devon Story, Management = Management Philosophy, Cattle = Lakota Genetics, Bulls = Bulls, Semen & Embryos, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
   Kennels, Weddings, Hunt = Hunt Club, Zoo = Pop-Up Petting Zoo, Wildlife = Lakota Wildlife, Podcast = The Devon Corner episode list, Feed = Who's Hungry? (removed from the site for now). AddAnimal, Admin, Chores and TeamApp are early ranch-app screens, not website pages.
 - **images/**: every photo and sprite. Pages refer to them as /_blob/<id>; images/blobmap.json maps id → file.
   Slideshows: the home page loop lives in images/slideshow/, and "Devons in the Virginia snow" (Lakota Genetics page) in images/snow/.
@@ -101,8 +103,8 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 ## Still to confirm with Jeremy (marked [CONFIRM] or [TO COME] on the pages)
 - Current cattle prices (Laurel set the semen prices Dec 28, 2026)
 - Hunting season dates, photo and relic-dig prices, puppy availability
-- Sources for the beef health claims; buyer-comment wording
-- Isca Mustang photo; remaining registration numbers and pedigrees
+- Sources for the beef health claims
+- Remaining registration numbers and pedigrees
 - Names for the other petting zoo animals (goats, sheep, ducks, chickens) and their photos
 - Whether Jill uses Square at the store counter
 
