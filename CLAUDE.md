@@ -83,7 +83,7 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 ## Settled facts
 - The Lakota Bull Test ran from 2007 to 2020. Lakota still tests its own bulls the same way, but takes in no outside bulls and holds no sale; bulls are sold privately.
 - Semen is not ordered online yet: the Semen cards say to reach out to Jeremy or Laurel, with both phone numbers.
-- Lakota Genetics has 11 genetic lines. The Aussie line (11th, added Dec 28, 2026) still needs photos of Vix Jatz, Gowan Ross Johann and Lakotas Gibson;
+- Lakota Genetics has 11 genetic lines. The Aussie line (11th, added Dec 28, 2026) still needs photos of Vix Jatz and Gowan Ross Johann (two separate bulls; Laurel will send them) and Tirranah (a bull of his own);
   the old lakotaranchva.com site never had real photos of the first two (it shows placeholders).
 
 ## Still to confirm with Jeremy (marked [CONFIRM] or [TO COME] on the pages)
