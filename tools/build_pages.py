@@ -18,7 +18,7 @@ PAGES = {
   'Junior': ('6-junior-ranchers', 'Junior Ranchers and Petting Zoo', '/lakota-junior-ranchers'),
   'Visit': ('7-visit', 'Booking at Lakota', '/lakota-visit'),
   'Game': ('8-graze-it', 'Graze It!', '/lakota-graze-it'),
-  'Story': ('9-lakota-story', 'The Lakota Story', '/lakota-story'),
+  'Story': ('9-lakota-story', 'The Lakota Devon Story', '/lakota-story'),
   'Management': ('10-management', 'Management Philosophy', '/lakota-management'),
   'Kennels': ('11-kennels', 'Kennels & Stock Dogs', '/lakota-kennels'),
   'Weddings': ('12-weddings', 'Lakota Weddings', '/lakota-weddings'),
