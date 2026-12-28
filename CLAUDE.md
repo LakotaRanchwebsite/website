@@ -82,6 +82,7 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 ```
 
 ## Settled facts
+- The herd moved to Remington in 1990 (Laurel, Dec 28, 2026), not 1992 as the 2012 catalog intro says.
 - The Lakota Bull Test ran from 2007 to 2020. Lakota still tests its own bulls the same way, but takes in no outside bulls and holds no sale; bulls are sold privately.
 - Semen is not ordered online yet: the Semen cards say to reach out to Jeremy or Laurel, with both phone numbers.
 - Lakota Genetics has 11 genetic lines. The Aussie line (11th, added Dec 28, 2026) still needs photos of Vix Jatz and Gowan Ross Johann (two separate bulls; Laurel will send them) and Tirranah (a bull of his own);
@@ -91,7 +92,7 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 - Current cattle prices (Laurel set the semen prices Dec 28, 2026)
 - Hunting season dates, photo and relic-dig prices, puppy availability
 - Sources for the beef health claims; buyer-comment wording
-- 1990 vs 1992 move to Remington; Isca Mustang photo; remaining registration numbers and pedigrees
+- Isca Mustang photo; remaining registration numbers and pedigrees
 - Names for the other petting zoo animals (goats, sheep, ducks, chickens) and their photos
 - Whether Jill uses Square at the store counter
 
