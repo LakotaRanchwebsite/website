@@ -115,6 +115,33 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </article>
 </sc-for>
 </div>
+<sc-if value="{{isGenetics}}" hint-placeholder-val="{{ true }}">
+<section id="semen" style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:clamp(20px,3vw,40px);margin-top:20px">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-wrap:wrap;gap:28px 48px">
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">THE LAKOTA SEMEN &amp; EMBRYO PROGRAM</p>
+<h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.08">Only bulls that earn it on grass are collected</h2>
+<p style="margin:0;font-size:17px;line-height:1.5">Every Lakota sire has to combine the three P's: pedigree, phenotype and performance. Bulls are held to the same production standards as the cow herd, and every animal is expected to thrive on grass alone. Semen and embryos come only from animals at least six years old that rank in the top 10% of the herd for production year after year and are free of structural and genetic defects. Semen is sold in canes of ten straws, with discounts for bulk and commercial orders. We don't flush a cow or collect a bull until we've seen at least three crops of their calves.</p>
+<p style="margin:0;font-size:16px;line-height:1.5">Also on the 2012 catalog: <b>Trailblazer of Grovemont</b> (H21973), the heaviest-muscled Dairy Devon bull we've seen, for milk and great mama cows, and his son <b>Lakota's Mike T140</b> (P22483), polled, with 60 lb calves, for calving ease. Both $25 a straw, 10 straw minimum. [CONFIRM STILL AVAILABLE]</p>
+</div>
+<div style="flex:1 1 360px;background:#f2e8d6;border-radius:12px;padding:20px 22px">
+<h3 style="margin:0 0 10px;font-family:Oswald,sans-serif;font-size:22px">Collection criteria</h3>
+<ol style="margin:0;padding-left:20px;line-height:1.7"><li>Cows calve at two years old, every year, without help, and stay productive for more than a decade</li><li>Calves finish on grass in two years or less and grade low Choice or better</li><li>No supplemental feed: docile, fertile and efficient on forage alone</li><li>Bulls meet the same standards as the cows and settle 50+ cows in a 60-day season</li></ol>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px">
+<div style="display:flex;gap:12px;align-items:flex-start;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:16px"><span aria-hidden="true" style="flex:none;width:34px;height:34px;border-radius:50%;background:#3e5546;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">&#10003;</span><span><b style="display:block;font-family:Oswald,sans-serif;font-size:19px">Registered with Red Devon USA</b><span style="font-size:15px;color:#5b4237">Each sire links to his registration and pedigree in the breed registry.</span></span></div>
+<div style="display:flex;gap:12px;align-items:flex-start;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:16px"><span aria-hidden="true" style="flex:none;width:34px;height:34px;border-radius:50%;background:#3e5546;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">&#10003;</span><span><b style="display:block;font-family:Oswald,sans-serif;font-size:19px">DNA on file at UC Davis</b><span style="font-size:15px;color:#5b4237">Parentage verified by the Veterinary Genetics Laboratory, University of California, Davis.</span></span></div>
+<div style="display:flex;gap:12px;align-items:flex-start;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:16px"><span aria-hidden="true" style="flex:none;width:34px;height:34px;border-radius:50%;background:#3e5546;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">&#10003;</span><span><b style="display:block;font-family:Oswald,sans-serif;font-size:19px">Performance data published</b><span style="font-size:15px;color:#5b4237">Birth, weaning and yearling weights, ultrasound and carcass results for each sire.</span></span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="https://www.reddevonusa.com/" style="background:#3e5546;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">Search the Red Devon USA registry</a>
+<a href="Consulting.dc.html" style="border:2px solid #3e5546;color:#3e5546;text-decoration:none;font-weight:700;padding:10px 20px;border-radius:8px">Ask about breeding strategies</a>
+</div>
+</div>
+</section>
+</sc-if>
 <sc-if value="{{isBulls}}" hint-placeholder-val="{{ true }}">
 <div style="display:flex;flex-direction:column;gap:16px">
 <article style="background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:10px">
@@ -183,37 +210,6 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </div>
 </section>
 
-<section id="semen" style="background:#fffaf1;padding:clamp(40px,5vw,72px) 4vw;border-top:1px solid #e3d8c3">
-<div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
-<div style="display:flex;flex-wrap:wrap;gap:28px 48px">
-<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:12px">
-<p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">THE LAKOTA SEMEN &amp; EMBRYO PROGRAM</p>
-<h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.08">Only bulls that earn it on grass are collected</h2>
-<p style="margin:0;font-size:17px;line-height:1.5">Every Lakota sire has to combine the three P's: pedigree, phenotype and performance. Bulls are held to the same production standards as the cow herd, and every animal is expected to thrive on grass alone. Semen and embryos come only from animals at least six years old that rank in the top 10% of the herd for production year after year and are free of structural and genetic defects. Semen is sold in canes of ten straws, with discounts for bulk and commercial orders. We don't flush a cow or collect a bull until we've seen at least three crops of their calves.</p>
-<p style="margin:0;font-size:16px;line-height:1.5">Also on the 2012 catalog: <b>Trailblazer of Grovemont</b> (H21973), the heaviest-muscled Dairy Devon bull we've seen, for milk and great mama cows, and his son <b>Lakota's Mike T140</b> (P22483), polled, with 60 lb calves, for calving ease. Both $25 a straw, 10 straw minimum. [CONFIRM STILL AVAILABLE]</p>
-</div>
-<div style="flex:1 1 360px;background:#f2e8d6;border-radius:12px;padding:20px 22px">
-<h3 style="margin:0 0 10px;font-family:Oswald,sans-serif;font-size:22px">Collection criteria</h3>
-<ol style="margin:0;padding-left:20px;line-height:1.7"><li>Cows calve at two years old, every year, without help, and stay productive for more than a decade</li><li>Calves finish on grass in two years or less and grade low Choice or better</li><li>No supplemental feed: docile, fertile and efficient on forage alone</li><li>Bulls meet the same standards as the cows and settle 50+ cows in a 60-day season</li></ol>
-</div>
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px">
-<div style="display:flex;gap:12px;align-items:flex-start;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:16px"><span aria-hidden="true" style="flex:none;width:34px;height:34px;border-radius:50%;background:#3e5546;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">&#10003;</span><span><b style="display:block;font-family:Oswald,sans-serif;font-size:19px">Registered with Red Devon USA</b><span style="font-size:15px;color:#5b4237">Each sire links to his registration and pedigree in the breed registry.</span></span></div>
-<div style="display:flex;gap:12px;align-items:flex-start;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:16px"><span aria-hidden="true" style="flex:none;width:34px;height:34px;border-radius:50%;background:#3e5546;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">&#10003;</span><span><b style="display:block;font-family:Oswald,sans-serif;font-size:19px">DNA on file at UC Davis</b><span style="font-size:15px;color:#5b4237">Parentage verified by the Veterinary Genetics Laboratory, University of California, Davis.</span></span></div>
-<div style="display:flex;gap:12px;align-items:flex-start;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:16px"><span aria-hidden="true" style="flex:none;width:34px;height:34px;border-radius:50%;background:#3e5546;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">&#10003;</span><span><b style="display:block;font-family:Oswald,sans-serif;font-size:19px">Performance data published</b><span style="font-size:15px;color:#5b4237">Birth, weaning and yearling weights, ultrasound and carcass results for each sire.</span></span></div>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:12px">
-<a href="https://www.reddevonusa.com/" style="background:#3e5546;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">Search the Red Devon USA registry</a>
-<a href="Consulting.dc.html" style="border:2px solid #3e5546;color:#3e5546;text-decoration:none;font-weight:700;padding:10px 20px;border-radius:8px">Ask about breeding strategies</a>
-</div>
-</div>
-</section>
-
-<section id="consulting" style="padding:clamp(36px,5vw,64px) 4vw;max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center">
-<figure style="flex:0 1 300px;width:100%;max-width:340px;margin:0 auto"><img src="https://lakotaranchwebsite.github.io/website/images/cattle/jeremy-crimson-clover.jpg" alt="Jeremy Engh kneeling in a field of blooming crimson clover, holding a handful of clover" loading="lazy" style="width:100%;aspect-ratio:900/1117;object-fit:cover;border-radius:12px;display:block"><figcaption style="margin-top:6px;font-size:14px;color:#5b4237">Jeremy in a stand of crimson clover.</figcaption></figure>
-<div style="flex:1 1 320px;display:flex;flex-direction:column;gap:12px;align-items:flex-start"><h2 style="margin:0;font-family:Oswald,sans-serif;font-size:28px">Consulting with Jeremy Engh</h2><p style="margin:0;font-size:17px;line-height:1.5">Grass-based breeding and grazing advice for your herd.</p><p style="margin:0;font-size:16px;font-weight:600;color:#7a2329">Contact Jeremy for pricing.</p>
-<a href="Consulting.dc.html" style="background:#7a2329;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">See consulting services</a></div>
-</section>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3400}}'>
@@ -222,6 +218,7 @@ constructor(p){super(p);this.state={tab:'semen'};}
 componentDidMount(){
 const go=()=>{const id=location.hash.slice(1);if(!/^[a-z0-9-]+$/.test(id))return;
 if(['bull-test','gentle-bulls','retired-sires','bull-videos'].includes(id))this.setState({tab:'bulls'});
+if(id==='semen')this.setState({tab:'semen'});
 setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView();},60);};
 go();window.addEventListener('hashchange',go);
 }
@@ -237,7 +234,7 @@ const off='font:inherit;font-weight:700;font-size:15px;padding:12px 18px;min-hei
 const tabs=Object.keys(L).map(k=>({label:L[k],on:String(s.tab===k),style:s.tab===k?on:off,pick:()=>this.setState({tab:k})}));
 const items=D[s.tab].map((r,i)=>{
 return {img:r[5]?'/_blob/'+r[5]:'/_blob/e4107b183805a66a7295eb5a4796e78a',fit:r[5]==='8b2e4c22dd9d7078dfea7de69284733a'?'contain':'cover',more:'Bull.dc.html#'+(({'King Henry':'king-henry',"Lakota's Buckeye P60":'buckeye-p60',"Lakota's H48":'h48','Crooked Tree N10':'crooked-tree-n10','Keystone Daniel T56':'keystone-daniel-t56','Isca Mustang':'isca-mustang','BelMur Clay':'belmur-clay'})[r[0]]||''),buy:s.tab!=='embryos'&&r[3]!=='Sold out',hasMore:s.tab==='semen'&&r[0]!=="Lakota's Red Dude A113",name:r[0],line:r[1],lineage:r[2],price:r[3],unit:r[4]};});
-return {tabs,items,isBulls:s.tab==='bulls'};
+return {tabs,items,isBulls:s.tab==='bulls',isGenetics:s.tab!=='bulls'};
 }
 }
 </script>

@@ -57,6 +57,17 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </section>
 
 <section style="padding:0 4vw clamp(40px,6vw,72px);max-width:1240px;margin:0 auto">
+<figure id="cover-crops" style="margin:0 0 16px;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:20px">
+<div style="flex:1 1 420px;max-width:620px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
+<div><img src="https://lakotaranchwebsite.github.io/website/images/cattle/jeremy-crimson-clover.jpg" alt="Jeremy Engh kneeling in a field of blooming crimson clover, holding a handful of clover" loading="lazy" width="900" height="1117" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block"><p style="margin:6px 0 0;font-size:14px;color:#5b4237">Jeremy in crimson clover</p></div>
+<div><img src="https://lakotaranchwebsite.github.io/website/images/ty-foster-vetch.jpg" alt="Ty Foster kneeling in a green field of flowering hairy vetch" loading="lazy" width="900" height="1200" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block"><p style="margin:6px 0 0;font-size:14px;color:#5b4237">Ty Foster in hairy vetch</p></div>
+</div>
+<figcaption style="flex:1 1 300px;display:flex;flex-direction:column;gap:8px">
+<p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">IN THE FIELD</p>
+<p style="margin:0;font-family:Rye,serif;font-size:clamp(22px,3vw,28px);color:#7a2329;line-height:1.2">Cover crops that build soil</p>
+<p style="margin:0;font-size:17px;line-height:1.5">Jeremy Engh in a stand of crimson clover, and Ty Foster in a field of hairy vetch.</p>
+</figcaption>
+</figure>
 <figure style="margin:0;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;background:#fffaf1;border:1px solid #d8c7a6;border-radius:12px;padding:20px">
 <div style="flex:1 1 420px;max-width:620px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
 <img src="https://lakotaranchwebsite.github.io/website/images/981c7a39394916c4e2918c7f552640fa.jpg" alt="Jeremy Engh, Ty Foster and Susan Simmons standing in a green pasture with red cattle grazing behind them at Edgewood Operations" loading="lazy" width="323" height="323" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 75%;border-radius:8px;display:block">
