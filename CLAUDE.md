@@ -80,8 +80,11 @@ html, body, #siteWrapper, #page, #sections, main { padding-top:0 !important; mar
 .fluid-engine { row-gap:0 !important; }
 ```
 
+## Settled facts
+- The Lakota Bull Test ran from 2007 to 2020 and has ended. Write about it in the past tense.
+
 ## Still to confirm with Jeremy (marked [CONFIRM] or [TO COME] on the pages)
-- 2026 Bull Test dates and prices; semen price for Red Dude A113, and current cattle prices (Laurel set the other semen prices Dec 28, 2026)
+- Semen price for Red Dude A113, and current cattle prices (Laurel set the other semen prices Dec 28, 2026)
 - Hunting season dates, photo and relic-dig prices, puppy availability
 - Sources for the beef health claims; buyer-comment wording
 - 1990 vs 1992 move to Remington; Isca Mustang photo; remaining registration numbers and pedigrees
