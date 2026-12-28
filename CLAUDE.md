@@ -40,7 +40,7 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 7-visit.txt | /lakota-visit |
   | 8-graze-it.txt | /lakota-graze-it |
   | 9-lakota-story.txt | /lakota-story (The Lakota Devon Story, renamed Dec 28, 2026; history: catalog story merged with the old site) |
-  | 10-management.txt | /lakota-management (Management Philosophy, catalog pp. 10-11) |
+  | 10-management.txt | /lakota-management (Management Philosophy, catalog pp. 10-11; three tabs since Dec 28, 2026: The Soil, The Cattle, Grass-Fed Beef; #soil, #cattle and #beef open a tab) |
   | 11-kennels.txt | /lakota-kennels (Kennels & Stock Dogs) |
   | 12-weddings.txt | /lakota-weddings (Lakota Weddings and the chapel; since Dec 28, 2026 also photography, relic digs, Eat with Pete and the Laila Rose Foundation, copied from 7-visit.txt, so change both pages) |
   | 13-hunt-club.txt | /lakota-hunt-club (Lakota Hunt Club) |
