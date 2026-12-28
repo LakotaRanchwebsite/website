@@ -60,8 +60,6 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </div>
 </section>
 
-<section aria-label="How the enterprises work together" style="background:#fffaf1;padding:clamp(44px,6vw,80px) 4vw"><div style="max-width:1240px;margin:0 auto"><p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">ONE RANCH, MANY ENTERPRISES</p><h2 style="margin:4px 0 8px;font-family:Rye,serif;font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1.08">One Devon steer, four businesses</h2><p style="margin:0 0 28px;font-size:18px;max-width:40em;color:#5b4237">Every enterprise at Lakota feeds the next. Here is how a single animal supports the cattle operation, the Farm Store, a caterer and the Chapel.</p><ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px"><li style="position:relative;background:#f7f1e4;border:1px solid #d8c7a6;border-radius:12px;padding:20px 20px 22px"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#7a2329;color:#fff;font-family:Oswald,sans-serif;font-weight:600;font-size:18px">1</span><div style="font-family:Oswald,sans-serif;font-weight:600;font-size:22px;margin-top:10px">Raised on grass</div><p style="margin:6px 0 0;font-size:15px;line-height:1.45">Devon cattle graze Lakota's rotated pastures and build the soil as they go.</p></li><li style="position:relative;background:#f7f1e4;border:1px solid #d8c7a6;border-radius:12px;padding:20px 20px 22px"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#7a2329;color:#fff;font-family:Oswald,sans-serif;font-weight:600;font-size:18px">2</span><div style="font-family:Oswald,sans-serif;font-weight:600;font-size:22px;margin-top:10px">Sold in the Farm Store</div><p style="margin:6px 0 0;font-size:15px;line-height:1.45">Their 100% grass-fed beef is sold at the Lakota Ranch Farm Store.</p></li><li style="position:relative;background:#f7f1e4;border:1px solid #d8c7a6;border-radius:12px;padding:20px 20px 22px"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#7a2329;color:#fff;font-family:Oswald,sans-serif;font-weight:600;font-size:18px">3</span><div style="font-family:Oswald,sans-serif;font-weight:600;font-size:22px;margin-top:10px">Served at the reception</div><p style="margin:6px 0 0;font-size:15px;line-height:1.45">A caterer buys that beef for a wedding reception on the ranch.</p></li><li style="position:relative;background:#f7f1e4;border:1px solid #d8c7a6;border-radius:12px;padding:20px 20px 22px"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#7a2329;color:#fff;font-family:Oswald,sans-serif;font-weight:600;font-size:18px">4</span><div style="font-family:Oswald,sans-serif;font-weight:600;font-size:22px;margin-top:10px">Celebrated in the Chapel</div><p style="margin:6px 0 0;font-size:15px;line-height:1.45">The couple says "I do" in the Lakota Chapel, a few fields from the herd.</p></li></ol></div></section>
-
 <section id="heritage" style="background:#2a1513;color:#f3ead7;padding:clamp(44px,6vw,88px) 4vw">
 <div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
 <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:14px">
@@ -189,20 +187,6 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </div>
 </section>
 
-<section aria-label="Find what you need" style="background:#f7f1e4;padding:clamp(28px,4vw,48px) 4vw;text-align:center;border-bottom:1px solid #e3d8c3">
-<h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:clamp(32px,4.5vw,52px);line-height:1.05;color:#7a2329">Howdy, what ya lookin' for?</h2>
-<div style="max-width:640px;margin:14px auto 0;text-align:left">
-<label for="howdy" style="position:absolute;left:-9999px">Search Lakota Ranch</label>
-<input id="howdy" value="{{q}}" onChange="{{setQ}}" placeholder="Try steaks, goats, hunting, wedding, bulls…" autocomplete="off" style="width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:16px 18px;border:2px solid #7a2329;border-radius:12px;background:#fff;color:#2a1513;font-size:18px">
-<sc-if value="{{hasQ}}" hint-placeholder-val="{{ false }}">
-<div style="margin-top:6px;background:#fffaf1;border-radius:10px;overflow:hidden;box-shadow:0 4px 14px #0006">
-<sc-for list="{{hits}}" as="h" hint-placeholder-count="3"><a href="{{h.href}}" style="display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border-top:1px solid #ebe0cc;text-decoration:none;color:#2a1513"><span><b>{{h.name}}</b><span style="display:block;font-size:14px;color:#5b4237">{{h.why}}</span></span><span style="color:#7a2329;font-weight:700">Go →</span></a></sc-for>
-<sc-if value="{{noHits}}" hint-placeholder-val="{{ false }}"><div style="padding:12px 14px;font-size:15px">Hmm, nothing matched. Try "beef", "goats" or "hunt", or <a href="#visit">see everything at Lakota</a>.</div></sc-if>
-</div>
-</sc-if>
-</div>
-</section>
-
 <section id="happening" aria-label="Latest from Instagram and YouTube" style="background:#f7f1e4;padding:28px 4vw 32px">
 <div style="max-width:1240px;margin:0 auto">
 <div style="display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;margin-bottom:14px">
@@ -291,7 +275,6 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":5200}}'>
 class Component extends DCLogic {
-constructor(p){super(p);this.state={q:''};}
 renderVals() {
 const t = (tag, name, text, cta, href) => ({ tag, name, text, cta, href: href || '#visit' });
 const kids=[
@@ -307,31 +290,8 @@ const insta=[
 {img:'/_blob/ca80f4b9444facd4dd5b3454730722c6',alt:'Farm store sign',cap:'Grass-fed Devon beef, pastured pork, eggs',hasImg:true,isVideo:false,bg:'#3e5546'},
 {img:'',alt:'',cap:'Goats on the loose (again)',hasImg:false,isVideo:true,bg:'#c98a2e'},
 {img:'https://lakotaranchwebsite.github.io/website/images/soil-map.jpg',alt:'Lakota pasture and soils banner',cap:'Everything above ground starts below ground',hasImg:true,isVideo:false,bg:'#3e5546'}];
-const DEST=[
-['Farm Store','Store.dc.html','beef steak steaks meat ribeye ground burger brisket roast pork bacon sausage chops lamb chicken eggs honey store pickup buy grass-fed bulk'],
-['Lakota Genetics','Cattle.dc.html','cattle cow cows bull bulls semen straw straws embryo embryos heifer heifers calf calves pairs feeder feeders stocker genetics devon lineage king henry buckeye breeding'],
-['Consultations','Consulting.dc.html','consultations farm health consulting soil sample sampling regenerative speaking speaker talk consult advice grazing rotation soil pasture grass finishing jeremy plan help'],
-['Graze It! grazing game','Game.dc.html','game games play simulator farm simulator grazing'],
-['Junior Ranchers','Junior.dc.html','goat goats petting zoo kids children family animals donkey sheep pig ducks coloring'],
-['Pop-Up Petting Zoo','Junior.dc.html#popup','mobile pop-up popup petting zoo bring animals school library event festival party birthday'],
-['Educational visits','Junior.dc.html#visit-form','school field trip trips homeschool college class senior seniors group groups 4-h 4h ffa scouts visit tour education'],
-['Zoo-ber Eats scraps program','Junior.dc.html#zuber','scraps scrap compost leftovers pumpkin pumpkins zuber table'],
-['Lakota Hunt Club','Hunt.dc.html','hunt hunting deer whitetail turkey guided lease shooting clays sporting gun'],
-['Kennels & Stock Dogs','Kennels.dc.html','dog dogs kennel kennels boarding board puppy puppies border collie training'],
-['Lakota Weddings & Chapel','Weddings.dc.html','wedding weddings chapel event events party birthday pavilion barn venue tent celebration baptism funeral'],
-['Photography Sessions','#visit','photo photos photography portrait portraits prom homecoming maternity newborn pictures'],
-['Videos on YouTube','#happening','video videos youtube watch film clips'],
-['The Devon Corner podcast','#podcast','podcast devon corner listen episode spotify question'],
-["Awards, articles & book",'#community','book books awards articles jeremy engh read'],
-['The Lakota Story','Story.dc.html','heritage history story lakota pedigree pedigrees registry effingham cedar creek family morse'],
-['Lakota Bull Test','Cattle.dc.html#bull-test','bull test performance gain consign consignment'],
-['Relic Digs','#visit','relic relics metal detecting detector civil war dig history'],
-['Filming at Lakota','#visit','film filming movie location shoot crew commission']];
-const q=(this.state.q||'').toLowerCase().trim();
-const words=q.split(/[^a-z0-9-]+/).filter(w=>w.length>1);
-const hits=q?DEST.map(d=>{const kw=d[2].split(' ');let score=0,why='';words.forEach(w=>{const m=kw.find(k=>k.startsWith(w)||w.startsWith(k));if(m){score++;why=why||m;}});return {name:d[0],href:d[1],score,why:why?'Matches "'+why+'"':''};}).filter(h=>h.score>0).sort((a,b)=>b.score-a.score).slice(0,3):[];
 const kidsL=kids.map(k=>({...k,href:k.href||'Junior.dc.html'}));
-return { q:this.state.q, setQ:e=>this.setState({q:e.target.value}), hasQ:q.length>0, hits, noHits:q.length>1&&hits.length===0, insta, kids:kidsL };
+return { insta, kids:kidsL };
 }
 }
 </script>
