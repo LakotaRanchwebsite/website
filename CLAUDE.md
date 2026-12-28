@@ -39,7 +39,7 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   | 6-junior-ranchers.txt | /lakota-junior-ranchers |
   | 7-visit.txt | /lakota-visit |
   | 8-graze-it.txt | /lakota-graze-it |
-  | 9-lakota-story.txt | /lakota-story (history: catalog story merged with the old site) |
+  | 9-lakota-story.txt | /lakota-story (The Lakota Devon Story, renamed Dec 28, 2026; history: catalog story merged with the old site) |
   | 10-management.txt | /lakota-management (Management Philosophy, catalog pp. 10-11) |
   | 11-kennels.txt | /lakota-kennels (Kennels & Stock Dogs) |
   | 12-weddings.txt | /lakota-weddings (Lakota Weddings and the chapel; since Dec 28, 2026 also photography, relic digs, Eat with Pete and the Laila Rose Foundation, copied from 7-visit.txt, so change both pages) |
@@ -52,7 +52,7 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   and bull videos are inside the Bulls tab; links like /lakota-cattle#bull-test open that tab. Semen has a 10-straw minimum on every bull. Heifers, pairs, stockers and feeders are not sold on the site.
   Code Block scripts do not run while you are logged in to Squarespace; check pages in a private window.
 - **design/**: the source pages (.dc.html) from the Claude design canvas. The squarespace/ files are built from these.
-  Main = home, Story = The Lakota Story, Management = Management Philosophy, Cattle, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
+  Main = home, Story = The Lakota Devon Story, Management = Management Philosophy, Cattle, Bull = sire detail, Store, Consulting, Junior = Junior Ranchers, Visit, Game = Graze It!,
   Kennels, Weddings, Hunt = Hunt Club, Zoo = Pop-Up Petting Zoo, Wildlife = Lakota Wildlife, Podcast = The Devon Corner episode list, Feed = Who's Hungry? (removed from the site for now). AddAnimal, Admin, Chores and TeamApp are early ranch-app screens, not website pages.
 - **images/**: every photo and sprite. Pages refer to them as /_blob/<id>; images/blobmap.json maps id → file.
   Slideshows: the home page loop lives in images/slideshow/, and "Devons in the Virginia snow" (Lakota Genetics page) in images/snow/.
