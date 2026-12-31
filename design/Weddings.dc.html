@@ -13,6 +13,7 @@
 body{margin:0;background:#efe6d3}
 a{color:#7a2329}a:hover{color:#561a1e}
 </style>
+<script src="https://lakotaranchwebsite.github.io/website/forms.js"></script>
 </helmet>
 <div style="font-family:'Source Sans 3',sans-serif;color:#2a1513;background:#efe6d3">
 <header style="background:#2a1513;color:#f3ead7;padding:12px 4vw;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between">
@@ -136,7 +137,7 @@ const base='font:inherit;font-weight:700;font-size:18px;line-height:1.25;padding
 const on=base+'background:#2a1513;border-color:#2a1513;color:#f3ead7',off=base+'background:#7a2329;color:#fff';
 const show={};Object.keys(L).forEach(k=>{show[k]=s.tab===k?'display:block':'display:none';});
 const tabs=Object.keys(L).map(k=>({label:L[k],id:'tab-'+k,panel:'panel-'+k,on:String(s.tab===k),style:s.tab===k?on:off,pick:()=>this.open(k)}));
-return {show,tabs,notSent:!s.sent,sent:s.sent,send:()=>this.setState({sent:true}),reset:()=>this.setState({sent:false})};
+return {show,tabs,notSent:!s.sent,sent:s.sent,send:e=>lakotaSend(e,'Weddings and events','(540) 848-5298',()=>this.setState({sent:true})),reset:()=>this.setState({sent:false})};
 }
 }
 </script>

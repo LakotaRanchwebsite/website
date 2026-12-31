@@ -67,6 +67,11 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   dc-lite.js is the small runtime the pages use. build.py makes the wix/ single-file games. Paths in the scripts point to the old workspace; update them first.
 - **wix/**: single-file versions of Graze It! and Who's Hungry?.
 
+## Forms
+Every form (Weddings, Booking, Kennels, Hunt Club, both on Junior Ranchers, the newsletter sign-up on Home and "Reserve pickup" in the Farm Store)
+sends through forms.js, which emails Laurel using Web3Forms. The access key at the top of forms.js is public by design; never put a
+password there. While KEY is empty, forms tell visitors to call instead. A thank-you shows only after Web3Forms accepts the message.
+
 ## Petting zoo (Junior Ranchers page)
 Lil' Pete (miniature horse), Mac (miniature donkey), Drumstick (brown pig), Barbie (cream pig).
 Cards without a photo are hidden. The banner has no characters (Jeremy and Laurel were removed Nov 28, 2026).
