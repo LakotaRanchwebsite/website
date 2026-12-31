@@ -68,7 +68,7 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
 - **wix/**: single-file versions of Graze It! and Who's Hungry?.
 
 ## Forms
-Every form (Weddings, Booking, Kennels, Hunt Club, both on Junior Ranchers and the newsletter sign-up on Home)
+Every form (Weddings, Booking, Kennels, Hunt Club, both on Junior Ranchers, the newsletter sign-up on Home and "Reserve pickup" in the Farm Store)
 sends through forms.js, which emails Laurel using Web3Forms. The access key at the top of forms.js is public by design; never put a
 password there. While KEY is empty, forms tell visitors to call instead. A thank-you shows only after Web3Forms accepts the message.
 

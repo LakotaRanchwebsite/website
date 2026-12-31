@@ -1,7 +1,8 @@
 /* Lakota Ranch forms: emails each website form to the ranch through Web3Forms (web3forms.com).
    KEY is the Web3Forms access key. It is made to be public: it only lets a form send mail to the
    inbox that owns it, so no email address or password belongs in this file.
-   A page calls lakotaSend(event, form name, phone to show if it fails, what to do when it worked).
+   A page calls lakotaSend(event, form name, phone to show if it fails, what to do when it worked,
+   extra answers that are not in form boxes, such as the items in a store order).
    Visitors see a thank-you only after Web3Forms confirms the message was accepted. */
 (function () {
   var KEY = '';
@@ -50,8 +51,13 @@
     p.textContent = message;
   }
 
-  window.lakotaSend = function (ev, name, phone, done) {
-    var form = ev.currentTarget.closest('form,[data-lk-form]');
+  function formOf(ev) { return ev.currentTarget.closest('form,[data-lk-form]'); }
+
+  // Shows a message at the bottom of the form, without sending anything.
+  window.lakotaNote = function (ev, message) { var form = formOf(ev); if (form) say(form, message); };
+
+  window.lakotaSend = function (ev, name, phone, done, extra) {
+    var form = formOf(ev);
     if (!form || form._lkBusy) return;
     var got = read(form), contact = got.contact, value = contact ? contact.value.trim() : '';
     var email = (value.match(EMAIL) || [])[0];
@@ -74,7 +80,7 @@
     var failed = 'Sorry, that did not send. Please call or text ' + phone + '.';
     if (!KEY) { say(form, failed); return; }
 
-    var body = Object.assign({}, got.answers, { access_key: KEY, subject: 'Lakota website: ' + name });
+    var body = Object.assign({}, got.answers, extra, { access_key: KEY, subject: 'Lakota website: ' + name });
     if (email) body.email = email;
     var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 20000);
     form._lkBusy = true;
