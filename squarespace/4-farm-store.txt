@@ -17,6 +17,8 @@ html,body{overflow-x:hidden}
 .lk-root{margin:0;background:#efe6d3}
 a{color:#7a2329}a:hover{color:#561a1e}
 </style>
+<script src="https://lakotaranchwebsite.github.io/website/forms.js"></script>
+<script src="https://lakotaranchwebsite.github.io/website/reviews.js"></script>
 <div class="lk-root" id="lk-store"></div>
 <template id="lk-tpl-store">
 <div style="font-family:'Source Sans 3',sans-serif;color:#2a1513;background:#efe6d3;min-height:100vh">
@@ -101,6 +103,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </sc-if>
 </aside>
 </div>
+<section id="reviews" aria-label="Customer reviews" style="background:#f3ead7;border-top:1px solid #d8c7a6"><div data-lk-reviews="Farm Store" data-phone="(540) 216-4782" data-ready="" style="max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,56px) 4vw"></div></section>
 </div>
 </template>
 <script>if(!window.dcMount){/* dc-lite: a tiny renderer for the Lakota mock-up pages, so they run on their own (e.g. in a Wix "Embed HTML" box). */
@@ -133,6 +136,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
     for(var i=0;i<news.length;i++){var n=news[i],o=old[i];
       if(o&&o.nodeType===n.nodeType&&(n.nodeType===3||(o.tagName===n.tagName&&o.namespaceURI===n.namespaceURI))){
         if(n.nodeType===3){if(o.nodeValue!==n.nodeValue)o.nodeValue=n.nodeValue;continue;}
+        if(o.hasAttribute('data-ready'))continue; /* a running slideshow looks after its own photos */
         for(var a=o.attributes.length-1;a>=0;a--){var an=o.attributes[a].name;if(!n.hasAttribute(an))o.removeAttribute(an);}
         for(var b=0;b<n.attributes.length;b++){var at=n.attributes[b];if(o.getAttribute(at.name)!==at.value)o.setAttribute(at.name,at.value);}
         EV.forEach(function(e){o['_dc_'+e]=n['_dc_'+e];});wire(o);
@@ -154,6 +158,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 
 class Component extends DCLogic {
 constructor(p){super(p);this.state={cat:'Beef',cart:{},day:0,slot:1,pay:0,done:false};}
+componentDidMount(){if(window.lakotaReviews)lakotaReviews();}
 renderVals(){
 const s=this.state,ITEMS=[["Beef", "Ground Beef 85/15", 10, "lb"], ["Beef", "Ground Chuck 75/25", 10, "lb"], ["Beef", "Ground Round 90/10", 10, "lb"], ["Beef", "Ground Sirloin", 10, "lb"], ["Beef", "Stew/Kabobs/Fajita Meat", 12, "lb"], ["Beef", "Hamburger Patties (4pk)", 16, "lb"], ["Beef", "Soup/Osso Buco Bones", 12, "lb"], ["Beef", "Organ Meat", 14, "lb"], ["Beef", "Tenderloin Filet", 45, "lb"], ["Beef", "Ribeye/Delmonico", 32, "lb"], ["Beef", "Porterhouse/T-bone", 30, "lb"], ["Beef", "NY Strip", 34.9, "lb"], ["Beef", "Sirloin", 20, "lb"], ["Beef", "Flat Iron", 18, "lb"], ["Beef", "Flank", 17, "lb"], ["Beef", "Tri-tip", 23, "lb"], ["Beef", "Skirt/Cube", 20, "lb"], ["Beef", "Denver/Panel", 15, "lb"], ["Beef", "Chuck Eye", 16, "lb"], ["Beef", "Short/Korean Ribs", 14.5, "lb"], ["Beef", "Brisket", 14, "lb"], ["Beef", "Chuck Roast", 16, "lb"], ["Beef", "Bottom Round Roast", 16.5, "lb"], ["Beef", "Sirloin Tip Roast", 16, "lb"], ["Beef", "Top/Eye Round Roast", 9.5, "lb"], ["Beef", "London Broil", 12.5, "lb"], ["Beef", "Rib Roast", 20.5, "lb"], ["Beef", "Hanging Tender", 20, "lb"], ["Pork", "Pork Chops", 15.69, "lb"], ["Pork", "Bacon", 11.49, "lb"], ["Pork", "Baby Back/Spareribs", 10.5, "lb"], ["Pork", "Bulk Packaged Pork", 10, "lb"], ["Pork", "Kielbasa/Pork Grillers", 12, "lb"], ["Pork", "Ham Steak", 9, "lb"], ["Pork", "Pork Shoulder Roast", 9.5, "lb"], ["Pork", "Pork Tenderloin", 17.99, "lb"], ["Pork", "Breakfast Links", 10.5, "lb"], ["Pork", "Canadian Bacon", 14, "lb"], ["Chicken & Eggs", "Whole Chicken", 5, "lb", "soldout"], ["Chicken & Eggs", "Eggs", 7, "dozen"], ["Lamb", "Ground Lamb", 16, "lb"], ["Lamb", "Rack of Lamb", 29.75, "lb"], ["Lamb", "Lamb Chops", 27.5, "lb"], ["Lamb", "Leg of Lamb", 16.5, "lb"], ["Lamb", "Shoulder Roast/Steak", 18, "lb"], ["Lamb", "Leg of Lamb Steak", 18.5, "lb"], ["Lamb", "Rib/Loin Chops", 25.99, "lb"], ["Lamb", "Lamb Shank", 12, "lb"], ["Lamb", "Stew Meat", 20, "lb"], ["Beef/Pork Fat", "Beef/Pork Fat", 6, "lb"]];
 const pill=on=>'font:inherit;font-weight:700;font-size:15px;padding:10px 14px;min-height:44px;border-radius:99px;cursor:pointer;border:2px solid #3e5546;'+(on?'background:#3e5546;color:#fff':'background:#fff;color:#3e5546');

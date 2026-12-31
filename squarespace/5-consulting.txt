@@ -17,6 +17,8 @@ html,body{overflow-x:hidden}
 .lk-root{margin:0;background:#efe6d3}
 a{color:#7a2329}a:hover{color:#561a1e}
 </style>
+<script src="https://lakotaranchwebsite.github.io/website/forms.js"></script>
+<script src="https://lakotaranchwebsite.github.io/website/reviews.js"></script>
 <div class="lk-root" id="lk-consulting"></div>
 <template id="lk-tpl-consulting">
 <div style="font-family:'Source Sans 3',sans-serif;color:#2a1513;background:#efe6d3;min-height:100vh">
@@ -129,6 +131,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 </section>
 
 <section id="management" style="padding:clamp(32px,5vw,56px) 4vw;max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between"><div style="flex:1 1 420px"><p style="margin:0;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;color:#3e5546">LAND &amp; HERD MANAGEMENT</p><h2 style="margin:4px 0 6px;font-family:Rye,serif;font-weight:400;font-size:clamp(28px,4vw,38px);color:#7a2329">Our management philosophy</h2><p style="margin:0;font-size:17px;line-height:1.5">Holistic land management, cattle that must finish on grass, and decades of records to prove it. Everything Jeremy teaches, Lakota does first.</p></div><a href="/lakota-management" style="background:#3e5546;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px">Read our management philosophy</a></section>
+<section id="reviews" aria-label="Customer reviews" style="background:#f3ead7;border-top:1px solid #d8c7a6"><div data-lk-reviews="Consulting" data-phone="(540) 718-1139" data-ready="" style="max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,56px) 4vw"></div></section>
 <section style="background:#2a1513;color:#f3ead7;padding:clamp(36px,5vw,64px) 4vw">
 <div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px">
 <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px">
@@ -190,6 +193,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
     for(var i=0;i<news.length;i++){var n=news[i],o=old[i];
       if(o&&o.nodeType===n.nodeType&&(n.nodeType===3||(o.tagName===n.tagName&&o.namespaceURI===n.namespaceURI))){
         if(n.nodeType===3){if(o.nodeValue!==n.nodeValue)o.nodeValue=n.nodeValue;continue;}
+        if(o.hasAttribute('data-ready'))continue; /* a running slideshow looks after its own photos */
         for(var a=o.attributes.length-1;a>=0;a--){var an=o.attributes[a].name;if(!n.hasAttribute(an))o.removeAttribute(an);}
         for(var b=0;b<n.attributes.length;b++){var at=n.attributes[b];if(o.getAttribute(at.name)!==at.value)o.setAttribute(at.name,at.value);}
         EV.forEach(function(e){o['_dc_'+e]=n['_dc_'+e];});wire(o);
@@ -210,6 +214,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <script>(function(){
 
 class Component extends DCLogic {
+componentDidMount(){if(window.lakotaReviews)lakotaReviews();}
 renderVals(){
 return {
 services:[
