@@ -70,7 +70,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <p style="margin:10px 0 0;font-size:13px;color:#5b4237">Prices from the Lakota Ranch farm store cut sheet, Nov 2026. Quantity = packages (about 1 lb each for the estimate).</p>
 </section>
 
-<aside aria-label="Your pickup order" style="flex:1 1 300px;background:#fffaf1;border:2px solid #7a2329;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:14px">
+<aside data-lk-form aria-label="Your pickup order" style="flex:1 1 300px;background:#fffaf1;border:2px solid #7a2329;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:14px">
 <sc-if value="{{notDone}}" hint-placeholder-val="{{ true }}">
 <h2 style="margin:0;font-family:Oswald,sans-serif;font-size:26px">Your order · {{count}} items</h2>
 <div style="font-size:15px">Estimated total <b style="font-size:22px">{{total}}</b></div>
@@ -87,8 +87,10 @@ a{color:#7a2329}a:hover{color:#561a1e}
 <div style="display:flex;flex-wrap:wrap;gap:8px">
 <sc-for list="{{pays}}" as="p" hint-placeholder-count="3"><button type="button" onClick="{{p.pick}}" style="{{p.style}}">{{p.label}}</button></sc-for>
 </div>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Name<input autocomplete="name" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></label>
+<label style="display:flex;flex-direction:column;gap:4px;font-weight:600">Email or phone<input autocomplete="on" style="font:inherit;font-weight:400;font-size:16px;padding:12px;border:1px solid #d8c7a6;border-radius:8px;background:#fff"></label>
 <button type="button" onClick="{{confirm}}" style="background:#7a2329;color:#fff;border:0;border-radius:8px;padding:14px;min-height:48px;font:inherit;font-weight:700;font-size:17px;cursor:pointer">Reserve pickup</button>
-<p style="margin:0;font-size:13px;color:#5b4237">We'll have it packed and waiting. Laurel and Jill get an email with each order.</p>
+<p style="margin:0;font-size:13px;color:#5b4237">We'll have it packed and waiting. Laurel gets an email with each order.</p>
 </sc-if>
 <sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
 <h2 style="margin:0;font-family:Oswald,sans-serif;font-size:26px;color:#3e5546">You're on the list</h2>
@@ -120,7 +122,12 @@ days:D.map((l,i)=>({label:l,style:pill(s.day===i),pick:()=>this.setState({day:i}
 slots:T.map((l,i)=>({label:l,style:pill(s.slot===i),pick:()=>this.setState({slot:i})})),
 pays:P.map((l,i)=>({label:l,style:pill(s.pay===i),pick:()=>this.setState({pay:i})})),
 dayLabel:D[s.day].toLowerCase(),slotLabel:T[s.slot],payLabel:P[s.pay].toLowerCase(),
-confirm:()=>this.setState({done:true}),reset:()=>this.setState({done:false,cart:{}})};
+confirm:e=>{
+if(!count){lakotaNote(e,'Please add something to your order first.');return;}
+const items=Object.keys(s.cart).filter(i=>s.cart[i]).map(i=>s.cart[i]+' x '+ITEMS[i][1]+' ('+money(ITEMS[i][2])+'/'+ITEMS[i][3]+')').join(', ');
+const ordered=new Date().toLocaleString('en-US',{timeZone:'America/New_York',weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'});
+lakotaSend(e,'Farm Store pickup order','(540) 216-4782',()=>this.setState({done:true}),{Order:items,'Estimated total':money(total),'Pickup day':D[s.day],'Pickup time':T[s.slot],'Paying with':P[s.pay],'Ordered on':ordered});
+},reset:()=>this.setState({done:false,cart:{}})};
 }
 }
 </script>

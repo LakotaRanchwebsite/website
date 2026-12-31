@@ -17,6 +17,7 @@ html,body{overflow-x:hidden}
 .lk-root{margin:0;background:#efe6d3}
 a{color:#7a2329}a:hover{color:#561a1e}
 </style>
+<script src="https://lakotaranchwebsite.github.io/website/forms.js"></script>
 <div class="lk-root" id="lk-hunt"></div>
 <template id="lk-tpl-hunt">
 <div style="font-family:'Source Sans 3',sans-serif;color:#2a1513;background:#efe6d3">
@@ -148,7 +149,7 @@ a{color:#7a2329}a:hover{color:#561a1e}
 
 class Component extends DCLogic {
 constructor(p){super(p);this.state={sent:false};}
-renderVals(){return {notSent:!this.state.sent,sent:this.state.sent,send:()=>this.setState({sent:true}),reset:()=>this.setState({sent:false})};}
+renderVals(){return {notSent:!this.state.sent,sent:this.state.sent,send:e=>lakotaSend(e,'Hunt Club','(540) 718-1139',()=>this.setState({sent:true})),reset:()=>this.setState({sent:false})};}
 }
 
 dcMount(document.getElementById('lk-hunt'),'lk-tpl-hunt',Component);
