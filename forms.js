@@ -5,7 +5,7 @@
    extra answers that are not in form boxes, such as the items in a store order).
    Visitors see a thank-you only after Web3Forms confirms the message was accepted. */
 (function () {
-  var KEY = '';
+  var KEY = '848feabb-8af5-4d73-901f-e6a41def355a';
   var URL = 'https://api.web3forms.com/submit';
   var EMAIL = /[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+/;
 
