@@ -67,6 +67,12 @@ It is live at **lakotaranch.com** on Squarespace (Core plan).
   dc-lite.js is the small runtime the pages use. build.py makes the wix/ single-file games. Paths in the scripts point to the old workspace; update them first.
 - **wix/**: single-file versions of Graze It! and Who's Hungry?.
 
+## Customer reviews (Farm Store and Consulting pages)
+reviews.js draws the "Leave a review" box and the approved reviews on both pages. A review a visitor sends is only emailed to Laurel
+(through forms.js). To publish one, Laurel must say yes; then add it to the top of reviews.json and push to main. It shows on both pages:
+`[{"name": "First Last", "place": "Town or farm, or leave out", "text": "Their words, unchanged"}]`
+Never put a reviewer's email address in reviews.json: the repo is public. Never write or reword a review.
+
 ## Forms
 Every form (Weddings, Booking, Kennels, Hunt Club, both on Junior Ranchers, the newsletter sign-up on Home and "Reserve pickup" in the Farm Store)
 sends through forms.js, which emails Laurel using Web3Forms. The access key at the top of forms.js is public by design; never put a
